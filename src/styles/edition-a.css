@@ -307,3 +307,88 @@ a.a-l:hover,a.a-st:hover,a.a-mr:hover,.a-rel a:hover,.a-hl2:hover,.a-lead a:hove
 .a-elx .hc p{font-size:13px}
 @media(max-width:1100px){.a-elx .hubg{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:700px){.a-elx .hubg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ===== Colour and type, option 2 (owner, November 28, 2026): bands, section colours, Inter for labels ===== */
+:root{--s-politics:#cc0000;--s-states:#0b7a55;--s-elections:#c2540a;--s-law:#1f3c88;--s-policy:#00796b;--s-economy:#8a5a00;--s-world:#6a2c91;--navy:#0f2340;--brick:#b30000}
+.ahome .a-k,.ahome .a-sh,.ahome .a-sh a,.ahome .a-sts,.ahome .a-eltr p,.ahome .on,.ahome .fv{font-family:Inter,'Noto Sans Devanagari',system-ui,sans-serif;letter-spacing:.05em}
+.ahome .a-k{font-weight:700;font-size:11.5px}
+.ahome .a-sh{font-weight:700;font-size:15px;letter-spacing:.06em}
+/* the section's colour on its heading, its square and the labels in its module */
+.ahome .s-politics{--sc:var(--s-politics)}.ahome .s-states{--sc:var(--s-states)}.ahome .s-law{--sc:var(--s-law)}.ahome .s-policy{--sc:var(--s-policy)}.ahome .s-economy{--sc:var(--s-economy)}.ahome .s-world{--sc:var(--s-world)}
+.a-mod .a-sh a:first-child,.a-mod .a-sh .more,.a-mod .a-k{color:var(--sc)}
+.a-mod .a-sh::before{background:var(--sc)}
+.a-mod a:hover h3,.a-mod a:hover h4{color:var(--sc)}
+.a-mod{padding-top:26px}
+.a-mod .a-sh{border-bottom:1px solid var(--line);padding-bottom:10px}
+.a-mod h4{font-size:17px;line-height:1.26;margin-top:4px}
+/* feature: a big picture, two pictured pieces beside it, three headlines under */
+.a-ftr{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:22px 28px;padding-top:16px}
+.a-ftr .big h3{font-size:26px;line-height:1.16;margin-top:6px}
+.a-ftr .big p{font-size:16px;line-height:1.5;margin-top:8px}
+.a-ftr .big .a-ph{margin-bottom:10px}
+.a-ftr .side{display:grid;grid-template-rows:1fr 1fr;gap:20px;border-left:1px solid var(--line);padding-left:28px}
+.a-ftr .side .a-ph{margin-bottom:8px}
+.a-ftr .more3{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;border-top:1px solid var(--line);padding-top:14px}
+.a-ftr .more3 a+a{border-left:1px solid var(--line);padding-left:28px}
+.a-ftr.rev{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}
+.a-ftr.rev .big{order:2}.a-ftr.rev .side{order:1;border-left:0;padding-left:0;border-right:1px solid var(--line);padding-right:28px}
+/* cards: four pictured pieces in a row */
+.a-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;padding-top:16px}
+.a-cards a+a{border-left:1px solid var(--line);padding-left:24px}
+.a-cards .a-ph{margin-bottom:10px}
+/* text: headline-led, no pictures */
+.a-txt{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,2fr);gap:0 32px;padding-top:16px}
+.a-txt .lead h3{font-size:28px;line-height:1.14;margin-top:6px}
+.a-txt .lead p{font-size:16px;line-height:1.55;margin-top:10px}
+.a-txt .rest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;border-left:1px solid var(--line);padding-left:32px}
+.a-txt .rest a+a{border-left:1px solid var(--line);padding-left:24px}
+.a-txt .rest h4{font-size:18px;line-height:1.28}
+/* elections band in brand red */
+.ahome .a-band{background:var(--brick);margin-top:28px}
+.ahome .a-band .a-k{color:#fff}
+.ahome .a-band .a-sts>*,.ahome .a-band .a-eltr{border-color:#fff}
+/* fact check on cream: cards with the verdict in its colour */
+.ahome .a-fc{background:var(--paper);margin-top:30px;padding:24px 0 28px}
+.a-fcc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+.a-fcc a{display:block;background:#fff;border:1px solid var(--line);padding:16px 18px}
+.a-fcc .fv{display:block;font-size:15px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;color:#b26a00}
+.a-fcc .v-false .fv{color:#cc0000}.a-fcc .v-true .fv{color:#0b7a55}.a-fcc .v-mostly .fv{color:#2e7d32}.a-fcc .v-misleading .fv{color:#b26a00}.a-fcc .send .fv{color:var(--s-law)}
+.a-fcc span{display:block;font-family:var(--f-serif);font-size:16px;font-weight:700;line-height:1.3}
+.a-fcc .txt{font-weight:400}
+.a-fcc a:hover span{text-decoration:underline;text-underline-offset:3px}
+/* opinion on black: three large italic headlines */
+.a-op{background:#0d0d0d;color:#fff;margin-top:30px;padding:24px 0 30px}
+.a-op a{color:#fff}
+.a-op .a-sh::before{background:#ff6b5e}.a-op .a-sh a,.a-op .a-sh .more{color:#fff}
+.a-op .a-sh{border-bottom:1px solid #fff;padding-bottom:10px}
+.a-opg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;padding-top:18px}
+.a-opg a+a{border-left:1px solid rgba(255,255,255,.5);padding-left:32px}
+.a-opg .a-k{color:#ff8a80}
+.a-opg h3{font-style:italic;font-size:23px;line-height:1.22;margin-top:8px}
+.a-opg p{font-size:15px;line-height:1.5;margin-top:10px}
+.a-opg a:hover h3{text-decoration:underline;text-underline-offset:4px}
+/* trackers with a navy rule, the other language on navy */
+.ahome .a-tr{border-top:0}
+.ahome .a-tr>.c{border-top:3px solid var(--s-law);padding-top:12px}
+.ahome .a-tr .a-k{color:var(--s-law)}
+.ahome .a-hin{background:var(--navy);color:#fff;padding:18px 22px 22px;margin-top:28px}
+.ahome .a-hin a,.ahome .a-hin .a-sh a,.ahome .a-hin .more{color:#fff}
+.ahome .a-hin .a-k{color:#ff9a3c}
+.ahome .a-hin .a-sh::before{background:#ff9a3c}
+.ahome .a-hin .a-g4>.c+.c{border-left-color:rgba(255,255,255,.4)}
+@media(max-width:980px){
+ .a-ftr,.a-ftr.rev,.a-txt{grid-template-columns:minmax(0,1fr)}
+ .a-ftr.rev .big{order:0}
+ .a-ftr .side,.a-ftr.rev .side{grid-template-rows:none;grid-template-columns:1fr 1fr;border:0;padding:0}
+ .a-txt .rest{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
+ .a-cards,.a-fcc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}
+ .a-cards a:nth-child(odd){border-left:0;padding-left:0}
+ .a-opg{grid-template-columns:minmax(0,1fr);row-gap:18px}
+ .a-opg a+a{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.5);padding-top:16px}
+}
+@media(max-width:700px){
+ .a-ftr .side,.a-ftr .more3,.a-txt .rest,.a-cards,.a-fcc{grid-template-columns:minmax(0,1fr)}
+ .a-ftr .more3 a+a,.a-txt .rest a+a,.a-cards a+a{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+ .a-ftr .big h3,.a-txt .lead h3{font-size:22px}
+ .a-opg h3{font-size:20px}
+}
