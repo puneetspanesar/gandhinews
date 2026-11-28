@@ -726,8 +726,14 @@ def main():
         for sid in fresh:
             fm = S['en'][sid]
             if re.search(r'(^|-)(sensex|nifty|gift-nifty|closing-bell|market-close|markets-(close|open|today)|wall-street)(-|$)', sid): fail('content', fm['_rel'], 'a market-close or index story: these are not written on this site (relaunch rules)')
+            # Running story (owner, November 28, 2026): a news piece on a real new development names it and links the earlier piece.
+            fol = fm.get('follows'); dev = str(fm.get('development') or '').strip()
+            if fol and fm.get('type') == 'news':
+                if fol not in S['en']: fail('content', fm['_rel'], f'follows: "{fol}" is not a piece on this site')
+                elif len(dev) < 20: fail('content', fm['_rel'], 'a running-story piece needs development: one line on what is new since the piece it follows')
             for oid, ofm in S['en'].items():
                 if oid == sid or ofm.get('type') != fm.get('type') or not ofm.get('_pub'): continue
+                if fm.get('type') == 'news' and len(dev) >= 20 and fol and (oid == fol or S['en'].get(oid, {}).get('follows') == fol or ofm.get('follows') == oid or oid in (fol,)): continue
                 if abs((fm['_pub'] - ofm['_pub']).total_seconds()) > 7 * 86400: continue
                 if oid in fresh and oid > sid: continue   # two new pieces on one subject are reported once
                 A, B = _subject_words(sid), _subject_words(oid); shared = A & B

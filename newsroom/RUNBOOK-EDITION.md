@@ -5,14 +5,21 @@ Read RUNBOOK.md first. Its top section, "The relaunched edition", wins over ever
 ## 1. Setup
 `source /home/claude/gandhinews/newsroom/scripts/setup.sh hourly-07` (or `hourly-13`, `hourly-18`). Every shell call starts fresh, so use full paths. Count the English pieces already published today (`published:` dated today in content/en) and stay within 12 for the day. Twelve is a ceiling, not a target: publish only pieces that meet the owner's three rules in RUNBOOK.md, and fewer when fewer qualify.
 
-## 2. Choose 3 to 4 pieces (15 minutes at most)
-Look at what official India did since the last run: Supreme Court and High Court judgments and orders, Election Commission orders and press notes, PIB releases, Gazette notifications, Parliament business, RBI and ministry data, state government orders. Then check what people are searching for and arguing about today. Choose the pieces where we can add what a reader cannot get elsewhere: what the document actually says, the number in context, the history, what happens next.
+## 2. Choose 3 to 4 pieces (15 minutes at most): the day's news first
+Owner, November 28, 2026: the runs were missing the day's biggest stories and filling the site with small notices. Choosing now starts from what India is reading.
 
-- Morning run: 1 or 2 explainers on a question in today's news, 1 news story, and a fact check when a checkable claim is doing the rounds.
-- Midday run: 1 or 2 news stories on the morning's orders, judgments and releases, and 1 explainer or fact check on what people are asking about by noon.
-- Evening run: 1 or 2 news stories on the day's decisions, 1 explainer or fact check, and the tracker check (RUNBOOK.md, relaunch section).
-- Spread the day across sections; do not put more than two pieces a day in one section unless the news demands it.
-- Before choosing, search content/en for the subject. Update the existing piece if we have one. A subject already covered in the same format in the last 7 days is never written again (the audit fails it).
+1. Run `python3 /home/claude/gandhinews/newsroom/scripts/agenda.py gandhinews --content /home/claude/gandhinews/content/en`. Its first line shows the subjects repeated most across today's headlines; then the stories ranked by how many outlets carry them, with `OURS:` saying whether we have them. A subject at the top of the first line is the day's big story even when it is split across several groups.
+2. The run's pieces come from the top of that list, in order: the biggest India stories in our seven sections that we do not have, or that have moved on since our piece. Skip only what our sections exclude (sport, entertainment, crime with no policy or court angle, weather, foreign news with no India angle).
+3. For each, find the official record and read it: the bill or its statement of objects, the court's order or judgment (the court's own website, LiveLaw's PDF of the order is fine to find it), the regulator's report or order (FSSAI, EC, RBI), the ministry's press release or review, Parliament's bulletin or record, or the minister's, party's or company's own statement on their own website or account. A big story nearly always has one; look before deciding it has none. If there truly is none yet, the run takes the next story on the list and the big one is tried again next run.
+4. A running story (a bill, a case, an election, a crisis) gets a new news piece for each real development, with `follows: <id of our earlier piece>` and `development: "<what is new>"` in the frontmatter, and an explainer when readers need the background (search content/en first: if we have the explainer, update it). Our earlier piece also gets a line pointing to the new one.
+5. Only when the agenda is covered: an official release that the agenda does not show, if it changes something for many readers (money, rights, deadlines for millions). Small notices (stock limits for one commodity, a hosting bid, a small grant, an MoU, a single appointment) are never one of the run's pieces.
+6. The front-page test for every piece: would it be on the front page of The Hindu or The Indian Express today? If not, drop it.
+7. Re-pick the lead in `content/edition.json` (`lead`) as the biggest story of the day that we have; never leave yesterday's lead in place when today has a bigger story.
+
+- Morning run: overnight developments in the running stories, the day ahead (Parliament, court listings), and an explainer on the day's big subject.
+- Midday run: the morning's developments in the big stories, then the next-biggest stories we do not have.
+- Evening run: the day's decisions in the big stories, a fact check when a claim in them is doing the rounds, and the tracker check (RUNBOOK.md, relaunch section).
+- Spread across sections only after the big stories are covered: on a day dominated by one subject, two or three pieces on it are right.
 
 ## 3. Write
 One piece at a time, yourself or with desk agents given the brief for that format in newsroom/briefs (ignore anything in a brief about sports, science or Parliament sections, the hourly homepage or markets). Each piece: the official source opened and read, quoted exactly and linked, `primary: true`; at least two other sources; `seo.title` of at most 60 characters; `section:` from the seven; the Hindi version written for Hindi readers with every fact, figure and quote of the English one. Explainers answer the question in the first two sentences (`shortAnswer`). Fact checks follow the method on /fact-check/methodology/.
