@@ -243,7 +243,7 @@ a.a-l:hover,a.a-st:hover,a.a-mr:hover,.a-rel a:hover,.a-hl2:hover,.a-lead a:hove
 /* ---------- story pages ---------- */
 .a-bc{font-size:13px;font-weight:700;padding:16px 0 0}
 .a-bc a{color:var(--red)}
-.a-hl{max-width:980px;padding:10px 0 20px}
+.a-hl{padding:10px 0 20px}
 .a-hl h1{font-size:38px;line-height:1.12;margin-top:10px}
 :lang(hi) .a-hl h1{line-height:1.32;font-size:34px}
 .a-hl .sf{font-size:20px;line-height:1.45;margin-top:14px}
@@ -410,3 +410,17 @@ a.a-l:hover,a.a-st:hover,a.a-mr:hover,.a-rel a:hover,.a-hl2:hover,.a-lead a:hove
 h1,h2,h3,h4{letter-spacing:-.01em}
 .a-lead .a-ov h1{font-size:29px;letter-spacing:-.015em}
 @media(max-width:700px){.a-lead .a-ov h1{font-size:21px}}
+/* One line under each headline in the top rail and the lead's links (owner, November 28, 2026: "this crazy white spacing
+   gives it a non serious look"). The standfirst, cut to a line or two, fills the space the stretched rows used to leave empty. */
+.ahome .dk{display:block;font-size:14.5px;line-height:1.45;font-weight:400;font-style:normal;margin-top:5px}
+.ahome .a-rel .dk{display:block;margin-top:4px;font-size:15px}
+.ahome .a-lat .a-l .a-k{color:var(--red)}
+.ahome .a-lat .a-l h3{font-size:17px;line-height:1.25}
+.ahome .a-rel a span{display:block}
+/* Story headline across the full width (owner, November 28, 2026: "why arent we using the entire width?"). */
+.a-hl h1,.a-hl .sf{text-wrap:pretty}
+.a-hl h1{font-size:40px}
+/* The lead's links and the explained list no longer stretch to fill the column: each carries its line instead. */
+.ahome .a-side .a-fill>*{flex:0 0 auto}
+.ahome .a-mr .dk{margin-top:4px}
+.ahome .a-lat .a-fill>*{flex:0 0 auto}

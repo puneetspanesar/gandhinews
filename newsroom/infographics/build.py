@@ -17,8 +17,11 @@ sys.path.insert(0, GN + 'newsroom/scripts')
 from PIL import Image
 def fonts():
     f = lambda fam, w, file: f"@font-face{{font-family:'{fam}';font-weight:{w};src:url(file://{GN}public/fonts/{file})}}"
-    return (f('PT Serif', 400, 'pt-serif-latin-400-normal.woff2') + f('PT Serif', 700, 'pt-serif-latin-700-normal.woff2')
-            + f('Noto Serif Devanagari', 400, 'noto-serif-devanagari-devanagari-400-normal.woff2') + f('Noto Serif Devanagari', 700, 'noto-serif-devanagari-devanagari-700-normal.woff2'))
+    # Owner, November 28, 2026: the site's one font, Google Sans Flex, with Noto Sans Devanagari for Hindi.
+    v = lambda fam, file, rng: f"@font-face{{font-family:'{fam}';font-weight:100 1000;src:url(file://{GN}public/fonts/{file}) format('woff2-variations');unicode-range:{rng}}}"
+    return (v('Google Sans Flex', 'google-sans-flex-latin-wght-normal.woff2', 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD')
+            + v('Google Sans Flex', 'google-sans-flex-latin-ext-wght-normal.woff2', 'U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4,U+2113,U+A720-A7FF')
+            + v('GN Devanagari', 'noto-sans-devanagari-devanagari-wght-normal.woff2', 'U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+A8E0-A8FF'))
 def load(sid):
     p = f'{GN}newsroom/infographics/scenes/{sid}.py'
     if not os.path.exists(p): sys.exit(f'no scene file: {p} (write it first; README.md in this folder says how)')

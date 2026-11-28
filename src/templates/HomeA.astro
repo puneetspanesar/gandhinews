@@ -53,10 +53,10 @@ const [L] = takeTop([...pinned.slice(0, 1), ...front.filter(isPhoto), ...front],
 shown.add(photoKey(L.id) ?? '');
 // Under the lead: the pieces it names as related first, then the newest.
 const relOfLead = (L.d.related ?? []).map((id: string) => byId.get(id)).filter(Boolean);
-const leadLinks = takeTop([...relOfLead, ...front], 3);
+const leadLinks = takeTop([...relOfLead, ...front], 6);
 const second = takePic(front.filter(pic), 2, true);
 const rests = (L.d.sources ?? []).find((s: any) => s.primary);
-const latest = take(all, 7);
+const latest = take(all, hi ? 7 : 6);
 const explained = take(all.filter((e: any) => e.data.type === 'explainer'), 3);
 const four = takePic(all.filter(pic), 4);
 // "Just in": the newest news piece that is not the lead, shown only while it is under 12 hours old.
@@ -115,7 +115,7 @@ const vclass = (d: any) => (d.factcheck ? `v-${verdictKey(d.factcheck.verdict)}`
     <div class="a-top">
       <section class="a-col a-lat" aria-labelledby="lat-h">
         <h2 class="a-sh" id="lat-h"><a href={`${p}/latest/`}>{G.latest}</a><a class="more" href={`${p}/latest/`}>{G.more}</a></h2>
-        <div class="a-fill">{latest.map((x: any) => <a class="a-l" href={x.href}><span class="a-k">{lab(x.d)}</span><h3>{x.d.title}</h3></a>)}</div>
+        <div class="a-fill">{latest.map((x: any) => <a class="a-l" href={x.href}><span class="a-k">{lab(x.d)}</span><h3>{x.d.title}</h3><p class="dk">{whole(x.d.standfirst, 90)}</p></a>)}</div>
       </section>
 
       <section class="a-col a-lead" aria-labelledby="lead-h">
@@ -126,14 +126,14 @@ const vclass = (d: any) => (d.factcheck ? `v-${verdictKey(d.factcheck.verdict)}`
         </a>
         <p class="sf">{L.d.standfirst}</p>
         {rests && <p class="on"><b>{G.rests}:</b> {rests.title}</p>}
-        {leadLinks.length > 0 && <div class="a-rel">{leadLinks.map((x: any) => <a href={x.href}><span>{pre(x.d)}{x.d.title}</span></a>)}</div>}
+        {leadLinks.length > 0 && <div class="a-rel">{leadLinks.map((x: any) => <a href={x.href}><span>{pre(x.d)}{x.d.title}<em class="dk">{whole(x.d.standfirst, 110)}</em></span></a>)}</div>}
       </section>
 
       <div class="a-col a-side">
         {second.map((x: any) => <a class="a-st" href={x.href}><Pic id={x.id} lang={lang} /><span class="a-k">{lab(x.d)}</span><h2 style="font-size:18px;line-height:1.22;margin-top:4px">{x.d.title}</h2></a>)}
         {explained.length > 0 && <>
           <h2 class="a-sh"><a href={`${p}/explained/`}>{(HUBS as any).explained[lang]}</a><a class="more" href={`${p}/explained/`}>{G.more}</a></h2>
-          <div class="a-fill">{explained.map((x: any, i: number) => <a class="a-mr" href={x.href}><b>{i + 1}</b><span>{x.d.title}</span></a>)}</div>
+          <div class="a-fill">{explained.map((x: any, i: number) => <a class="a-mr" href={x.href}><b>{i + 1}</b><span>{x.d.title}<em class="dk">{whole(x.d.shortAnswer ?? x.d.standfirst, 90)}</em></span></a>)}</div>
         </>}
       </div>
     </div>

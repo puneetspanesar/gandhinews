@@ -28,7 +28,7 @@ def wordmark(x_right, y, h=24, fill='#fff'):
     inner = re.search(r'<svg[^>]*>(.*)</svg>', svg, re.S).group(1).replace('currentColor', fill).replace('#cc0000', fill)
     s = h / 984.0
     return f'<g transform="translate({x_right - 5502 * s:.1f},{y:.1f}) scale({s:.5f}) translate(-6,762)">{inner}</g>'
-FONT_STACK = "'PT Serif','Noto Serif Devanagari',serif"
+FONT_STACK = "'Google Sans Flex','GN Devanagari',sans-serif"
 def _svg(w, h, P, body):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="{FONT_STACK}"><rect width="{w}" height="{h}" fill="{P.bg}"/>{body}</svg>'
 def full(P, S, art, notes, lang='en'):
