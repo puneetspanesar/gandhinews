@@ -392,3 +392,16 @@ a.a-l:hover,a.a-st:hover,a.a-mr:hover,.a-rel a:hover,.a-hl2:hover,.a-lead a:hove
  .a-ftr .big h3,.a-txt .lead h3{font-size:22px}
  .a-opg h3{font-size:20px}
 }
+/* Lead headline set partly over its picture in a brand-red highlight (owner, November 28, 2026). */
+.a-lead .a-ov{position:relative;z-index:2;margin-top:-128px;padding-right:72px}
+.a-lead .a-ov .a-k{margin-top:0;line-height:1}
+.a-lead .a-ov .a-k span{display:inline-block;background:#0d0d0d;color:#fff;padding:6px 10px 5px}
+.a-lead .a-ov h1{margin-top:0;font-size:31px;line-height:1.24}
+.a-lead .a-ov h1 span{background:var(--red);color:#fff;padding:.01em .22em .03em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:lang(hi) .a-lead .a-ov h1{font-size:28px;line-height:1.45}
+.a-lead a:hover .a-ov h1 span{background:#a30000;color:#fff}
+@media(max-width:700px){
+ .a-lead .a-ov{margin-top:-72px;padding-right:16px}
+ .a-lead .a-ov h1{font-size:22px;line-height:1.26}
+ :lang(hi) .a-lead .a-ov h1{font-size:21px;line-height:1.45}
+}

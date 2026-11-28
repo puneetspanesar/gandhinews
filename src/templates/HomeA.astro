@@ -121,8 +121,8 @@ const vclass = (d: any) => (d.factcheck ? `v-${verdictKey(d.factcheck.verdict)}`
       <section class="a-col a-lead" aria-labelledby="lead-h">
         <a href={L.href}>
           <Pic id={L.id} lang={lang} big eager sizes="(max-width: 860px) 100vw, 660px" />
-          <span class="a-k">{lab(L.d)}</span>
-          <h1 id="lead-h">{L.d.title}</h1>
+          <div class="a-ov"><span class="a-k"><span>{lab(L.d)}</span></span>
+          <h1 id="lead-h"><span>{L.d.title}</span></h1></div>
         </a>
         <p class="sf">{L.d.standfirst}</p>
         {rests && <p class="on"><b>{G.rests}:</b> {rests.title}</p>}
