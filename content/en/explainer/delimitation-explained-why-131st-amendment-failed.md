@@ -13,7 +13,7 @@ hero:
   need: "Lok Sabha chamber during a division, or a map of India's parliamentary constituencies"
   suggested_source: "Sansad TV still of the April 17, 2026, division; Wikimedia Commons 'Lok Sabha chamber'"
   alt: "Members in the Lok Sabha chamber of India's new Parliament building"
-related: []
+related: [delimitation-bill-2026-seats-by-state-50-per-cent-explained, delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support]
 seo:
   description: "What delimitation is, why state seat totals were frozen on the 1971 census, and why the Constitution (131st Amendment) Bill fell short in the Lok Sabha in 2026."
 sources:

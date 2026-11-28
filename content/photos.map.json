@@ -3493,5 +3493,44 @@
    "subj": "7f3f1e1c06e68010",
    "credit": "Photos: Shafi fotumcatcher / Wikimedia Commons; P.K.Niyogi / Wikimedia Commons"
   }
+ },
+ "delimitation-bill-2026-seats-by-state-50-per-cent-explained": {
+  "id": "o-delimitation-bill-2026-seats-by-state-50-per-cent-explained",
+  "src": "/photos/o-delimitation-bill-2026-seats-by-state-50-per-cent-explained-1280.jpg",
+  "src800": "/photos/o-delimitation-bill-2026-seats-by-state-50-per-cent-explained-640.jpg",
+  "width": 1280,
+  "height": 623,
+  "srcWidth": 1600,
+  "credit": "Photo: Ministry of Parliamentary Affairs / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "The Lok Sabha chamber in the new Parliament building, New Delhi (file photo)",
+  "alt_hi": "नई दिल्ली में नए संसद भवन का लोकसभा कक्ष (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Lok_Sabha_chamber_in_the_New_Parliament_building,_New_Delhi.jpg",
+  "treated": {
+   "src": "/photos/t-delimitation-bill-2026-seats-by-state-50-per-cent-explained-1280.jpg",
+   "src800": "/photos/t-delimitation-bill-2026-seats-by-state-50-per-cent-explained-640.jpg",
+   "cutout": false,
+   "with": [
+    "womens-reservation-33-per-cent-when-will-it-start-explained",
+    "how-rajya-sabha-elections-work",
+    "how-uttar-pradesh-voted-2022-what-it-takes-to-win"
+   ],
+   "kind": "photo",
+   "subj": "1997e7eff3c1818",
+   "credit": "Photos: Ministry of Parliamentary Affairs / Wikimedia Commons; IM3847 / Wikimedia Commons; Shoonyea / Wikimedia Commons"
+  }
+ },
+ "delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support": {
+  "id": "o-delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support",
+  "src": "/photos/o-delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support-1280.jpg",
+  "src800": "/photos/o-delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support-640.jpg",
+  "width": 1280,
+  "height": 855,
+  "srcWidth": 4096,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "DMK president M. K. Stalin with Prime Minister Narendra Modi (file photo)",
+  "alt_hi": "प्रधानमंत्री नरेंद्र मोदी के साथ डीएमके अध्यक्ष एम. के. स्टालिन (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_with_M_K_Stalin_-_2024-09-27_-_2.png"
  }
 }

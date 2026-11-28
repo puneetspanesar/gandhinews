@@ -32,7 +32,7 @@ infographic:
     - {icon: scales, value: "360", label: "votes that equal two-thirds if all 540 vote"}
     - {icon: calculator, value: "352", label: "votes needed on April 17, with 528 voting; 298 were cast"}
   source: "Article 368; Lok Sabha result of April 17, 2026, as broadcast; reports of November 12, 2026"
-related: [delimitation-explained-why-131st-amendment-failed]
+related: [delimitation-bill-2026-seats-by-state-50-per-cent-explained, delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support, delimitation-explained-why-131st-amendment-failed]
 seo:
   title: "Delimitation Bill: 360 votes needed, not 361, if all vote"
   description: "Fact check: government sources said the Delimitation Bill needs 361 Lok Sabha votes. Article 368 says not less than two-thirds, which is 360 of 540 members if all vote."
@@ -95,3 +95,5 @@ Congress communications chief Jairam Ramesh said the amendment fell short "by ov
 ## Why this claim spread
 
 A single threshold is easy to repeat, and 361 appears as the figure in more than one report of the proposed special Session. The three vacancies make the sum look more complicated than it is. The reports we read give the figure without the working. The point to take from the check is that a two-thirds vote is counted among members present and voting, so absences help whoever is short.
+
+*Update, November 28, 2026: the government has now published the revised bill, the Constitution (132nd Amendment) Bill. [What it says, and the DMK's decision to back it](/elections/delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support/).*

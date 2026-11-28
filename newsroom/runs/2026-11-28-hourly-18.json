@@ -1,17 +1,22 @@
 {
  "run": "hourly-18",
- "start": "2026-11-28T17:43:55+05:30",
- "end": "2026-11-28T17:57:53+05:30",
- "summary": "Evening edition: raw jute stock limits news",
+ "start": "2026-11-28T21:38:12+05:30",
+ "end": "2026-11-28T22:13:34+05:30",
+ "summary": "Delimitation 132nd Amendment Bill news and seats-by-state explainer; lead re-picked",
  "new": [],
  "held": [],
  "editor": "FAIL",
- "editor_fail": null,
+ "editor_fail": [],
  "fixed_by_run": [
   {
-   "id": "jute-commissioner-raw-jute-stock-limits-sell-excess-december-10",
-   "why": "Rule 14: the story names an outlet. The English body says 'On April 20, Akashvani reported that the ministry had cut the limit...' and the Hindi says 'आकाशवाणी ने बताया'. The April nil limit, which the 'fourth set of limits' framing depends on, rests only on that outlet's report.",
-   "done": "No official April 2026 order or PIB release was found. Dropped the April step and the outlet's name from both languages (body, timeline, key point), changed 'fourth set of limits' to wording the official record supports, removed the broadcaster's link from sources and recorded it in verification notes."
+   "id": "delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support",
+   "why": "Two figures in the body have no source in the piece or its verification notes. (1) 'The DMK has 22 members in the Lok Sabha and 8 in the Rajya Sabha': the notes source the 22 from three reports, but the 8 has no source anywhere and is doubtful, because the DMK has been reported with about 10 Rajya Sabha members since the 2025 and 2026 Tamil Nadu biennials. (2) 'a sitting due to end on December 3': the notes source only the start dates (Lok Sabha from November 30, Rajya Sabha from December 2) and give nothing for the end date. The Hindi twin repeats both ('राज्यसभा में 8', '3 दिसंबर को ख़त्म होने वाली बैठक'). Everything taken from the bill checks out against Bill No. 158 text: Art 334A proviso, 815/35, 650, 2051, the 15 years, J&K in Art 54, the 1971 census in Art 55, the ST seats in Art 332, rotation by law, and the SOR quotes. A smaller point: the 131st Bill did not itself 'allow delimitation on the 2011 census'. The companion Delimitation Bill did that, according to our October 11 explainer.",
+   "done": "Dropped the unsourced Rajya Sabha figure and the December 3 end date in both languages; April line now credits the companion Delimitation Bill with the 2011 census."
+  },
+  {
+   "id": "delimitation-bill-2026-seats-by-state-50-per-cent-explained",
+   "why": "Rule 15(a): there is a second link marked primary, 'The Delimitation Bill, 2026 (Bill No. 108 of 2026)', the April bill that was withdrawn. The text never uses it. The one line about a 'separate law' for the Delimitation Commission comes from Article 82 and the 132nd Bill, not from Bill 108, which the copy never mentions. A primary link that the text never draws on is a FAIL. All the seat arithmetic checks out: 524+19=543; x1.5 gives 786 + 28.5, about 815; there are 19 odd allocations (12 states and 7 UTs), so rounding gives 805 to 824; TN 7.18%, 7.16% and 7.24%; UP Assembly 604.5, TN 351; a third of 815 is about 272. Every provision quoted matches the bill text.",
+   "done": "Bill No. 108 source set to primary: false in both languages."
   }
  ],
  "breaches": [],

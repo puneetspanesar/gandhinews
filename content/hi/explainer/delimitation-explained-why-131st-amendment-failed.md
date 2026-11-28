@@ -14,7 +14,7 @@ hero:
   need: "मत-विभाजन के दौरान लोकसभा कक्ष, या भारत के संसदीय निर्वाचन क्षेत्रों का नक्शा"
   suggested_source: "Sansad TV still of the 17 April 2026 division; Wikimedia Commons 'Lok Sabha chamber'"
   alt: "भारत के नए संसद भवन के लोकसभा कक्ष में सदस्य"
-related: []
+related: [delimitation-bill-2026-seats-by-state-50-per-cent-explained, delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support]
 seo:
   description: "परिसीमन क्या है, राज्यों की लोकसभा सीटें 1971 की जनगणना पर क्यों रुकी हैं, और 2026 में संविधान (131वां संशोधन) विधेयक लोकसभा में क्यों गिर गया।"
 sources:
