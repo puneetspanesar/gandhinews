@@ -1,0 +1,19 @@
+{
+ "run": "hourly-21",
+ "start": "2026-11-28T22:17:59+05:30",
+ "end": "2026-11-28T22:37:17+05:30",
+ "summary": "Thiruparankundram SC order and Bombay HC Tata Trusts order news",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers",
+   "why": "Main picture is a saturated, postcard-style street shot of the temple gopuram under a blue sky (stock-looking travel photo). The story is about the lamp at the Deepathoon, the stone pillar on the hilltop, and the CRPF taking over the whole hill; the hilltop and the Deepathoon are not visible at all.",
+   "done": "Main picture replaced with a Commons view of the rock hill above the temple (finder candidate t1-1), alt text updated in both languages."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

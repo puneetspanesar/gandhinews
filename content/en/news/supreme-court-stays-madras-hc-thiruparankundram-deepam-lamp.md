@@ -35,7 +35,7 @@ infographic:
 seo:
   title: "SC allows Thiruparankundram Deepathoon lamp on Nov 24"
   description: "The Supreme Court stayed the Madras High Court judgment and allowed a one-time Karthigai Deepam at the Thiruparankundram Deepathoon on November 24 under strict limits."
-related: []
+related: [thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers]
 sources:
   - title: "Thiruparankundram Deepathoon: TN seeks stay on SC order"
     publisher: "NewsBricks"
@@ -199,3 +199,5 @@ The appeals will be heard in the second week of January 2027, when the court tak
 ```photo
 {"n":2,"subject":"Supreme Court of India","caption":"The Supreme Court of India, where the bench of Justices Aravind Kumar and Vipul Pancholi passed the order on Friday.","alt":"Supreme Court of India building, New Delhi"}
 ```
+
+*Update, November 28, 2026: the Supreme Court has since suspended the temple's trustees and put the CRPF in charge of the hill, and the lamp was lit at the Deepathoon on November 28. [Read the latest](/law/thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers/).*

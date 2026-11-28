@@ -36,7 +36,7 @@ infographic:
 seo:
   title: "दीपथून पर 24 नवंबर को दीप जलाने की SC ने दी अनुमति"
   description: "सुप्रीम कोर्ट ने मद्रास हाईकोर्ट के फैसले पर रोक लगाई और थिरुपरनकुंद्रम के दीपथून पर 24 नवंबर को सख्त शर्तों के साथ एक बार कार्तिगई दीपम की अनुमति दी।"
-related: []
+related: [thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers]
 sources:
   - title: "Thiruparankundram Deepathoon: TN seeks stay on SC order"
     publisher: "NewsBricks"
@@ -199,3 +199,5 @@ verification:
 ```photo
 {"n":2,"subject":"Supreme Court of India","caption":"सुप्रीम कोर्ट, जहां जस्टिस अरविंद कुमार और जस्टिस विपुल पंचोली की पीठ ने शुक्रवार को आदेश दिया।","alt":"नई दिल्ली में सुप्रीम कोर्ट की इमारत"}
 ```
+
+*अपडेट, 28 नवंबर 2026: सुप्रीम कोर्ट ने इसके बाद मंदिर के ट्रस्टियों को निलंबित कर पहाड़ी सीआरपीएफ को सौंप दी, और 28 नवंबर को दीपथून पर दीप जलाया गया। [ताज़ा ख़बर पढ़ें](/hi/law/thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers/)।*
