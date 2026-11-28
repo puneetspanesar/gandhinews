@@ -93,8 +93,19 @@ const G = hi
 const desc = hi
   ? 'गांधी न्यूज़: भारत की राजनीति, कानून, नीति और अर्थव्यवस्था पर खबरें, एक्सप्लेनर और फैक्ट चेक, मूल स्रोतों के साथ। हिंदी और अंग्रेज़ी में।'
   : 'Gandhi News: reporting, explainers and fact checks on Indian politics, law, policy and the economy, each resting on its original source. In English and Hindi.';
-const row1 = ['politics', 'states', 'economy', 'law'];
-const row2 = ['policy', 'elections', 'world'];
+// Section modules (owner, November 28, 2026: option 2, "avoid the block list style"): each section has its own layout.
+// feature: a big picture and two pictured pieces beside it; cards: four pictured pieces in a row; text: a headline-led
+// block with no pictures. A section without enough pictures falls back to text.
+const mod = (k: string, kind: 'feature' | 'cards' | 'text') => {
+  const pool = all.filter((e: any) => e.data.section === k);
+  if (kind === 'feature') { const big = takePic(pool.filter(pic), 1); const side = takePic(pool.filter(pic), 2); const more = take(pool, 3); if (big.length) return { k, kind, big: big[0], side, more }; }
+  if (kind === 'cards') { const cards = takePic(pool.filter(pic), 4); if (cards.length >= 3) return { k, kind, cards: [...cards, ...take(pool, 4 - cards.length)] }; cards.forEach((x: any) => used.delete(x.id)); }
+  const lead = take(pool, 1)[0]; const rest = take(pool, 3);
+  return lead ? { k, kind: 'text', lead, rest } : null;
+};
+const MODS = ([['politics', 'feature'], ['states', 'cards'], ['economy', 'text'], ['law', 'text'], ['policy', 'cards'], ['world', 'feature']] as const).map(([k, kind]) => mod(k, kind as any)).filter(Boolean) as any[];
+const opinion3 = take(all.filter((e: any) => e.data.type === 'editorial'), 3);
+const vclass = (d: any) => (d.factcheck ? `v-${verdictKey(d.factcheck.verdict)}` : '');
 ---
 <Base lang={lang} title={t.siteName} description={desc} path={route} active="home" jsonld={websiteLd(lang)}>
 <div class="ahome">
@@ -147,41 +158,52 @@ const row2 = ['policy', 'elections', 'world'];
     </div>
   </section>}
 
-  <div class="w">
-    <div class="a-g4">
-      {row1.map((k) => <section class="c" aria-label={S[k]}>
-        <h2 class="a-sh"><a href={`${p}/${k}/`}>{S[k]}</a><a class="more" href={`${p}/${k}/`}>{G.more}</a></h2>
-        {blocks[k].head && <a class="a-hl2" href={blocks[k].head.href}><Pic id={blocks[k].head.id} lang={lang} ratio="3/2" square={false} sizes="104px" /><div><span class="a-k">{lab(blocks[k].head.d, false)}</span><h3>{blocks[k].head.d.title}</h3></div></a>}
-        <div class="a-fill">{blocks[k].rest.map((x: any) => <a class="a-l" href={x.href}><span class="a-k">{lab(x.d, false)}</span><h3>{x.d.title}</h3></a>)}</div>
-      </section>)}
-    </div>
-  </div>
+  {MODS.slice(0, 3).map((m: any) => <div class="w"><section class={`a-mod m-${m.kind} s-${m.k}`} aria-label={S[m.k]}>
+    <h2 class="a-sh"><a href={`${p}/${m.k}/`}>{S[m.k]}</a><a class="more" href={`${p}/${m.k}/`}>{G.more}</a></h2>
+    {m.kind === 'feature' && <div class="a-ftr">
+      <a class="big" href={m.big.href}><Pic id={m.big.id} lang={lang} big sizes="(max-width: 860px) 100vw, 700px" /><span class="a-k">{lab(m.big.d, false)}</span><h3>{m.big.d.title}</h3><p>{whole(m.big.d.standfirst, 170)}</p></a>
+      <div class="side">{m.side.map((x: any) => <a href={x.href}><Pic id={x.id} lang={lang} /><span class="a-k">{lab(x.d, false)}</span><h4>{x.d.title}</h4></a>)}</div>
+      {m.more.length > 0 && <div class="more3">{m.more.map((x: any) => <a href={x.href}><span class="a-k">{lab(x.d, false)}</span><h4>{x.d.title}</h4></a>)}</div>}
+    </div>}
+    {m.kind === 'cards' && <div class="a-cards">{m.cards.map((x: any) => <a href={x.href}>{hasTile(x.id) && !oldCard(x.id) && <Pic id={x.id} lang={lang} />}<span class="a-k">{lab(x.d, false)}</span><h4>{x.d.title}</h4></a>)}</div>}
+    {m.kind === 'text' && <div class="a-txt">
+      <a class="lead" href={m.lead.href}><span class="a-k">{lab(m.lead.d, false)}</span><h3>{m.lead.d.title}</h3><p>{whole(m.lead.d.standfirst, 220)}</p></a>
+      <div class="rest">{m.rest.map((x: any) => <a href={x.href}><span class="a-k">{lab(x.d, false)}</span><h4>{x.d.title}</h4></a>)}</div>
+    </div>}
+  </section></div>)}
 
   {checks.length >= 3 && <section class="a-fc" aria-labelledby="fc-h">
     <div class="w">
       <h2 class="a-sh" id="fc-h"><a href={`${p}/fact-check/`}>{(HUBS as any)['fact-check'][lang]}</a><a class="more" href={`${p}/fact-check/methodology/`}>{G.how}</a></h2>
-      <div class="a-fcg">
-        {checks.slice(0, 3).map((x: any) => <a href={x.href}><b class="a-k">{verdictOf(x.d)}</b><span>{x.d.title}</span></a>)}
-        <a href={`${p}/contact/`}><b class="a-k">{G.claim}</b><span class="txt">{G.claimTx}</span></a>
+      <div class="a-fcc">
+        {checks.slice(0, 7).map((x: any) => <a class={vclass(x.d)} href={x.href}><b class="fv">{verdictOf(x.d)}</b><span>{x.d.title}</span></a>)}
+        <a class="send" href={`${p}/contact/`}><b class="fv">{G.claim}</b><span class="txt">{G.claimTx}</span></a>
       </div>
-      {checks.length === 7 && <div class="a-fcg">{checks.slice(3, 7).map((x: any) => <a href={x.href}><b class="a-k">{verdictOf(x.d)}</b><span>{x.d.title}</span></a>)}</div>}
+    </div>
+  </section>}
+
+  {MODS.slice(3).map((m: any) => <div class="w"><section class={`a-mod m-${m.kind} s-${m.k}`} aria-label={S[m.k]}>
+    <h2 class="a-sh"><a href={`${p}/${m.k}/`}>{S[m.k]}</a><a class="more" href={`${p}/${m.k}/`}>{G.more}</a></h2>
+    {m.kind === 'feature' && <div class="a-ftr rev">
+      <a class="big" href={m.big.href}><Pic id={m.big.id} lang={lang} big sizes="(max-width: 860px) 100vw, 700px" /><span class="a-k">{lab(m.big.d, false)}</span><h3>{m.big.d.title}</h3><p>{whole(m.big.d.standfirst, 170)}</p></a>
+      <div class="side">{m.side.map((x: any) => <a href={x.href}><Pic id={x.id} lang={lang} /><span class="a-k">{lab(x.d, false)}</span><h4>{x.d.title}</h4></a>)}</div>
+      {m.more.length > 0 && <div class="more3">{m.more.map((x: any) => <a href={x.href}><span class="a-k">{lab(x.d, false)}</span><h4>{x.d.title}</h4></a>)}</div>}
+    </div>}
+    {m.kind === 'cards' && <div class="a-cards">{m.cards.map((x: any) => <a href={x.href}>{hasTile(x.id) && !oldCard(x.id) && <Pic id={x.id} lang={lang} />}<span class="a-k">{lab(x.d, false)}</span><h4>{x.d.title}</h4></a>)}</div>}
+    {m.kind === 'text' && <div class="a-txt">
+      <a class="lead" href={m.lead.href}><span class="a-k">{lab(m.lead.d, false)}</span><h3>{m.lead.d.title}</h3><p>{whole(m.lead.d.standfirst, 220)}</p></a>
+      <div class="rest">{m.rest.map((x: any) => <a href={x.href}><span class="a-k">{lab(x.d, false)}</span><h4>{x.d.title}</h4></a>)}</div>
+    </div>}
+  </section></div>)}
+
+  {opinion3.length >= 2 && <section class="a-op" aria-labelledby="op-h">
+    <div class="w">
+      <h2 class="a-sh" id="op-h"><a href={`${p}/opinion/`}>{(HUBS as any).opinion[lang]}</a><a class="more" href={`${p}/opinion/`}>{G.more}</a></h2>
+      <div class="a-opg">{opinion3.map((x: any) => <a href={x.href}><span class="a-k">{S[x.d.section]}</span><h3>{x.d.title}</h3><p>{whole(x.d.standfirst, 150)}</p></a>)}</div>
     </div>
   </section>}
 
   <div class="w">
-    <div class="a-g4">
-      {row2.map((k) => <section class="c" aria-label={S[k]}>
-        <h2 class="a-sh"><a href={`${p}/${k}/`}>{S[k]}</a><a class="more" href={`${p}/${k}/`}>{G.more}</a></h2>
-        {blocks[k].head && <a class="a-hl2" href={blocks[k].head.href}><Pic id={blocks[k].head.id} lang={lang} ratio="3/2" square={false} sizes="104px" /><div><span class="a-k">{lab(blocks[k].head.d, false)}</span><h3>{blocks[k].head.d.title}</h3></div></a>}
-        <div class="a-fill">{blocks[k].rest.map((x: any) => <a class="a-l" href={x.href}><span class="a-k">{lab(x.d, false)}</span><h3>{x.d.title}</h3></a>)}</div>
-      </section>)}
-      <section class="c" aria-labelledby="op-h">
-        <h2 class="a-sh" id="op-h"><a href={`${p}/opinion/`}>{(HUBS as any).opinion[lang]}</a><a class="more" href={`${p}/opinion/`}>{G.more}</a></h2>
-        {opinion.head && <a class="a-hl2" href={opinion.head.href}><Pic id={opinion.head.id} lang={lang} ratio="3/2" square={false} sizes="104px" /><div><span class="a-k">{S[opinion.head.d.section]}</span><h3>{opinion.head.d.title}</h3></div></a>}
-        <div class="a-fill">{opinion.rest.map((x: any) => <a class="a-l" href={x.href}><span class="a-k">{S[x.d.section]}</span><h3>{x.d.title}</h3></a>)}</div>
-      </section>
-    </div>
-
     <div class="a-g4 a-tr">
       {trackers.map((e: any) => <a class="c" href={urlOf(e.data)}><span class="a-k">{G.tracker}</span><h3>{e.data.title}</h3><p>{whole(e.data.standfirst, 130)}</p><p>{t.updated} {fmtDate(e.data.updated ?? e.data.published, lang)}</p></a>)}
       <div class="c" id="newsletter"><span class="a-k">{G.nl}</span><h3>{t.newsletterTitle}</h3><p>{t.newsletterText}</p>
