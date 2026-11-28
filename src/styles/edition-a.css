@@ -310,7 +310,7 @@ a.a-l:hover,a.a-st:hover,a.a-mr:hover,.a-rel a:hover,.a-hl2:hover,.a-lead a:hove
 
 /* ===== Colour and type, option 2 (owner, November 28, 2026): bands, section colours, Inter for labels ===== */
 :root{--s-politics:#cc0000;--s-states:#0b7a55;--s-elections:#c2540a;--s-law:#1f3c88;--s-policy:#00796b;--s-economy:#8a5a00;--s-world:#6a2c91;--navy:#0f2340;--brick:#b30000}
-.ahome .a-k,.ahome .a-sh,.ahome .a-sh a,.ahome .a-sts,.ahome .a-eltr p,.ahome .on,.ahome .fv{font-family:Inter,'Noto Sans Devanagari',system-ui,sans-serif;letter-spacing:.05em}
+.ahome .a-k,.ahome .a-sh,.ahome .a-sh a,.ahome .a-sts,.ahome .a-eltr p,.ahome .on,.ahome .fv{font-family:var(--f-body);letter-spacing:.05em}
 .ahome .a-k{font-weight:700;font-size:11.5px}
 .ahome .a-sh{font-weight:700;font-size:15px;letter-spacing:.06em}
 /* the section's colour on its heading, its square and the labels in its module */
@@ -405,3 +405,8 @@ a.a-l:hover,a.a-st:hover,a.a-mr:hover,.a-rel a:hover,.a-hl2:hover,.a-lead a:hove
  .a-lead .a-ov h1{font-size:22px;line-height:1.26}
  :lang(hi) .a-lead .a-ov h1{font-size:21px;line-height:1.45}
 }
+
+/* Google Sans Flex runs wider than PT Serif: headlines one step tighter so pages keep their length (owner, November 28, 2026). */
+h1,h2,h3,h4{letter-spacing:-.01em}
+.a-lead .a-ov h1{font-size:29px;letter-spacing:-.015em}
+@media(max-width:700px){.a-lead .a-ov h1{font-size:21px}}

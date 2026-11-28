@@ -1,4 +1,4 @@
-// Font check (owner, November 8): every visible piece of text, buttons and inputs included, must render in PT Serif
+// Font check (owner, November 28, 2026): every visible piece of text, buttons and inputs included, must render in Google Sans Flex (Hindi: GN Devanagari, the self-hosted Noto Sans Devanagari). Was PT Serif (November 8).
 // (or Noto Serif Devanagari). Usage after a build: node newsroom/scripts/check_fonts.cjs / /hi/ /states/<id>/ ...
 const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path');const root='/home/claude/gandhinews/dist';
 const T={'.html':'text/html','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.woff2':'font/woff2','.jpg':'image/jpeg','.png':'image/png','.json':'application/json'};

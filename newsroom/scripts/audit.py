@@ -590,7 +590,7 @@ STYLE_JS = r"""
   const grey = (c) => { const m = c.match(/rgba?\(([^)]+)\)/); if (!m) return null; const [r,g,b,a=1] = m[1].split(',').map(Number);
     const neutral = Math.max(r,g,b) - Math.min(r,g,b) <= 14; const avg = (r+g+b)/3;
     return { r, g, b, a, isGrey: neutral && avg > 24 && avg < 235, translucent: a < 0.999 }; };
-  const okFont = (f) => /^\s*["']?(PT Serif|Roboto|Noto Serif Devanagari|Noto Sans Devanagari|Noto Serif|Google Sans|Inter)["']?\s*(,|$)/i.test(f);
+  const okFont = (f) => /^\s*["']?(Google Sans Flex|GN Devanagari|PT Serif|Roboto|Noto Serif Devanagari|Noto Sans Devanagari|Noto Serif|Google Sans|Inter)["']?\s*(,|$)/i.test(f);
   const seen = new Set(); const sizes = new Set();
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
