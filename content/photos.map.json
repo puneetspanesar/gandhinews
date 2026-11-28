@@ -3469,5 +3469,29 @@
    "subj": "3e1f1f1e1e000000",
    "credit": "Photos: PIB; IM3847 / Wikimedia Commons; Shagil Kannur / Wikimedia Commons"
   }
+ },
+ "jute-commissioner-raw-jute-stock-limits-sell-excess-december-10": {
+  "id": "o-jute-commissioner-raw-jute-stock-limits-sell-excess-december-10",
+  "src": "/photos/o-jute-commissioner-raw-jute-stock-limits-sell-excess-december-10-1280.jpg",
+  "src800": "/photos/o-jute-commissioner-raw-jute-stock-limits-sell-excess-december-10-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 3600,
+  "credit": "Photo: Shafi fotumcatcher / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "A jute farmer stripping fibre beside bundles of raw jute in West Bengal (file photo)",
+  "alt_hi": "पश्चिम बंगाल में कच्चे जूट के गट्ठरों के पास रेशा निकालता एक जूट किसान (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:A_jute_farmer_in_the_flooded_fields_of_West_Bengal.jpg",
+  "treated": {
+   "src": "/photos/t-jute-commissioner-raw-jute-stock-limits-sell-excess-december-1280.jpg",
+   "src800": "/photos/t-jute-commissioner-raw-jute-stock-limits-sell-excess-december-640.jpg",
+   "cutout": false,
+   "with": [
+    "gst-explained-slabs-council-revenue-sharing"
+   ],
+   "kind": "photo",
+   "subj": "7f3f1e1c06e68010",
+   "credit": "Photos: Shafi fotumcatcher / Wikimedia Commons; P.K.Niyogi / Wikimedia Commons"
+  }
  }
 }

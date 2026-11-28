@@ -1,0 +1,19 @@
+{
+ "run": "hourly-18",
+ "start": "2026-11-28T17:43:55+05:30",
+ "end": "2026-11-28T17:57:53+05:30",
+ "summary": "Evening edition: raw jute stock limits news",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": null,
+ "fixed_by_run": [
+  {
+   "id": "jute-commissioner-raw-jute-stock-limits-sell-excess-december-10",
+   "why": "Rule 14: the story names an outlet. The English body says 'On April 20, Akashvani reported that the ministry had cut the limit...' and the Hindi says 'आकाशवाणी ने बताया'. The April nil limit, which the 'fourth set of limits' framing depends on, rests only on that outlet's report.",
+   "done": "No official April 2026 order or PIB release was found. Dropped the April step and the outlet's name from both languages (body, timeline, key point), changed 'fourth set of limits' to wording the official record supports, removed the broadcaster's link from sources and recorded it in verification notes."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
