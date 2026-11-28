@@ -1,0 +1,91 @@
+{
+  "k1": {
+    "query": "raw jute fibre bundles India",
+    "candidates": []
+  },
+  "k2": {
+    "query": "jute farmer West Bengal",
+    "candidates": [
+      {
+        "n": 0,
+        "title": "File:A jute farmer in the flooded fields of West Bengal.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:A_jute_farmer_in_the_flooded_fields_of_West_Bengal.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/A_jute_farmer_in_the_flooded_fields_of_West_Bengal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 3600,
+        "height": 2400,
+        "licence": "CC BY-SA 4.0",
+        "author": "Shafi fotumcatcher",
+        "credit": "Own work",
+        "date": "2024-09-28 08:51:08",
+        "description": "A jute farmer in the flooded fields of West Bengal, working with bare hands despite the rain — a powerful glimpse into rural resilience and the rhythm of traditional farming.",
+        "thumb": "k2-0.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/A_jute_farmer_in_the_flooded_fields_of_West_Bengal.jpg/1600px-A_jute_farmer_in_the_flooded_fields_of_West_Bengal.jpg"
+      }
+    ]
+  },
+  "k3": {
+    "query": "jute mill Kolkata",
+    "candidates": [
+      {
+        "n": 0,
+        "title": "File:Raw Jute Mill - Calcutta.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Raw_Jute_Mill_-_Calcutta.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Raw_Jute_Mill_-_Calcutta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 1200,
+        "height": 771,
+        "licence": "CC BY 4.0",
+        "author": "Thacker Spink &amp; Co. Kolkata",
+        "credit": "https://www.paperjewels.org/postcard/raw-jute-mill-calcutta",
+        "date": "1908",
+        "description": "Jute was one of the major agricultural products during the Raj and for some period afterwards, with most of the crop grown in East Bengal, and the fiber processed in mills in and around Kolkata. Jute ",
+        "thumb": "k3-0.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Raw_Jute_Mill_-_Calcutta.jpg"
+      },
+      {
+        "n": 1,
+        "title": "File:Nahapiet jute factory at Postagola.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Nahapiet_jute_factory_at_Postagola.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Nahapiet_jute_factory_at_Postagola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 960,
+        "height": 603,
+        "licence": "Public domain",
+        "author": "Fritz Kapp",
+        "credit": "The Bangladeshi-Armenian Harneys of Dhaka",
+        "date": "1907",
+        "description": "A jute factory, Nahapiet &amp; Co’s, at Postagola in old Dhaka, owned by Nahapiet Armenian family of Dhaka",
+        "thumb": "k3-1.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Nahapiet_jute_factory_at_Postagola.jpg"
+      },
+      {
+        "n": 2,
+        "title": "File:Sorting jute.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sorting_jute.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sorting_jute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 756,
+        "height": 1200,
+        "licence": "CC BY 4.0",
+        "author": "Imperial Institute, London",
+        "credit": "https://www.paperjewels.org/postcard/sorting-jute",
+        "date": "1908",
+        "description": "A moody postcard illustrating a manufacturing step in the jute export industry. Jute packaging materials were used around the world, particularly in gunny bags. In the 19th century raw jute was export",
+        "thumb": "k3-2.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Sorting_jute.jpg"
+      },
+      {
+        "n": 3,
+        "title": "File:Prabartak Jute Mills Limited - Kamarhati - North 24 Parganas 2012-04-11 9729.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Prabartak_Jute_Mills_Limited_-_Kamarhati_-_North_24_Parganas_2012-04-11_9729.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Prabartak_Jute_Mills_Limited_-_Kamarhati_-_North_24_Parganas_2012-04-11_9729.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 4096,
+        "height": 2720,
+        "licence": "CC BY-SA 3.0",
+        "author": "Biswarup Ganguly",
+        "credit": "Own work",
+        "date": "2012-04-11 17:29:20",
+        "description": "photographed in greater Kolkata.",
+        "thumb": "k3-3.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Prabartak_Jute_Mills_Limited_-_Kamarhati_-_North_24_Parganas_2012-04-11_9729.JPG/1600px-Prabartak_Jute_Mills_Limited_-_Kamarhati_-_North_24_Parganas_2012-04-11_9729.JPG"
+      }
+    ]
+  }
+}
