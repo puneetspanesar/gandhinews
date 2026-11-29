@@ -1,0 +1,24 @@
+{
+ "run": "hourly-07",
+ "start": "2026-11-29T06:43:31+05:30",
+ "end": "2026-11-29T07:07:18+05:30",
+ "summary": "Morning edition: INDIA bloc to oppose delimitation bill; bottled water testing rules explained",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "india-bloc-oppose-delimitation-bill-kharge-sc-st-seats",
+   "why": "Main picture of Mallikarjun Kharge is a soft, low-resolution video grab: the face is blurry, a microphone covers his chin and a second man's face is cut off at the frame edge. As the homepage lead it looks grainy and lazy. Text also needs fixes: (1) the Hindi `development` says the decision was taken 'विशेष बैठक में' (in the special sitting), while the English says the bloc will oppose the bill in the special sitting; the twins differ; (2) 'after a meeting of the alliance's floor leaders' is not in the AICC transcript, which says only 'a meeting of opposition parties to discuss the special session strategy'; (3) 'an amendment passed now would work from the 2011 census' is inexact: the bill uses the census published on the date of commencement, which the Centre notifies, so it should say 'if it came into force now'; (4) the key point calls SC/ST seats Kharge's 'main objection', but in the transcript his first point was that the 850 seats are a grab for permanent power, with SC/ST second.",
+   "done": "Picture replaced with the sharp library portrait of Kharge (quick_photo pick). Both languages: 'opposition party leaders'; 'if the amendment came into force now'; Kharge's 850-seat charge now given first with his own words, SC/ST second, also in the key point; Hindi development rewritten to match the English."
+  },
+  {
+   "id": "packaged-drinking-water-testing-rules-explained-bisleri-fssai",
+   "why": "The standfirst (EN and HI, also shown on the homepage card) says 'Since January 1, 2026 bottled water makers no longer need the BIS mark'. That is false. FSSAI's December 17, 2025 order says the mandatory BIS certification was removed on October 17, 2024. January 1, 2026 is only when the testing scheme took effect, and the piece's own body and graphic say October 17, 2024. The facts box (EN and HI) also lists 'coliform, faecal streptococci and S. aureus, Pseudomonas, Salmonella and Shigella, Vibrio and four other microbial tests', which makes nine. Table 1 has eight rows: those five plus sulphite reducing anaerobes, aerobic microbial count, and yeast and mould, so the number is three, not four.",
+   "done": "Standfirst in both languages now says the BIS mark has not been needed since October 17, 2024 and testing has applied since January 1, 2026; 'four other' changed to 'three other' in both facts boxes."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

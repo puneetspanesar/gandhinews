@@ -3558,5 +3558,73 @@
   "alt": "Tata Sons Executive Chairman N. Chandrasekaran (file photo)",
   "alt_hi": "टाटा संस के कार्यकारी अध्यक्ष एन. चंद्रशेखरन (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Natarajan_Chandrasekaran_-_India_Economic_Summit_2011.jpg"
+ },
+ "india-bloc-oppose-delimitation-bill-kharge-sc-st-seats": {
+  "id": "r-india-bloc-oppose-delimitation-bill-kharge-sc-st-seats",
+  "src": "/photos/r-india-bloc-oppose-delimitation-bill-kharge-sc-st-seats-1280.jpg",
+  "src800": "/photos/r-india-bloc-oppose-delimitation-bill-kharge-sc-st-seats-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Photo: Ministry of Railways / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Mallikarjun Kharge (file photo)",
+  "alt_hi": "मल्लिकार्जुन खड़गे (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Shri_Mallikarjun_Kharge_takes_over_the_charge_of_Union_Minister_for_Railways,_in_New_Delhi_on_June_19,_2013_(cropped).jpg",
+  "treated": {
+   "src": "/photos/t-india-bloc-oppose-delimitation-bill-kharge-sc-st-seats-1280.jpg",
+   "src800": "/photos/t-india-bloc-oppose-delimitation-bill-kharge-sc-st-seats-640.jpg",
+   "cutout": true,
+   "with": [
+    "delimitation-bill-2026-seats-by-state-50-per-cent-explained",
+    "special-intensive-revision-how-to-check-your-name",
+    "election-commission"
+   ],
+   "kind": "photo",
+   "subj": "207672f3f7f7e",
+   "credit": "Photos: Ministry of Railways / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Fotokannan / Wikimedia Commons; Shagil Kannur / Wikimedia Commons"
+  }
+ },
+ "packaged-drinking-water-testing-rules-explained-bisleri-fssai": {
+  "id": "s-packaged-drinking-water-testing-rules-explained-bisleri-fssai",
+  "src": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-en-3x2-1280.jpg",
+  "src800": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Coliform test every month, every test twice a year",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: कोलीफ़ॉर्म जांच हर महीने, हर जांच साल में दो बार",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-hi-3x2-1280.jpg",
+    "src800": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-en-t-1280.jpg",
+    "src800": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-hi-t-1280.jpg",
+    "src800": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-en-1280.jpg",
+    "src800": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-hi-1280.jpg",
+    "src800": "/photos/s-packaged-drinking-water-testing-rules-explained-bisleri-fssai-hi-640.jpg"
+   }
+  },
+  "ihash": "2d5ba373f35d"
  }
 }

@@ -127,3 +127,5 @@ The Nationalist Congress Party (Sharad Pawar) voted against the April bill. In J
 ## What happens next
 
 The bill has to be introduced and passed by two-thirds in both Houses in the special sitting, and then ratified by at least half the state legislatures, because it changes how states are represented in Parliament. A separate law will have to set up the Delimitation Commission that does the work.
+
+*Update, November 29, 2026: the INDIA bloc decided on November 28 to oppose the bill together. [Read our report](/elections/india-bloc-oppose-delimitation-bill-kharge-sc-st-seats/).*
