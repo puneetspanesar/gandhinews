@@ -3626,5 +3626,75 @@
    }
   },
   "ihash": "2d5ba373f35d"
+ },
+ "sonia-gandhi-1980-electoral-roll-citizenship-1983-police-report-court": {
+  "id": "o-sonia-gandhi-1980-electoral-roll-citizenship-1983-police-report-court",
+  "src": "/photos/o-sonia-gandhi-1980-electoral-roll-citizenship-1983-police-report-court-1280.jpg",
+  "src800": "/photos/o-sonia-gandhi-1980-electoral-roll-citizenship-1983-police-report-court-640.jpg",
+  "width": 1280,
+  "height": 852,
+  "srcWidth": 844,
+  "credit": "Photo: Ricardo Stuckert/PR / Wikimedia Commons",
+  "licence": "CC BY 3.0 br",
+  "alt": "Sonia Gandhi (file photo)",
+  "alt_hi": "सोनिया गांधी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Gandhisonia05052007.jpg",
+  "treated": {
+   "src": "/photos/t-sonia-gandhi-1980-electoral-roll-citizenship-1983-police-rep-1280.jpg",
+   "src800": "/photos/t-sonia-gandhi-1980-electoral-roll-citizenship-1983-police-rep-640.jpg",
+   "cutout": true,
+   "with": [
+    "foreign-divorce-explained-bigamy-section-13-cpc-supreme-court",
+    "election-commission",
+    "elections-2027"
+   ],
+   "kind": "photo",
+   "subj": "c4d4f0f8f0f0c0c8",
+   "credit": "Photos: Ricardo Stuckert/PR / Wikimedia Commons; Pinakpani / Wikimedia Commons; Shagil Kannur / Wikimedia Commons; Photo Division, Ministry of Information & Broadcasting, / Wikimedia Commons"
+  }
+ },
+ "delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order": {
+  "id": "s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order",
+  "src": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-en-3x2-1280.jpg",
+  "src800": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Cameras for KYC, and nothing more",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: कैमरे केवाईसी के लिए, इससे ज़्यादा नहीं",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-hi-3x2-1280.jpg",
+    "src800": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-en-t-1280.jpg",
+    "src800": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-hi-t-1280.jpg",
+    "src800": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-en-1280.jpg",
+    "src800": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-hi-1280.jpg",
+    "src800": "/photos/s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order-hi-640.jpg"
+   }
+  },
+  "ihash": "e59e7db3445d",
+  "nophoto": "no free photo of the Delhi High Court building: quick_photo none; finder 13 found only the Calcutta High Court and 2016 anniversary event shots"
  }
 }
