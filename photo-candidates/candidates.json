@@ -1,0 +1,49 @@
+{
+  "k1": {
+    "query": "M. K. Stalin speech",
+    "candidates": []
+  },
+  "k2": {
+    "query": "Stalin DMK rally",
+    "candidates": []
+  },
+  "k3": {
+    "query": "Udhayanidhi Stalin M. K. Stalin",
+    "candidates": []
+  },
+  "k4": {
+    "query": "Kanimozhi Stalin",
+    "candidates": [
+      {
+        "n": 0,
+        "title": "File:The Prime Minister, Shri Narendra Modi consoles and shares few words with daughter of Kalaignar Karunanidhi M. Kanimozhi and son M.K. Stalin, in Chennai on August 08, 2018.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister,_Shri_Narendra_Modi_consoles_and_shares_few_words_with_daughter_of_Kalaignar_Karunanidhi_M._Kanimozhi_and_son_M.K._Stalin,_in_Chennai_on_August_08,_2018.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Prime_Minister%2C_Shri_Narendra_Modi_consoles_and_shares_few_words_with_daughter_of_Kalaignar_Karunanidhi_M._Kanimozhi_and_son_M.K._Stalin%2C_in_Chennai_on_August_08%2C_2018.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 2200,
+        "height": 1499,
+        "licence": "GODL-India",
+        "author": "Prime Minister's Office",
+        "credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of In",
+        "date": "2018-08-08 11:14:50",
+        "description": "The Prime Minister, Shri Narendra Modi consoles and shares few words with daughter of Kalaignar Karunanidhi M. Kanimozhi and son M.K. Stalin, in Chennai on August 08, 2018.",
+        "thumb": "k4-0.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Prime_Minister%2C_Shri_Narendra_Modi_consoles_and_shares_few_words_with_daughter_of_Kalaignar_Karunanidhi_M._Kanimozhi_and_son_M.K._Stalin%2C_in_Chennai_on_August_08%2C_2018.JPG/1600px-thumbnail.jpg"
+      },
+      {
+        "n": 1,
+        "title": "File:The Prime Minister, Shri Narendra Modi consoles and shares few words with daughter of Kalaignar Karunanidhi M. Kanimozhi and son M.K. Stalin, in Chennai on August 08, 2018 1.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister,_Shri_Narendra_Modi_consoles_and_shares_few_words_with_daughter_of_Kalaignar_Karunanidhi_M._Kanimozhi_and_son_M.K._Stalin,_in_Chennai_on_August_08,_2018_1.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/The_Prime_Minister%2C_Shri_Narendra_Modi_consoles_and_shares_few_words_with_daughter_of_Kalaignar_Karunanidhi_M._Kanimozhi_and_son_M.K._Stalin%2C_in_Chennai_on_August_08%2C_2018_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 2200,
+        "height": 1802,
+        "licence": "GODL-India",
+        "author": "Prime Minister's Office",
+        "credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of In",
+        "date": "2018-08-08 11:14:40",
+        "description": "The Prime Minister, Shri Narendra Modi consoles and shares few words with daughter of Kalaignar Karunanidhi M. Kanimozhi and son M.K. Stalin, in Chennai on August 08, 2018.",
+        "thumb": "k4-1.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/The_Prime_Minister%2C_Shri_Narendra_Modi_consoles_and_shares_few_words_with_daughter_of_Kalaignar_Karunanidhi_M._Kanimozhi_and_son_M.K._Stalin%2C_in_Chennai_on_August_08%2C_2018_1.JPG/1600px-thumbnail.jpg"
+      }
+    ]
+  }
+}
