@@ -53,8 +53,15 @@ const [L] = takeTop([...pinned.slice(0, 1), ...front.filter(isPhoto), ...front],
 shown.add(photoKey(L.id) ?? '');
 // Under the lead: the pieces it names as related first, then the newest.
 const relOfLead = (L.d.related ?? []).map((id: string) => byId.get(id)).filter(Boolean);
-const leadLinks = takeTop([...relOfLead, ...front], 6);
-const second = takePic(front.filter(pic), 2, true);
+const leadLinks = takeTop([...relOfLead, ...front], 3);
+// Top of the page, option 3 (owner, November 29, 2026): the lead on a black panel with its picture beside it, then three
+// themed columns, each one pictured piece and two headlines. Brand colours only: black, white and the red.
+const COLS = [['law'], ['policy', 'economy'], ['states', 'world', 'politics']].map((secs) => {
+  const pool = front.filter((e: any) => secs.includes(e.data.section));
+  const head = takePic(pool.filter(pic), 1); const rest = take(pool, head.length ? 2 : 3);
+  return { secs, head: head[0], rest };
+});
+const COLT = hi ? ['अदालत', 'नीति और अर्थव्यवस्था', 'राज्य और दुनिया'] : ['Courts', 'Policy and economy', 'States and the world'];
 const rests = (L.d.sources ?? []).find((s: any) => s.primary);
 const latest = take(all, hi ? 7 : 6);
 const explained = take(all.filter((e: any) => e.data.type === 'explainer'), 3);
@@ -112,30 +119,22 @@ const vclass = (d: any) => (d.factcheck ? `v-${verdictKey(d.factcheck.verdict)}`
   <div class="w">
     {justIn && <a class="a-dev" href={justIn.href} data-ts={+new Date(justIn.d.published)}><b>{G.just}</b><span>{justIn.d.title}</span></a>}
 
-    <div class="a-top">
-      <section class="a-col a-lat" aria-labelledby="lat-h">
-        <h2 class="a-sh" id="lat-h"><a href={`${p}/latest/`}>{G.latest}</a><a class="more" href={`${p}/latest/`}>{G.more}</a></h2>
-        <div class="a-fill">{latest.map((x: any) => <a class="a-l" href={x.href}><span class="a-k">{lab(x.d)}</span><h3>{x.d.title}</h3><p class="dk">{whole(x.d.standfirst, 90)}</p></a>)}</div>
-      </section>
-
-      <section class="a-col a-lead" aria-labelledby="lead-h">
-        <a href={L.href}>
-          <Pic id={L.id} lang={lang} big eager sizes="(max-width: 860px) 100vw, 660px" />
-          <div class="a-ov"><span class="a-k"><span>{lab(L.d)}</span></span>
-          <h1 id="lead-h"><span>{L.d.title}</span></h1></div>
-        </a>
+    <section class="a-top3" aria-labelledby="lead-h">
+      <div class="pn">
+        <span class="a-k">{lab(L.d)}</span>
+        <a href={L.href}><h1 id="lead-h">{L.d.title}</h1></a>
         <p class="sf">{L.d.standfirst}</p>
-        {rests && <p class="on"><b>{G.rests}:</b> {rests.title}</p>}
-        {leadLinks.length > 0 && <div class="a-rel">{leadLinks.map((x: any) => <a href={x.href}><span>{pre(x.d)}{x.d.title}<em class="dk">{whole(x.d.standfirst, 110)}</em></span></a>)}</div>}
-      </section>
-
-      <div class="a-col a-side">
-        {second.map((x: any) => <a class="a-st" href={x.href}><Pic id={x.id} lang={lang} /><span class="a-k">{lab(x.d)}</span><h2 style="font-size:18px;line-height:1.22;margin-top:4px">{x.d.title}</h2></a>)}
-        {explained.length > 0 && <>
-          <h2 class="a-sh"><a href={`${p}/explained/`}>{(HUBS as any).explained[lang]}</a><a class="more" href={`${p}/explained/`}>{G.more}</a></h2>
-          <div class="a-fill">{explained.map((x: any, i: number) => <a class="a-mr" href={x.href}><b>{i + 1}</b><span>{x.d.title}<em class="dk">{whole(x.d.shortAnswer ?? x.d.standfirst, 90)}</em></span></a>)}</div>
-        </>}
+        {leadLinks.length > 0 && <div class="rl">{leadLinks.map((x: any) => <a href={x.href}>{pre(x.d)}{x.d.title}</a>)}</div>}
       </div>
+      <a class="pp" href={L.href}><Pic id={L.id} lang={lang} big eager sizes="(max-width: 860px) 100vw, 700px" /></a>
+    </section>
+
+    <div class="a-cols3">
+      {COLS.map((c: any, i: number) => <section aria-label={COLT[i]}>
+        <h2 class="a-sh"><a href={`${p}/${c.secs[0]}/`}>{COLT[i]}</a></h2>
+        {c.head && <a class="hd" href={c.head.href}><Pic id={c.head.id} lang={lang} /><span class="a-k">{lab(c.head.d)}</span><h3>{c.head.d.title}</h3></a>}
+        {c.rest.map((x: any) => <a class="hl" href={x.href}><h4>{x.d.title}</h4></a>)}
+      </section>)}
     </div>
 
     {four.length === 4 && <section class="a-four" aria-label={hi ? 'और खबरें' : 'More stories'}>
