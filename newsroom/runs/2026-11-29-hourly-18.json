@@ -1,0 +1,20 @@
+{
+ "run": "hourly-18",
+ "start": "2026-11-29T17:44:16+05:30",
+ "end": "2026-11-29T18:11:47+05:30",
+ "summary": "Evening: Stalin rebuffs INDIA bloc on delimitation (lead); Gavai collegium letter explained; 1971 fact check held for picture",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "stalin-delimitation-bill-1971-population-claim",
+   "kind": "picture",
+   "why": "Main picture is the September 2024 file photo of Stalin greeting Prime Minister Narendra Modi. Modi has no part in this fact check, which is about Stalin's '1971 population' claim, but he takes up half the frame. Pairing the two on a story about the DMK backing the government's bill suggests an alliance the piece never reports. This same photo was rejected as the lead picture in the previous check.",
+   "fix": "Use a clear photo of M. K. Stalin alone, ideally speaking (for example at the November 28 DMK MPs' meeting at Anna Arivalayam, or a labelled file photo), and update the alt and caption in English and Hindi."
+  }
+ ],
+ "fixed_by_run": null,
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

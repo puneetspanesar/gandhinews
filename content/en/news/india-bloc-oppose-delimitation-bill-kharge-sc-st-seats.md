@@ -106,3 +106,5 @@ In April the government's Constitution (131st Amendment) Bill, which would also 
 ## What happens next
 
 The Lok Sabha sits from **Monday, November 30**, and the Rajya Sabha from December 2; the sitting is due to end on December 3. A constitutional amendment needs a majority of each House's total membership and two-thirds of the members present and voting. With all 540 present members of the Lok Sabha voting, [two-thirds is 360](/elections/delimitation-bill-361-votes-needed-two-thirds-claim/). Reported counts put the NDA at about 320 members; even with the DMK's 22, that is short of 360, so the government still needs votes from parties outside both camps if the rest of the INDIA bloc votes as Kharge has said. If both Houses pass it, at least half the state legislatures must then ratify it.
+
+**Update, November 29, 6 pm IST:** M. K. Stalin publicly refused Rahul Gandhi's appeal before INDIA bloc leaders met him in Chennai. [Read the latest](/elections/stalin-rebuffs-india-bloc-chennai-delimitation-bill-brs-ncp-sp/).

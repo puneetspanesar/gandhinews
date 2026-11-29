@@ -6,7 +6,7 @@ section: law
 format_label: "Law / Tata Sons"
 topics: []
 title: "Bombay High Court lets Tata Sons hold its November 30 board meeting, refusing the Tata Trusts' plea over Chandrasekaran's reappointment"
-standfirst: "The two largest Tata Trusts say a chairman's casting vote could not carry N. Chandrasekaran's five-year reappointment when their own nominee directors were split. The court gave no interim relief, made the meeting's decisions subject to the case and listed it for January 21, 2027."
+standfirst: "The two largest Tata Trusts say a chairman's casting vote could not carry Natarajan Chandrasekaran's five-year reappointment when their own nominee directors were split. The court gave no interim relief, made the meeting's decisions subject to the case and listed it for January 21, 2027."
 published: 2026-11-28T22:31:00+05:30
 location: Mumbai
 keyPoints:
@@ -55,7 +55,7 @@ verification:
   notes:
     - "Everything about the hearing, the parties' arguments, the September 17 minutes and the directions is from the signed 21-page order of Justice Abhay Ahuja dated November 27, 2026 (digitally signed November 28, 16:56 IST; uploaded on the High Court's system the same day), downloaded and read in full on November 28. The PDF is Bar and Bench's copy; the court website's copy was not opened."
     - "The order gives the Trusts' holding as '65% / 66%'; the copy says about 65 to 66 per cent."
-    - "Para 27 of the order says the reappointment takes effect 'from 27th February, 2027', while the resolution it quotes and para 24 say February 21, 2027. The copy uses February 21, the date in the resolution."
+    - "Para 27 of the order says the reappointment takes effect 'from February 27, 2027', while the resolution it quotes and para 24 say February 21, 2027. The copy uses February 21, the date in the resolution."
     - "Defendant 6 is Venu Srinivasan and Defendant 7 is Noel Tata, both Trust nominee directors, per the minutes quoted in the order (Srinivasan voted for, Noel Tata against). Agenda chairman Harish Manwani."
     - "The order does not say whether the Charity Commissioner's permission question has been decided; it is left for the hearing. The copy says so."
     - "No statement from Tata Sons or the Trusts after the order was found; the copy uses only what their counsel argued in court."
@@ -68,7 +68,7 @@ Tata Sons can go ahead with its board meeting on Monday, November 30. The Bombay
 
 ## The vote at the heart of it
 
-The fight is over one board vote. On September 17, Tata Sons' board reappointed Chandrasekaran as Executive Chairman "with substantial powers of management" for five years, **from February 21, 2027 to February 20, 2032**. According to the minutes quoted in the order, four directors, Harish Manwani, Venu Srinivasan, Anita Marangoly George and Saurabh Agrawal, voted for it, Noel Tata voted against, and Chandrasekaran did not vote.
+The fight is over one board vote. On September 17, Tata Sons' board reappointed Chandrasekaran as Executive Chairman "with substantial powers of management" for five years, **from February 21, 2027, to February 20, 2032**. According to the minutes quoted in the order, four directors, Harish Manwani, Venu Srinivasan, Anita Marangoly George and Saurabh Agrawal, voted for it, Noel Tata voted against, and Chandrasekaran did not vote.
 
 Srinivasan and Noel Tata are the two directors nominated by the Trusts under Article 104B of the company's Articles of Association. They split one each. Manwani, chairing that item, then used **his casting vote** to carry the resolution. Noel Tata had objected at the meeting that "a casting vote could not override or defeat the affirmative vote of a nominee Director or the veto available to a nominee Director", the minutes record.
 
