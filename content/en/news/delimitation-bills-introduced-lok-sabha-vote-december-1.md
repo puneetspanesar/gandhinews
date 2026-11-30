@@ -24,7 +24,7 @@ hero:
   overlay:
     value: "Vote at 4 pm, December 1"
 upcoming: {date: 2026-12-01, en: "Lok Sabha votes on the Constitution (132nd Amendment) Bill at 4 pm", hi: "लोकसभा में संविधान (132वां संशोधन) विधेयक पर शाम 4 बजे मतदान"}
-related: [delimitation-bill-2026-seats-by-state-50-per-cent-explained, delimitation-bill-361-votes-needed-two-thirds-claim]
+related: [trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule]
 seo:
   title: "Delimitation bills introduced in Lok Sabha; vote on Dec 1"
   description: "The Constitution (132nd Amendment) Bill was introduced on November 30 amid opposition protests. The Lok Sabha debates it for 14 hours and votes on December 1 at 4 pm."

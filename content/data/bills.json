@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Bills in Parliament tracker",
-    "as_of": "2026-10-11",
+    "as_of": "2026-11-30",
     "compiled_by": "Gandhi News editorial desk",
     "default_source": "PRS Legislative Research bill pages (no publication date; accessed 11 Oct 2026)",
-    "count": 35,
+    "count": 36,
     "stage_values": {
       "in_committee": "referred to a committee, report not yet presented",
       "committee_reported": "committee has reported; Bill pending in the House",
@@ -12,7 +12,8 @@
       "assent": "Presidential assent confirmed",
       "in_force": "assent given and Act in force",
       "negatived": "defeated in a vote",
-      "infructuous": "withdrawn or dropped; listed as infructuous by PRS"
+      "infructuous": "withdrawn or dropped; listed as infructuous by PRS",
+      "pending": "introduced; before the House, not referred to a committee"
     },
     "notes": [
       "Dates are ISO (YYYY-MM-DD); '2026-08' means the month is known but not the day.",
@@ -901,6 +902,32 @@
       "summary": "Applies the simultaneous elections scheme to Union Territories with legislatures.",
       "source_url": "https://newsonair.gov.in/lok-sabha-extends-tenure-of-jpc-on-one-nation-one-election/",
       "notes": "Not one of the 32 Bills in the research table; added for completeness. PRS page not opened; ministry and referral date not confirmed. Source is News On AIR / politics research file."
+    },
+    {
+      "id": "constitution-132nd-amendment-2026",
+      "name": "Constitution (132nd Amendment) Bill, 2026",
+      "ministry": "Law and Justice",
+      "house_introduced": "Lok Sabha",
+      "date_introduced": "2026-11-30",
+      "stages": {
+        "introduced": "2026-11-30",
+        "committee": null,
+        "passed_ls": null,
+        "passed_rs": null,
+        "assent": null,
+        "act_name": null
+      },
+      "current_stage": "pending",
+      "status": "confirmed",
+      "summary": "Bill No. 158 of 2026. Gives every state 50% more Lok Sabha and Assembly seats at the next delimitation to bring in women's reservation at once, caps the Lok Sabha at 815 members from the states and 35 from the Union territories, and keeps the new seat shares until 2051.",
+      "source_url": "https://sansad.in/getFile/dms/fetch/9b7e1bac-fcc7-41ea-851d-3d369a0d0ee1?source=dsp2",
+      "other_sources": [
+        {
+          "title": "Gandhi News, 30 Nov 2026",
+          "url": "/elections/delimitation-bills-introduced-lok-sabha-vote-december-1/"
+        }
+      ],
+      "notes": "Introduced by Law Minister Arjun Ram Meghwal on 30 Nov 2026 in the special sitting; Lok Sabha vote scheduled for 4 pm on 1 Dec 2026. Needs two-thirds of members present and voting in each House and ratification by at least half the state legislatures. PRS bill page not yet opened; source is the bill text on sansad.in."
     }
   ]
 }

@@ -8,9 +8,10 @@ const hi = lang === 'hi';
 const L = hi
   ? { stages: ['पेश', 'समिति', 'लोकसभा', 'राज्यसभा', 'राष्ट्रपति की मंजूरी'], bill: 'विधेयक', done: 'चरण पूरा', cur: 'अभी इस चरण में', not: 'अभी नहीं', skip: 'लागू नहीं', fail: 'नामंज़ूर / निष्प्रभावी', referred: 'भेजा गया', reported: 'रिपोर्ट', unconfirmed: 'पुष्टि नहीं', inForce: 'लागू', notes: 'टिप्पणियां और स्रोत', prs: 'पीआरएस पेज', total: 'कुल विधेयक' }
   : { stages: ['Introduced', 'Committee', 'Lok Sabha', 'Rajya Sabha', 'Assent'], bill: 'Bill', done: 'Stage complete', cur: 'Current stage', not: 'Not yet', skip: 'Not applicable', fail: 'Defeated or dropped', referred: 'Referred', reported: 'Reported', unconfirmed: 'Not confirmed', inForce: 'In force', notes: 'Notes and sources', prs: 'PRS bill page', total: 'Bills tracked' };
-const stageLabel = (k: string) => (hi ? data.meta.stage_labels_hi?.[k] : null) ?? ({ in_committee: 'In committee', committee_reported: 'Committee reported', passed_both: 'Passed both Houses', assent: 'Assent', in_force: 'In force', negatived: 'Negatived', infructuous: 'Infructuous' } as any)[k] ?? k;
+const stageLabel = (k: string) => (hi ? data.meta.stage_labels_hi?.[k] : null) ?? ({ in_committee: 'In committee', committee_reported: 'Committee reported', passed_both: 'Passed both Houses', assent: 'Assent', in_force: 'In force', negatived: 'Negatived', infructuous: 'Infructuous', pending: 'Before the House' } as any)[k] ?? k;
 
 const GROUPS = [
+  { key: 'pending', stages: ['pending'], title: hi ? 'सदन के सामने' : 'Before the House', dot: 'c' },
   { key: 'committee', stages: ['in_committee'], title: hi ? 'समिति के पास' : 'With a committee', dot: 'c' },
   { key: 'reported', stages: ['committee_reported'], title: hi ? 'समिति की रिपोर्ट आ चुकी है' : 'Committee has reported', dot: 'c' },
   { key: 'passed', stages: ['passed_both', 'assent', 'in_force'], title: hi ? 'संसद से पास' : 'Passed by Parliament', dot: 'y' },

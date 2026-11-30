@@ -5,10 +5,10 @@ type: tracker
 section: politics
 format_label: "Tracker / Parliament"
 topics: [parliament]
-title: "Bills in Parliament: where 35 key Bills stand"
+title: "Bills in Parliament: where 36 key Bills stand"
 standfirst: "From the FCRA amendment in committee to Keralam on the statute book, every major Bill of the 18th Lok Sabha we follow, stage by stage."
 published: 2026-10-11T09:00:00+05:30
-updated: 2026-11-26T21:30:00+05:30
+updated: 2026-11-30T17:58:00+05:30
 data: /content/data/bills.json
 hero:
   need: "Parliament House exterior, New Delhi"
@@ -16,7 +16,7 @@ hero:
   alt: "The new Parliament House building in New Delhi"
 related: [how-a-bill-becomes-law-in-india, parliamentary-committees-jpc-standing-select-explained, fcra-explained-2026-amendment-bill, one-nation-one-election-bills-explained]
 seo:
-  description: "Track 35 Bills in India's Parliament: introduced, in committee, passed by each House, assent. FCRA, One Nation One Election, delimitation, mines law and more."
+  description: "Track 36 Bills in India's Parliament: introduced, in committee, passed by each House, assent. FCRA, One Nation One Election, delimitation, mines law and more."
 sources:
   - title: "Bill pages (one per Bill, linked in the data file)"
     publisher: "PRS Legislative Research"
@@ -42,9 +42,9 @@ verification:
     - "The Union Territories Laws (Amendment) Bill, 2024 row rests on News On AIR and the politics research file; its PRS page was not opened."
 ---
 
-Parliament passed 11 Bills in the Monsoon Session of 2026, most of them in minutes, while several of the biggest proposals of the 18th Lok Sabha sit with joint committees. This tracker follows 35 Bills from introduction to the statute book.
+Parliament passed 11 Bills in the Monsoon Session of 2026, most of them in minutes, while several of the biggest proposals of the 18th Lok Sabha sit with joint committees. This tracker follows 36 Bills from introduction to the statute book.
 
-It covers Bills introduced between December 2024 and August 2026: the 32 in our research base, plus the Union Territories Laws (Amendment) Bill, 2026 and the two One Nation One Election Bills. They include the FCRA amendment and the Bill on removing ministers held in custody, both with joint committees; the Constitution amendment on delimitation, defeated in April; and laws passed this year, from the mines amendment to the renaming of Kerala as Keralam.
+It covers Bills introduced between December 2024 and August 2026: the 32 in our research base, plus the Union Territories Laws (Amendment) Bill, 2026 and the two One Nation One Election Bills, and since November 30 the Constitution (132nd Amendment) Bill, the revised delimitation and women's reservation amendment, which the Lok Sabha votes on at 4 pm on December 1. They include the FCRA amendment and the Bill on removing ministers held in custody, both with joint committees; the Constitution amendment on delimitation, defeated in April; and laws passed this year, from the mines amendment to the renaming of Kerala as Keralam.
 
 Eight Bills are with committees, two have committee reports awaiting a vote, three have failed or been dropped, and 22 have passed both Houses. These counts were checked on October 11, 2026, after the Monsoon Session ended. Neither House has sat since, so no Bill has moved between the Houses. We will update this page when the Winter Session begins.
 

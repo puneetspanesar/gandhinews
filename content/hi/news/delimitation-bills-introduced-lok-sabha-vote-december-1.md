@@ -25,7 +25,7 @@ hero:
   overlay:
     value: "1 दिसंबर, शाम 4 बजे मतदान"
 upcoming: {date: 2026-12-01, en: "Lok Sabha votes on the Constitution (132nd Amendment) Bill at 4 pm", hi: "लोकसभा में संविधान (132वां संशोधन) विधेयक पर शाम 4 बजे मतदान"}
-related: [delimitation-bill-2026-seats-by-state-50-per-cent-explained, delimitation-bill-361-votes-needed-two-thirds-claim]
+related: [trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule]
 seo:
   title: "परिसीमन विधेयक लोकसभा में पेश, 1 दिसंबर को मतदान"
   description: "संविधान (132वां संशोधन) विधेयक 30 नवंबर को विपक्ष के विरोध के बीच पेश हुआ। लोकसभा इस पर 14 घंटे बहस करेगी और 1 दिसंबर को शाम 4 बजे मतदान होगा।"

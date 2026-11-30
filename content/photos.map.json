@@ -4070,5 +4070,24 @@
   "alt_hi": "नई दिल्ली में भारत का सुप्रीम कोर्ट (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
   "cut": false
+ },
+ "gogoi-womens-reservation-never-linked-census-delimitation-claim": {
+  "id": "o-gogoi-womens-reservation-never-linked-census-delimitation-claim",
+  "src": "/photos/o-gogoi-womens-reservation-never-linked-census-delimitation-claim-1280.jpg",
+  "src800": "/photos/o-gogoi-womens-reservation-never-linked-census-delimitation-claim-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1440,
+  "credit": "Photo: Gaurav Gogoi / Wikimedia Commons",
+  "licence": "CC0",
+  "alt": "Congress MP Gaurav Gogoi speaking at a podium (file photo)",
+  "alt_hi": "कांग्रेस सांसद गौरव गोगोई मंच पर बोलते हुए (फाइल फोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Gaurav_Gogoi_2024.jpg",
+  "cut": {
+   "src": "/photos/cut-o-gogoi-womens-reservation-never-linked-census-delimitation-claim-1280.webp",
+   "src800": "/photos/cut-o-gogoi-womens-reservation-never-linked-census-delimitation-claim-640.webp",
+   "width": 782,
+   "height": 636
+  }
  }
 }

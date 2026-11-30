@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "संसद में विधेयकों का ट्रैकर",
-    "as_of": "2026-10-11",
+    "as_of": "2026-11-30",
     "compiled_by": "गांधी न्यूज़ संपादकीय डेस्क",
     "default_source": "पीआरएस लेजिस्लेटिव रिसर्च के विधेयक पेज (प्रकाशन की तारीख नहीं; 11 अक्टूबर 2026 को देखे गए)",
-    "count": 35,
+    "count": 36,
     "stage_values": {
       "in_committee": "समिति को भेजा गया, रिपोर्ट अभी पेश नहीं हुई",
       "committee_reported": "समिति रिपोर्ट दे चुकी है; विधेयक सदन में लंबित",
@@ -12,7 +12,8 @@
       "assent": "राष्ट्रपति की मंजूरी की पुष्टि",
       "in_force": "मंजूरी मिल चुकी और अधिनियम लागू",
       "negatived": "वोटिंग में गिरा",
-      "infructuous": "वापस लिया गया या छोड़ दिया गया; पीआरएस इसे निष्प्रभावी (infructuous) बताता है"
+      "infructuous": "वापस लिया गया या छोड़ दिया गया; पीआरएस इसे निष्प्रभावी (infructuous) बताता है",
+      "pending": "introduced; before the House, not referred to a committee"
     },
     "notes": [
       "तारीखें आईएसओ प्रारूप (YYYY-MM-DD) में हैं; '2026-08' का मतलब है कि महीना पता है, दिन नहीं।",
@@ -26,7 +27,8 @@
       "assent": "राष्ट्रपति की मंजूरी",
       "in_force": "लागू",
       "negatived": "नामंज़ूर",
-      "infructuous": "निष्प्रभावी"
+      "infructuous": "निष्प्रभावी",
+      "pending": "सदन में लंबित"
     }
   },
   "bills": [
@@ -1120,6 +1122,37 @@
       "house_introduced_hi": "लोकसभा",
       "current_stage_hi": "समिति में",
       "status_hi": "आंशिक रूप से पुष्ट"
+    },
+    {
+      "id": "constitution-132nd-amendment-2026",
+      "name": "Constitution (132nd Amendment) Bill, 2026",
+      "ministry": "Law and Justice",
+      "house_introduced": "Lok Sabha",
+      "date_introduced": "2026-11-30",
+      "stages": {
+        "introduced": "2026-11-30",
+        "committee": null,
+        "passed_ls": null,
+        "passed_rs": null,
+        "assent": null,
+        "act_name": null
+      },
+      "current_stage": "pending",
+      "status": "confirmed",
+      "summary": "विधेयक संख्या 158, 2026। महिला आरक्षण तुरंत लागू करने के लिए अगले परिसीमन में हर राज्य की लोकसभा और विधानसभा सीटें 50% बढ़ाता है, लोकसभा की सीमा राज्यों से 815 और केंद्र शासित प्रदेशों से 35 सदस्य करता है, और नई सीटों का हिस्सा 2051 तक स्थिर रखता है।",
+      "source_url": "https://sansad.in/getFile/dms/fetch/9b7e1bac-fcc7-41ea-851d-3d369a0d0ee1?source=dsp2",
+      "other_sources": [
+        {
+          "title": "Gandhi News, 30 Nov 2026",
+          "url": "/elections/delimitation-bills-introduced-lok-sabha-vote-december-1/"
+        }
+      ],
+      "notes": "विधि मंत्री अर्जुन राम मेघवाल ने 30 नवंबर 2026 को विशेष बैठक में पेश किया; लोकसभा में मतदान 1 दिसंबर 2026 को शाम 4 बजे तय। हर सदन में मौजूद और वोट देने वाले सदस्यों का दो-तिहाई और कम से कम आधी राज्य विधानसभाओं की पुष्टि ज़रूरी।",
+      "name_hi": "संविधान (132वां संशोधन) विधेयक, 2026",
+      "ministry_hi": "विधि और न्याय",
+      "house_introduced_hi": "लोकसभा",
+      "current_stage_hi": "सदन में लंबित",
+      "status_hi": "पुष्ट"
     }
   ]
 }
