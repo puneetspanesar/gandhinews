@@ -8,6 +8,7 @@ topics: [parliament, delimitation]
 title: "Trinamool asks the Speaker to stop 20 rebel MPs from voting on the delimitation bill; their votes may decide it"
 standfirst: "Abhishek Banerjee says the 20 MPs who announced a merger with the NCPI in June are still Trinamool members under the anti-defection law, and that his disqualification petitions against them have been pending since June 19. The Constitution lets them vote until the Speaker rules."
 published: 2026-11-30T06:56:00+05:30
+updated: 2026-11-30T12:57:00+05:30
 location: New Delhi
 keyPoints:
   - "Abhishek Banerjee has written to Speaker Om Birla asking that **20 rebel Trinamool MPs not be allowed to vote** in the special sitting on the delimitation and women's reservation bills."
@@ -51,12 +52,17 @@ sources:
     date: 2026-11-29
     url: "https://www.nationalheraldindia.com/politics/abhishek-banerjee-sends-fresh-letter-to-lok-sabha-speaker-against-20-ncpi-mps"
     primary: false
+  - title: "TMC rebel faction leader issues whip to Abhishek Banerjee to vote in favour of delimitation bill"
+    publisher: "Scroll (PTI)"
+    date: 2026-11-29
+    url: "https://scroll.in/latest/1097413/tmc-rebel-faction-leader-issues-whip-to-abhishek-banerjee-to-vote-in-favour-of-delimitation-bill"
+    primary: false
 verification:
   status: approved
   notes:
     - "Tenth Schedule paragraphs 2(1), Explanation (a), 4(1), 4(2) and 6(1), and Article 100(2), read in this run in the Legislative Department's text of the Constitution and quoted exactly."
     - "The letter itself was not published by Trinamool in any form found; its contents are as quoted by Maktoob Media and The Federal, which agree on the date (November 28) and the wording. The Tribune says the letter was written 'earlier today' (November 29); we use November 28 and say 'this weekend' in the copy."
-    - "June 19, 2026 filing date for the disqualification petitions: Maktoob and The Tribune. The 1985 Lok Sabha disqualification rules are as cited in the letter per Maktoob."
+    - "June 19, 2026, filing date for the disqualification petitions: Maktoob and The Tribune. The 1985 Lok Sabha disqualification rules are as cited in the letter per Maktoob."
     - "Lok Sabha Secretariat's position ('may vote unless formally disqualified') is as reported by The Federal; government sources' 'free to vote' from The Tribune. No statement by the Speaker's office itself was found."
     - "Trinamool's three-line whip (attendance November 30 to December 4, 'support the party's stand') from National Herald and Maktoob."
     - "How the 20 will vote: not stated by them; Kakoli Ghosh Dastidar's June statement that they would back the NDA is from our earlier coverage (who-owns-trinamool explainer). The copy says the government side is counting on them, as The Tribune reports."
@@ -96,3 +102,7 @@ With 360 votes needed on full attendance and the government side claiming about 
 ## What happens next
 
 The Speaker has not replied in public. Trinamool has also asked the Supreme Court for an early decision on its petitions, but no hearing has been reported. If the 20 vote on Monday or later this week, any ruling against them would affect their seats, not the result.
+
+## Update: a whip in Trinamool's name, for the bill
+
+On Sunday Kakoli Ghosh Dastidar, one of the 20 rebels, issued a three-line whip on the letterhead of the All India Trinamool Congress Parliamentary Party, signing as its chief whip in the Lok Sabha, **directing Abhishek Banerjee to attend and vote for the bill**. Mamata Banerjee had replaced her as chief whip with Kalyan Banerjee in May and told the Speaker so. Ghosh Dastidar said she issued it in the capacity she held earlier, and that the rebels would not vote as NCPI members until the House recognised the group. Two whips from one party, pointing opposite ways, add to the question the Speaker has not yet answered. The bills were introduced on Monday; [the vote is on December 1](/elections/delimitation-bills-introduced-lok-sabha-vote-december-1/).
