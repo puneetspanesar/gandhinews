@@ -8,6 +8,7 @@ topics: [delimitation, parliament, elections-2027]
 title: "Rahul Gandhi and INDIA bloc leaders fly to Chennai to sway Stalin, who says the DMK will not budge on the delimitation bill"
 standfirst: "Sonia Gandhi, Rahul Gandhi and Mallikarjun Kharge met the DMK chief at his home on Sunday, hours after he wrote that history would judge his party as 'Kattabommans and not Ettappans'. The BRS has also come out for the bill, and the NCP (SP) is split."
 published: 2026-11-29T17:52:00+05:30
+updated: 2026-11-30T06:55:00+05:30
 location: Chennai
 follows: india-bloc-oppose-delimitation-bill-kharge-sc-st-seats
 development: "On November 29 Stalin publicly refused Rahul Gandhi's appeal to oppose the Constitution (132nd Amendment) Bill before meeting the INDIA bloc's top leaders in Chennai, the BRS announced its three Rajya Sabha votes for the bill, and the NCP (SP) remained divided on it."
@@ -136,3 +137,5 @@ Two-thirds of the members present and voting is needed, and a majority of the wh
 ## What happens next
 
 The Lok Sabha meets on **Monday, November 30**, when the government is due to move the bill. The Rajya Sabha sits from December 2 and the special sitting is listed to end on December 3. If both Houses pass the amendment, at least half the state legislatures must ratify it before a Delimitation Commission can be set up. [Our seat table](/elections/delimitation-bill-2026-seats-by-state-50-per-cent-explained/) shows what each state would get, and [our report on the INDIA bloc's decision](/elections/india-bloc-oppose-delimitation-bill-kharge-sc-st-seats/) sets out its objections.
+
+**Update, November 30, 6:55 am IST:** The Chennai meeting ended after 80 minutes without the DMK changing its stand, and the NCP (SP) gave no commitment after Rahul Gandhi and Kharge met Sharad Pawar in hospital. [Our report on Monday's sitting](/elections/delimitation-bills-lok-sabha-today-stalin-pawar-whips/) has the latest.

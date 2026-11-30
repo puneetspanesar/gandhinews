@@ -1,0 +1,24 @@
+{
+ "run": "hourly-07",
+ "start": "2026-11-30T06:44:08+05:30",
+ "end": "2026-11-30T07:00:36+05:30",
+ "summary": "Delimitation bills reach Lok Sabha today; Trinamool asks Speaker to bar 20 rebels",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule",
+   "why": "The Hindi twin translates the Tenth Schedule's 'paragraph' as 'अनुच्छेद' (Article) throughout: 'अनुच्छेद 4', 'अनुच्छेद 4(2)', 'अनुच्छेद 2(1) के स्पष्टीकरण', 'अनुच्छेद 6', 'दसवीं अनुसूची के अनुच्छेद 2(1)(ख)'. A Hindi reader is told Articles 4, 6 and 2 of the Constitution say these things, which is wrong and does not match the English (paragraphs 4, 4(2), 2(1), 6 and 2(1)(b) of the Tenth Schedule). Article 100(2) and 368(2) are correctly Articles.",
+   "done": "Hindi twin: Tenth Schedule paragraphs now 'पैरा 4', 'पैरा 4(2)', 'पैरा 2(1)', 'पैरा 6', 'पैरा 2(1)(ख)'; Articles 100(2) and 368(2) unchanged."
+  },
+  {
+   "id": "homepage",
+   "why": "Rule 11: delimitation took the lead plus two adjacent top slots; Chennai story superseded.",
+   "done": "content/edition.json top: Chennai story removed; Sonia Gandhi voter-roll story first, Trinamool second, Tata Sons third. Courts column fills itself; no newer courts piece of ours exists."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
