@@ -459,3 +459,11 @@ h1,h2,h3,h4{letter-spacing:-.01em}
  .a-cols3{grid-template-columns:minmax(0,1fr);row-gap:26px}
  .a-cols3 section+section::before{display:none}
 }
+
+/* Lead on black (owner, November 30, 2026): when the lead photograph shows a person, the person is cut out and
+   stands on the black panel, so the whole lead block is one black section. Other pictures are unchanged. */
+.a-top3.cut .pp{background:#0d0d0d}
+.a-top3.cut .pp .a-ph{background:#0d0d0d}
+.a-top3.cut .pp .a-ph::after{display:none}
+.a-top3.cut .pp img{object-fit:contain;object-position:center bottom;padding-top:28px;box-sizing:border-box}
+@media (max-width:860px){.a-top3.cut .pp .a-ph{aspect-ratio:4/3!important}}

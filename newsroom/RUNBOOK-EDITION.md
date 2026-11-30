@@ -28,6 +28,8 @@ One piece at a time, yourself or with desk agents given the brief for that forma
 RUNBOOK.md section C. Every piece gets a picture; the piece that will lead gets a photograph, never a graphic.
 
 ## 5. Gate, editor, publish
+Lead picture (owner, November 30, 2026): the lead sits on a black panel. When its photograph shows a person, the gate's `cutouts` step (newsroom/scripts/cutout.py) cuts the person out of the background and the front page stands them on the black; buildings, crowds and wide scenes keep the full photograph. For a lead, prefer a clear photograph of the main person in the story, at least 900px wide, head and shoulders in frame. If a cut-out looks wrong on the live page, set `"cut": false` on that photo's entry in content/photos.map.json.
+
 RUNBOOK.md sections D and E: `bash /home/claude/gandhinews/newsroom/scripts/gate.sh`, the editor agent on every new piece, `apply_verdict`, the gate again if anything was held or fixed, then `bash /home/claude/gandhinews/newsroom/scripts/publish.sh hourly-HH "<summary>"`. A piece that fails is held; the rest are published. Then check the live front page and each new piece in both languages.
 
 ## 6. Report

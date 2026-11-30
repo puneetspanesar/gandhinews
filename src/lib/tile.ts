@@ -41,3 +41,11 @@ export function creditOf(id: string | undefined, lang: Lang): { caption: string;
 
 /** One key per photograph, whichever piece carries it: the picture's source page, else its file. */
 export const photoKey = (id?: string): string | null => { const b = id ? M[id] : null; return b ? String(b.page ?? b.src) : null; };
+
+/** The lead picture cut out of its background (owner, November 30, 2026): only when newsroom/scripts/cutout.py made one. */
+export function cutOf(id: string | undefined, lang: Lang): Tile | null {
+  const b = id ? M[id] : null;
+  if (!b || b.graphic || !b.cut) return null;
+  const alt = (lang === 'hi' ? b.alt_hi : b.alt) ?? b.alt ?? '';
+  return { src: b.cut.src, srcset: `${b.cut.src800} 640w, ${b.cut.src} ${b.cut.width}w`, alt, width: b.cut.width, height: b.cut.height, graphic: false };
+}

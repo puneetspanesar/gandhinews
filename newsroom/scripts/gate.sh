@@ -16,6 +16,8 @@ changed=$(git diff --name-only --diff-filter=AMR origin/main -- content/en | gre
 # the collage tool changes only with its tests passing (owner, November 12)
 git diff --quiet origin/main -- newsroom/scripts/treat_photo.py newsroom/tests/collage || step collage_tests python3 newsroom/scripts/test_collage.py
 step check_fresh python3 newsroom/scripts/check_fresh.py
+# the lead picture stands cut out on the black panel when it shows a person (owner, November 30, 2026): new photos are checked here
+step cutouts python3 newsroom/scripts/cutout.py
 step check_photos npm run -s check:photos
 step build npm run -s build:fast
 if [ $fail -eq 0 ]; then

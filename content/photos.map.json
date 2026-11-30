@@ -10,7 +10,8 @@
   "alt": "North Block, home of the Ministry of Finance, in New Delhi",
   "alt_hi": "नई दिल्ली में नॉर्थ ब्लॉक, जहां वित्त मंत्रालय है",
   "page": "https://commons.wikimedia.org/wiki/File:One_Rupee_Indian_coins.JPG",
-  "notile": "caption does not match the picture, shows people, or repeats another tile"
+  "notile": "caption does not match the picture, shows people, or repeats another tile",
+  "cut": false
  },
  "fcra-explained-2026-amendment-bill": {
   "id": "x-fcra-explained-2026-amendment-bill",
@@ -22,7 +23,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "North Block, which houses the Ministry of Home Affairs, in New Delhi",
   "alt_hi": "नई दिल्ली का नॉर्थ ब्लॉक, जहां गृह मंत्रालय है",
-  "page": "https://commons.wikimedia.org/wiki/File:EVidyaloka_Rubaru_2018-1.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:EVidyaloka_Rubaru_2018-1.jpg",
+  "cut": false
  },
  "parliament-that-sits-but-does-not-debate": {
   "id": "x-parliament-that-sits-but-does-not-debate",
@@ -35,7 +37,8 @@
   "alt": "Parliament House in New Delhi",
   "alt_hi": "नई दिल्ली में संसद भवन",
   "page": "https://commons.wikimedia.org/wiki/File:Members_of_first_lok_sabha.jpg",
-  "notile": "caption does not match the picture, shows people, or repeats another tile"
+  "notile": "caption does not match the picture, shows people, or repeats another tile",
+  "cut": false
  },
  "how-a-bill-becomes-law-in-india": {
   "id": "x-how-a-bill-becomes-law-in-india",
@@ -48,7 +51,8 @@
   "alt": "Members in the Lok Sabha chamber, New Delhi",
   "alt_hi": "नई दिल्ली में लोकसभा कक्ष में सदस्य",
   "page": "https://commons.wikimedia.org/wiki/File:Rashtrapati_Bhavan_Museum_7.jpg",
-  "notile": "caption does not match the picture, shows people, or repeats another tile"
+  "notile": "caption does not match the picture, shows people, or repeats another tile",
+  "cut": false
  },
  "anti-defection-law-explained": {
   "id": "x-anti-defection-law-explained",
@@ -61,7 +65,8 @@
   "alt": "The Speaker's chair in the Lok Sabha",
   "alt_hi": "लोकसभा में अध्यक्ष की कुर्सी",
   "page": "https://commons.wikimedia.org/wiki/File:Indian_National_congress_party_rally_-_Flickr_-_Al_Jazeera_English.jpg",
-  "notile": "caption does not match the picture, shows people, or repeats another tile"
+  "notile": "caption does not match the picture, shows people, or repeats another tile",
+  "cut": false
  },
  "how-rajya-sabha-elections-work": {
   "id": "x-how-rajya-sabha-elections-work",
@@ -73,7 +78,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "The Rajya Sabha chamber in Parliament House",
   "alt_hi": "संसद भवन में राज्यसभा कक्ष",
-  "page": "https://commons.wikimedia.org/wiki/File:Indian_Parliament_Bhavan.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Indian_Parliament_Bhavan.jpg",
+  "cut": false
  },
  "parliamentary-committees-jpc-standing-select-explained": {
   "id": "x-parliamentary-committees-jpc-standing-select-explained",
@@ -85,7 +91,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "A committee room in Parliament House, New Delhi",
   "alt_hi": "नई दिल्ली में संसद भवन का एक समिति कक्ष",
-  "page": "https://commons.wikimedia.org/wiki/File:Library_for_Indian_Parliament.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Library_for_Indian_Parliament.jpg",
+  "cut": false
  },
  "delimitation-explained-why-131st-amendment-failed": {
   "id": "x-delimitation-explained-why-131st-amendment-failed",
@@ -98,7 +105,8 @@
   "alt": "Members in the Lok Sabha chamber of India's new Parliament building",
   "alt_hi": "भारत के नए संसद भवन के लोकसभा कक्ष में सदस्य",
   "page": "https://commons.wikimedia.org/wiki/File:India_and_adjacent_countries,_1917.jpg",
-  "notile": "caption does not match the picture, shows people, or repeats another tile"
+  "notile": "caption does not match the picture, shows people, or repeats another tile",
+  "cut": false
  },
  "delimitation": {
   "id": "x-delimitation",
@@ -111,7 +119,8 @@
   "alt": "The Lok Sabha chamber in the new Parliament building",
   "alt_hi": "नए संसद भवन में लोकसभा का सदन",
   "page": "https://commons.wikimedia.org/wiki/File:1947_India_showing_Provinces,_States_and_Districts_by_Survey_of_India_(cropped).jpg",
-  "notile": "caption does not match the picture, shows people, or repeats another tile"
+  "notile": "caption does not match the picture, shows people, or repeats another tile",
+  "cut": false
  },
  "bills-in-parliament-tracker": {
   "id": "x-bills-in-parliament-tracker",
@@ -123,7 +132,8 @@
   "licence": "CC BY-SA 2.0",
   "alt": "The new Parliament House building in New Delhi",
   "alt_hi": "नई दिल्ली में नया संसद भवन",
-  "page": "https://commons.wikimedia.org/wiki/File:SansadBhavan.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:SansadBhavan.jpg",
+  "cut": false
  },
  "parliament": {
   "id": "new-parliament",
@@ -135,7 +145,8 @@
   "licence": "CC BY 3.0",
   "alt": "The new Parliament building in New Delhi (architectural view)",
   "alt_hi": "नई दिल्ली में नया संसद भवन (वास्तु चित्र)",
-  "page": "https://commons.wikimedia.org/wiki/File:New_Parliament_Building.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:New_Parliament_Building.jpg",
+  "cut": false
  },
  "special-intensive-revision-how-to-check-your-name": {
   "id": "finger-ink",
@@ -147,7 +158,13 @@
   "licence": "CC BY-SA 4.0",
   "alt": "Indelible ink on a voter's index finger after voting",
   "alt_hi": "वोट डालने के बाद मतदाता की उंगली पर अमिट स्याही",
-  "page": "https://commons.wikimedia.org/wiki/File:Election_mark_on_index_finger.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Election_mark_on_index_finger.jpg",
+  "cut": {
+   "src": "/photos/cut-finger-ink-1280.webp",
+   "src800": "/photos/cut-finger-ink-640.webp",
+   "width": 665,
+   "height": 1076
+  }
  },
  "electoral-rolls-sir": {
   "id": "x-electoral-rolls-sir",
@@ -159,7 +176,13 @@
   "licence": "CC BY-SA 2.0",
   "alt": "A booth level officer carrying enumeration forms during the Special Intensive Revision",
   "alt_hi": "विशेष गहन पुनरीक्षण के दौरान गणना फॉर्म लिए एक बूथ स्तर अधिकारी",
-  "page": "https://commons.wikimedia.org/wiki/File:Voter_registration_-_Flickr_-_Al_Jazeera_English.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Voter_registration_-_Flickr_-_Al_Jazeera_English.jpg",
+  "cut": {
+   "src": "/photos/cut-x-electoral-rolls-sir-1280.webp",
+   "src800": "/photos/cut-x-electoral-rolls-sir-640.webp",
+   "width": 1280,
+   "height": 708
+  }
  },
  "election-commission-should-publish-its-dissent": {
   "id": "x-election-commission-should-publish-its-dissent",
@@ -172,7 +195,8 @@
   "alt": "The Election Commission of India's headquarters, Nirvachan Sadan, in New Delhi",
   "alt_hi": "नई दिल्ली में भारत निर्वाचन आयोग का मुख्यालय, निर्वाचन सदन",
   "page": "https://commons.wikimedia.org/wiki/File:Election_commission_of_india_voter_helpline_1950.jpg",
-  "notile": "caption does not match the picture"
+  "notile": "caption does not match the picture",
+  "cut": false
  },
  "election-commission": {
   "id": "x-election-commission",
@@ -184,7 +208,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "Nirvachan Sadan, the Election Commission of India's headquarters in New Delhi",
   "alt_hi": "नई दिल्ली में भारत के चुनाव आयोग का मुख्यालय, निर्वाचन सदन",
-  "page": "https://commons.wikimedia.org/wiki/File:Contr_Unit_of_Electronic_Voting_Machine.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Contr_Unit_of_Electronic_Voting_Machine.jpg",
+  "cut": false
  },
  "how-chief-election-commissioner-is-appointed-removed": {
   "id": "x-how-chief-election-commissioner-is-appointed-removed",
@@ -197,7 +222,8 @@
   "alt": "Nirvachan Sadan, the Election Commission of India's headquarters",
   "alt_hi": "निर्वाचन सदन, भारत निर्वाचन आयोग का मुख्यालय",
   "page": "https://commons.wikimedia.org/wiki/File:Queues_of_Indian_voters_-_Flickr_-_Al_Jazeera_English.jpg",
-  "notile": "caption does not match the picture, shows people, or repeats another tile"
+  "notile": "caption does not match the picture, shows people, or repeats another tile",
+  "cut": false
  },
  "election-calendar": {
   "id": "evm",
@@ -209,7 +235,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "Control unit of an electronic voting machine",
   "alt_hi": "इलेक्ट्रॉनिक वोटिंग मशीन की कंट्रोल यूनिट",
-  "page": "https://commons.wikimedia.org/wiki/File:Contr_Unit_of_Electronic_Voting_Machine_2.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Contr_Unit_of_Electronic_Voting_Machine_2.jpg",
+  "cut": false
  },
  "elections-2027": {
   "id": "x-elections-2027",
@@ -221,7 +248,8 @@
   "licence": "Public domain",
   "alt": "Voters queue at a polling station in Delhi in 1952",
   "alt_hi": "1952 में दिल्ली के एक मतदान केंद्र पर कतार में मतदाता",
-  "page": "https://commons.wikimedia.org/wiki/File:A_large_queue_of_Muslim_voters_at_a_polling_station_near_Jama_Masjid,_Delhi_on_14_January_1952.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:A_large_queue_of_Muslim_voters_at_a_polling_station_near_Jama_Masjid,_Delhi_on_14_January_1952.jpg",
+  "cut": false
  },
  "one-nation-one-election-bills-explained": {
   "id": "vvpat",
@@ -233,7 +261,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "A VVPAT machine on display in Bengaluru",
   "alt_hi": "बेंगलुरु में प्रदर्शित एक वीवीपैट मशीन",
-  "page": "https://commons.wikimedia.org/wiki/File:Science_Gallery_Bengaluru_(2025)_79.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Science_Gallery_Bengaluru_(2025)_79.jpg",
+  "cut": false
  },
  "sc-cases-tracker": {
   "id": "supreme-court",
@@ -245,7 +274,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "Supreme Court of India, New Delhi",
   "alt_hi": "नई दिल्ली में भारत का सुप्रीम कोर्ट",
-  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+  "cut": false
  },
  "how-india-measures-inflation-new-cpi-series": {
   "id": "veg-ahmedabad",
@@ -257,7 +287,8 @@
   "licence": "CC BY-SA 3.0",
   "alt": "Vegetable sellers at a market in Ahmedabad",
   "alt_hi": "अहमदाबाद के एक बाज़ार में सब्ज़ी विक्रेता",
-  "page": "https://commons.wikimedia.org/wiki/File:Vegetable_market,_Ahmedabad.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Vegetable_market,_Ahmedabad.jpg",
+  "cut": false
  },
  "msp-explained-how-set-who-benefits": {
   "id": "x-msp-explained-how-set-who-benefits",
@@ -269,7 +300,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "Sacks of grain at a mandi in Punjab",
   "alt_hi": "पंजाब की एक मंडी में अनाज की बोरियां",
-  "page": "https://commons.wikimedia.org/wiki/File:Golden_fields,_bustling_harvest_03.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_fields,_bustling_harvest_03.jpg",
+  "cut": false
  },
  "four-labour-codes-explained-workers-employers": {
   "id": "tailoring-unit",
@@ -281,7 +313,8 @@
   "licence": "CC BY 2.0",
   "alt": "Tailors at work in Karawal Nagar, Delhi",
   "alt_hi": "दिल्ली के करावल नगर में काम करते दर्ज़ी",
-  "page": "https://commons.wikimedia.org/wiki/File:Karawal_Nagar,_Delhi_20160413_(26435407410).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Karawal_Nagar,_Delhi_20160413_(26435407410).jpg",
+  "cut": false
  },
  "labour-codes-centre-states-owe-workers-deadline": {
   "id": "construction-howrah",
@@ -293,7 +326,8 @@
   "licence": "CC BY 3.0",
   "alt": "Construction work in Howrah, West Bengal",
   "alt_hi": "पश्चिम बंगाल के हावड़ा में निर्माण कार्य",
-  "page": "https://commons.wikimedia.org/wiki/File:Santragachi_Railway_Station_Terminal_Building_Under_Construction_-_Kona_Expressway_-_Howrah_2017-07-06_0505.JPG"
+  "page": "https://commons.wikimedia.org/wiki/File:Santragachi_Railway_Station_Terminal_Building_Under_Construction_-_Kona_Expressway_-_Howrah_2017-07-06_0505.JPG",
+  "cut": false
  },
  "how-gdp-is-measured-new-base-year": {
   "id": "metro-kolkata",
@@ -305,7 +339,8 @@
   "licence": "CC BY 3.0",
   "alt": "Metro rail under construction in Kolkata",
   "alt_hi": "कोलकाता में निर्माणाधीन मेट्रो रेल",
-  "page": "https://commons.wikimedia.org/wiki/File:New_Garia-Dum_Dum_Airport_Metro_Rail_Under_Construction_-_Salt_Lake_Bypass_-_Kolkata_2013-11-28_0883.JPG"
+  "page": "https://commons.wikimedia.org/wiki/File:New_Garia-Dum_Dum_Airport_Metro_Rail_Under_Construction_-_Salt_Lake_Bypass_-_Kolkata_2013-11-28_0883.JPG",
+  "cut": false
  },
  "kejriwal-e20-trump-pressure-ethanol-claim": {
   "id": "petrol-pump",
@@ -317,7 +352,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "A petrol pump in Telangana",
   "alt_hi": "तेलंगाना में एक पेट्रोल पंप",
-  "page": "https://commons.wikimedia.org/wiki/File:HP_Petrol_Pump_at_Addakal.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:HP_Petrol_Pump_at_Addakal.jpg",
+  "cut": false
  },
  "your-rights-under-dpdp-act": {
   "id": "x-your-rights-under-dpdp-act",
@@ -330,7 +366,8 @@
   "alt": "A person reading a consent notice on a phone",
   "alt_hi": "फोन पर सहमति नोटिस पढ़ता एक व्यक्ति",
   "page": "https://commons.wikimedia.org/wiki/File:Aadhaar_Seva_Kendra,_Bhopal.jpg",
-  "notile": "caption does not match the picture, shows people, or repeats another tile"
+  "notile": "caption does not match the picture, shows people, or repeats another tile",
+  "cut": false
  },
  "appoint-data-protection-board-before-rules-bite": {
   "id": "x-appoint-data-protection-board-before-rules-bite",
@@ -342,7 +379,8 @@
   "licence": "CC BY-SA 3.0",
   "alt": "A person using a smartphone",
   "alt_hi": "स्मार्टफोन इस्तेमाल करता एक व्यक्ति",
-  "page": "https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg",
+  "cut": false
  },
  "repo-rate-and-your-emi-explained": {
   "id": "sbi-branch",
@@ -354,7 +392,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "A State Bank of India branch in Mansa district, Punjab",
   "alt_hi": "पंजाब के मानसा ज़िले में भारतीय स्टेट बैंक की एक शाखा",
-  "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India,_Jhunir_branch.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India,_Jhunir_branch.jpg",
+  "cut": false
  },
  "gst-explained-slabs-council-revenue-sharing": {
   "id": "kolkata-market",
@@ -366,7 +405,8 @@
   "licence": "Public domain",
   "alt": "Shops along Chandni Chowk Street, Kolkata",
   "alt_hi": "कोलकाता की चांदनी चौक स्ट्रीट पर दुकानें",
-  "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Dharmatala1.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Dharmatala1.jpg",
+  "cut": false
  },
  "census-2027-what-will-be-asked-caste": {
   "id": "x-census-2027-what-will-be-asked-caste",
@@ -378,7 +418,8 @@
   "licence": "CC BY-SA 3.0",
   "alt": "A census enumerator entering details on a phone at a home",
   "alt_hi": "एक घर पर फोन में ब्योरा दर्ज करता जनगणना प्रगणक",
-  "page": "https://commons.wikimedia.org/wiki/File:Census,_TamilNadu-219_(year-2011).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Census,_TamilNadu-219_(year-2011).jpg",
+  "cut": false
  },
  "census-2027": {
   "id": "x-census-2027",
@@ -390,7 +431,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "A census enumerator at a family's home",
   "alt_hi": "एक परिवार के घर पर जनगणना कर्मी",
-  "page": "https://commons.wikimedia.org/wiki/File:Traditional_Mati_Chulha_Kitchen_Scene.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_Mati_Chulha_Kitchen_Scene.jpg",
+  "cut": false
  },
  "publish-caste-census-in-full-on-time": {
   "id": "x-publish-caste-census-in-full-on-time",
@@ -402,7 +444,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "A census enumerator speaking to a family at their home",
   "alt_hi": "घर पर एक परिवार से बात करता जनगणना कर्मी",
-  "page": "https://commons.wikimedia.org/wiki/File:Peoples_from_indian_village_26.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Peoples_from_indian_village_26.jpg",
+  "cut": false
  },
  "section-163-bnss-prohibitory-orders-explained": {
   "id": "v-section-163-bnss-prohibitory-orders-explained",
@@ -414,7 +457,8 @@
   "licence": "CC BY-SA 3.0",
   "alt": "Delhi Police barricades at a protest",
   "alt_hi": "एक प्रदर्शन में दिल्ली पुलिस के बैरिकेड",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "wpi-vs-cpi-explained-wholesale-retail-inflation": {
   "id": "v-wpi-vs-cpi-explained-wholesale-retail-inflation",
@@ -426,7 +470,8 @@
   "licence": "CC BY 2.0",
   "alt": "Azadpur wholesale market, Delhi",
   "alt_hi": "आज़ादपुर थोक मंडी, दिल्ली",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "how-uttar-pradesh-voted-2022-what-it-takes-to-win": {
   "id": "v-how-uttar-pradesh-voted-2022-what-it-takes-to-win",
@@ -438,7 +483,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "UP Vidhan Bhavan, Lucknow",
   "alt_hi": "उत्तर प्रदेश विधान भवन, लखनऊ",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "why-stubble-fires-rise-in-october-explained": {
   "id": "v-why-stubble-fires-rise-in-october-explained",
@@ -451,7 +497,8 @@
   "alt": "Stubble burning in a Punjab field",
   "alt_hi": "पंजाब के एक खेत में जलती पराली",
   "page": null,
-  "notile": "caption does not match the picture, shows people, or repeats another tile"
+  "notile": "caption does not match the picture, shows people, or repeats another tile",
+  "cut": false
  },
  "police-detention-powers-bnss-explained": {
   "id": "v-police-detention-powers-bnss-explained",
@@ -463,7 +510,8 @@
   "licence": "CC BY-SA 3.0",
   "alt": "The Delhi Police headquarters building on Jai Singh Marg in New Delhi (file photo)",
   "alt_hi": "नई दिल्ली में जय सिंह मार्ग पर दिल्ली पुलिस मुख्यालय की इमारत (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "global-hunger-index-explained-india-score": {
   "id": "v-global-hunger-index-explained-india-score",
@@ -475,7 +523,8 @@
   "licence": "CC BY 3.0",
   "alt": "Children at an anganwadi centre in India (file photo)",
   "alt_hi": "भारत के एक आंगनवाड़ी केंद्र में बच्चे (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "infant-food-sugar-ban-should-cover-all-baby-foods": {
   "id": "v-infant-food-sugar-ban-should-cover-all-baby-foods",
@@ -487,7 +536,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "The Nestle headquarters building in Vevey, Switzerland (file photo)",
   "alt_hi": "स्विट्ज़रलैंड के वेवे में नेस्ले मुख्यालय की इमारत (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "article-371k-ladakh-explained-sixth-schedule": {
   "id": "v-article-371k-ladakh-explained-sixth-schedule",
@@ -499,7 +549,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "The Shanti Stupa overlooking Leh, Ladakh (file photo)",
   "alt_hi": "लेह के ऊपर शांति स्तूप, लद्दाख (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "childrens-right-to-internet-supreme-court-ruling-explained": {
   "id": "v-childrens-right-to-internet-supreme-court-ruling-explained",
@@ -511,7 +562,8 @@
   "licence": "CC0",
   "alt": "The National Council of Educational Research and Training (NCERT) in New Delhi (file photo)",
   "alt_hi": "नई दिल्ली में राष्ट्रीय शैक्षिक अनुसंधान और प्रशिक्षण परिषद (एनसीईआरटी) (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "who-owns-trinamool-election-commission-symbol-dispute-explained": {
   "id": "v-who-owns-trinamool-election-commission-symbol-dispute-explai",
@@ -523,7 +575,8 @@
   "licence": "Public domain, CC BY 3.0",
   "alt": "Ritabrata Banerjee and Mamata Banerjee (file photos)",
   "alt_hi": "ऋतब्रत बनर्जी और ममता बनर्जी (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "delhi-air-needs-year-round-plan-not-grap-reflex": {
   "id": "v-delhi-air-needs-year-round-plan-not-grap-reflex",
@@ -535,7 +588,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "The Qutub Minar in Delhi in hazy air (file photo)",
   "alt_hi": "धुंधली हवा में दिल्ली का कुतुब मीनार (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "grap-explained-delhi-air-stages-what-is-banned": {
   "id": "v-grap-explained-delhi-air-stages-what-is-banned",
@@ -547,7 +601,8 @@
   "licence": "CC BY 2.0",
   "alt": "Smog hangs over the Delhi skyline (file photo)",
   "alt_hi": "दिल्ली के आसमान पर छाया स्मॉग (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "indus-waters-treaty-explained-shehbaz-act-of-war": {
   "id": "v-indus-waters-treaty-explained-shehbaz-act-of-war",
@@ -559,7 +614,8 @@
   "licence": "CC BY 3.0",
   "alt": "The Baglihar Dam on the Chenab river in Jammu and Kashmir (file photo)",
   "alt_hi": "जम्मू-कश्मीर में चिनाब नदी पर बगलिहार बांध (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "depression-cyclone-explained-how-imd-grades-bay-of-bengal-storms": {
   "id": "v-depression-cyclone-explained-how-imd-grades-bay-of-bengal-st",
@@ -571,7 +627,8 @@
   "licence": "CC BY-SA 3.0",
   "alt": "Signboard of the India Meteorological Department (file photo)",
   "alt_hi": "भारत मौसम विज्ञान विभाग का बोर्ड (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "no-first-use-explained-india-nuclear-doctrine-un-offer": {
   "id": "v-no-first-use-explained-india-nuclear-doctrine-un-offer",
@@ -583,7 +640,13 @@
   "licence": "CC BY 2.0",
   "alt": "Former Prime Minister Atal Bihari Vajpayee (file photo)",
   "alt_hi": "पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": {
+   "src": "/photos/cut-v-no-first-use-explained-india-nuclear-doctrine-un-offer-1280.webp",
+   "src800": "/photos/cut-v-no-first-use-explained-india-nuclear-doctrine-un-offer-640.webp",
+   "width": 1207,
+   "height": 903
+  }
  },
  "farmer-id-explained-digital-agriculture-mission": {
   "id": "v-farmer-id-explained-digital-agriculture-mission",
@@ -595,7 +658,8 @@
   "licence": "CC BY-SA 3.0",
   "alt": "Krishi Bhawan in New Delhi, which houses the Ministry of Agriculture and Farmers Welfare (file photo)",
   "alt_hi": "नई दिल्ली में कृषि भवन, जहां कृषि एवं किसान कल्याण मंत्रालय है (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "siang-dam-explained-what-sump-is-why-adi-protest": {
   "id": "v-siang-dam-explained-what-sump-is-why-adi-protest",
@@ -607,7 +671,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "The Siang river flowing through the hills of Upper Siang district, Arunachal Pradesh (file photo)",
   "alt_hi": "अरुणाचल प्रदेश के अपर सियांग जिले की पहाड़ियों से बहती सियांग नदी (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "bs-iv-ban-explained-bharat-stage-norms-delhi-curbs": {
   "id": "v-bs-iv-ban-explained-bharat-stage-norms-delhi-curbs",
@@ -619,7 +684,8 @@
   "licence": "CC BY 3.0",
   "alt": "Aerial view of the Delhi-Gurgaon Expressway (file photo)",
   "alt_hi": "दिल्ली-गुड़गांव एक्सप्रेसवे का हवाई दृश्य (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "special-session-of-parliament-explained-shah-offer-cec-removal": {
   "id": "v-special-session-of-parliament-explained-shah-offer-cec-remov",
@@ -631,7 +697,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "Parliament House in New Delhi (file photo)",
   "alt_hi": "नई दिल्ली में संसद भवन (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "commercial-vs-domestic-lpg-price-explained-saudi-cp": {
   "id": "v-commercial-vs-domestic-lpg-price-explained-saudi-cp",
@@ -643,7 +710,8 @@
   "licence": "CC0",
   "alt": "Eateries in Paranthe Wali Gali, Old Delhi (file photo)",
   "alt_hi": "पुरानी दिल्ली की परांठे वाली गली में खाने की दुकानें (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "oral-mentioning-explained-supreme-court-senior-counsel-bar": {
   "id": "v-oral-mentioning-explained-supreme-court-senior-counsel-bar",
@@ -669,6 +737,12 @@
    "kind": "scenes",
    "subj": "1f1f0f0c00000000",
    "credit": "Photos: Pinakpani / Wikimedia Commons; Yoga Balaji / Wikimedia Commons; Moheen Reeyad / Wikimedia Commons; Ishita Gupta / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-v-oral-mentioning-explained-supreme-court-senior-counsel-bar-1280.webp",
+   "src800": "/photos/cut-v-oral-mentioning-explained-supreme-court-senior-counsel-bar-640.webp",
+   "width": 619,
+   "height": 822
   }
  },
  "two-child-norm-explained-javed-ruling-larger-bench": {
@@ -681,7 +755,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "The Supreme Court of India in New Delhi (file photo)",
   "alt_hi": "नई दिल्ली में भारत का सुप्रीम कोर्ट (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "foreign-divorce-explained-bigamy-section-13-cpc-supreme-court": {
   "id": "v-foreign-divorce-explained-bigamy-section-13-cpc-supreme-cour",
@@ -693,7 +768,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "The Supreme Court of India in New Delhi (file photo)",
   "alt_hi": "नई दिल्ली में भारत का सुप्रीम कोर्ट (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "fast-track-special-courts-explained-rape-pocso-backlog": {
   "id": "v-fast-track-special-courts-explained-rape-pocso-backlog",
@@ -705,7 +781,8 @@
   "licence": "GODL-India",
   "alt": "Union Law Minister Arjun Ram Meghwal (file photo)",
   "alt_hi": "केंद्रीय क़ानून मंत्री अर्जुन राम मेघवाल (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "energy-storage-vgf-explained-why-india-needs-batteries-pumped-hydro": {
   "id": "v-energy-storage-vgf-explained-why-india-needs-batteries-pumpe",
@@ -717,7 +794,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "Containers of a grid battery storage station (file photo)",
   "alt_hi": "ग्रिड बैटरी भंडारण केंद्र के कंटेनर (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "ugc-equity-regulations-explained-caste-discrimination-campuses": {
   "id": "v-ugc-equity-regulations-explained-caste-discrimination-campus",
@@ -743,7 +821,8 @@
    "kind": "scenes",
    "subj": "e781c3a783b3b3b3",
    "credit": "Photos: தகவலுழவன் / Wikimedia Commons; Legaleagle86 / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Mulkh Singh / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "goa-st-seat-reservation-explained-supreme-court": {
   "id": "v-goa-st-seat-reservation-explained-supreme-court",
@@ -755,7 +834,8 @@
   "licence": "CC BY-SA 4.0",
   "alt": "The Goa Legislative Assembly complex at Porvorim (file photo)",
   "alt_hi": "पोरवोरिम में गोवा विधानसभा परिसर (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell": {
   "id": "v-child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell",
@@ -767,7 +847,8 @@
   "licence": "CC BY-SA 3.0",
   "alt": "The Supreme Court of India, which ordered the Centre to set up the cell (file photo)",
   "alt_hi": "केंद्र को प्रकोष्ठ बनाने का आदेश देने वाला भारत का सुप्रीम कोर्ट (फ़ाइल फ़ोटो)",
-  "page": null
+  "page": null,
+  "cut": false
  },
  "24-hour-rule-explained-article-22-detention-arrest": {
   "id": "i-24-hour-rule-explained-article-22-detention-arrest",
@@ -933,7 +1014,8 @@
    "kind": "scenes",
    "subj": "3f7f7c3e000400c0",
    "credit": "Photos: Ramesh lalwani / Wikimedia Commons; Vroomtrapit at English Wikipedia / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "bbmb-power-sharing-explained-himachal-share-supreme-court": {
   "id": "o-bbmb-power-sharing-explained-himachal-share-supreme-court",
@@ -958,7 +1040,8 @@
    "kind": "photo",
    "subj": "df80000023fefc",
    "credit": "Photos: Biswarup Ganguly / Wikimedia Commons; RISHABHNAGPAL20 / Wikimedia Commons; Uttsaav / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "e20-petrol-explained-ethanol-blend-karnataka-row": {
   "id": "r-e20-petrol-explained-ethanol-blend-karnataka-row",
@@ -983,7 +1066,8 @@
    "kind": "photo",
    "subj": "1f1f3f7fa7010000",
    "credit": "Photos: Chanduclicks / Wikimedia Commons; SpeakingArch / Wikimedia Commons; Moheen Reeyad / Wikimedia Commons; Gordon Leggett / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "cancer-drug-trade-margin-cap-explained-mrp-from-november-9": {
   "id": "i-cancer-drug-trade-margin-cap-explained-mrp-from-november-9",
@@ -1191,7 +1275,8 @@
    "kind": "photo",
    "subj": "ffff7e661e180000",
    "credit": "Photos: Indian Embassy in Seoul, South Korea / Wikimedia Commons; Shagil Kannur / Wikimedia Commons; Kuldeepburjbhalaike / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "uttarakhand-election-2027-70-seats-dhami-bjp-congress": {
   "id": "o-uttarakhand-election-2027-70-seats-dhami-bjp-congress",
@@ -1217,6 +1302,12 @@
    "kind": "photo",
    "subj": "cece6e7e7c7",
    "credit": "Photos: Kartik Paliwal / Wikimedia Commons; RaviVerma2018 / Wikimedia Commons; Utkarsh saxena / Wikimedia Commons; Narendra Modi / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-uttarakhand-election-2027-70-seats-dhami-bjp-congress-1280.webp",
+   "src800": "/photos/cut-o-uttarakhand-election-2027-70-seats-dhami-bjp-congress-640.webp",
+   "width": 1280,
+   "height": 818
   }
  },
  "goa-election-2027-40-seats-bjp-congress-aap-goa-forward": {
@@ -1243,7 +1334,8 @@
    "kind": "photo",
    "subj": "ffdfdfcfcfc8c000",
    "credit": "Photos: Goa University / Wikimedia Commons; Fredericknoronha / Wikimedia Commons; Frederick Noronha fredericknoronha1@gmail.com from Goa, India, India / Wikimedia Commons; Bill Strong from Melbourne, Australia / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "gujarat-himachal-pradesh-elections-2027-what-to-know": {
   "id": "o-gujarat-himachal-pradesh-elections-2027-what-to-know",
@@ -1269,7 +1361,8 @@
    "kind": "photo",
    "subj": "e0e3f6feffff",
    "credit": "Photos: Prime Minister's Office / Wikimedia Commons; Wikimedia Commons contributor / Wikimedia Commons; Photo Division, Ministry of Information & Broadcasting, / Wikimedia Commons; Shagil Kannur / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "new-income-tax-act-2025-explained-tax-year-slabs-deadlines": {
   "id": "o-new-income-tax-act-2025-explained-tax-year-slabs-deadlines",
@@ -1295,6 +1388,12 @@
    "kind": "photo",
    "subj": "101c1e3e7e7eff",
    "credit": "Photos: Ministry of Commerce and Industry (India) / Wikimedia Commons; Pinakpani / Wikimedia Commons; Billjones94 / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-new-income-tax-act-2025-explained-tax-year-slabs-deadlines-1280.webp",
+   "src800": "/photos/cut-o-new-income-tax-act-2025-explained-tax-year-slabs-deadlines-640.webp",
+   "width": 1280,
+   "height": 985
   }
  },
  "pm-kisan-25th-instalment-date-status-ekyc-explained": {
@@ -1321,7 +1420,8 @@
    "kind": "photo",
    "subj": "ff3310000c7cfffb",
    "credit": "Photos: Ministry of Agriculture and Farmers' Welfare / Wikimedia Commons; Anil Kaushik / Wikimedia Commons; Rakesh from Bangalore / Wikimedia Commons; Tobi Kellner / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "8th-pay-commission-explained-salary-pension-fitment-factor": {
   "id": "o-8th-pay-commission-explained-salary-pension-fitment-factor",
@@ -1345,7 +1445,8 @@
    "kind": "photo",
    "subj": "ffffff7e00000603",
    "credit": "Photos: Pinakpani / Wikimedia Commons; Rakesh from Bangalore / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "akali-dal-bjp-alliance-punjab-2027-explained": {
   "id": "o-akali-dal-bjp-alliance-punjab-2027-explained",
@@ -1371,6 +1472,12 @@
    "kind": "photo",
    "subj": "fffffc0c00000c3c",
    "credit": "Photos: Kuldeep Singh Deep / Wikimedia Commons; CIAT / Wikimedia Commons; Sarbjit Bahga / Wikimedia Commons; Reply.rajrewal / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-akali-dal-bjp-alliance-punjab-2027-explained-1280.webp",
+   "src800": "/photos/cut-o-akali-dal-bjp-alliance-punjab-2027-explained-640.webp",
+   "width": 1280,
+   "height": 621
   }
  },
  "assembly-elections-2027-dates-up-punjab-uttarakhand-goa-manipur": {
@@ -1397,7 +1504,8 @@
    "kind": "photo",
    "subj": "808080826267fff",
    "credit": "Photos: Prime Minister's Office / Wikimedia Commons; Election Commission of India / Wikimedia Commons; Mohammad Azahar / Wikimedia Commons; Shagil Kannur / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "census-2027-self-enumeration-up-punjab-goa-uttarakhand-november-16": {
   "id": "o-census-2027-self-enumeration-up-punjab-goa-uttarakhand-november-16",
@@ -1410,7 +1518,13 @@
   "licence": "GODL-India",
   "alt": "Prime Minister Narendra Modi fills out the Census 2027 self-enumeration form in New Delhi, April 1, 2026",
   "alt_hi": "प्रधानमंत्री नरेंद्र मोदी 1 अप्रैल 2026 को नई दिल्ली में जनगणना 2027 का स्व-गणना फॉर्म भरते हुए",
-  "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Bharat,_Shri_Narendra_Damodardas_Modi_fills_out_the_self-enumeration_for_Census_2027.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Bharat,_Shri_Narendra_Damodardas_Modi_fills_out_the_self-enumeration_for_Census_2027.jpg",
+  "cut": {
+   "src": "/photos/cut-o-census-2027-self-enumeration-up-punjab-goa-uttarakhand-november-16-1280.webp",
+   "src800": "/photos/cut-o-census-2027-self-enumeration-up-punjab-goa-uttarakhand-november-16-640.webp",
+   "width": 1270,
+   "height": 877
+  }
  },
  "holiday-list-2027-india-central-government-gazetted-holidays": {
   "id": "o-holiday-list-2027-india-central-government-gazetted-holidays",
@@ -1436,7 +1550,8 @@
    "kind": "photo",
    "subj": "3e3f7f3f1c1c0c",
    "credit": "Photos: Slyronit / Wikimedia Commons; Pinakpani / Wikimedia Commons; Ravi Dwivedi / Wikimedia Commons; Belur Ashok from Secunderabad, India / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "irctc-train-ticket-booking-rules-2026-aadhaar-tatkal-chart": {
   "id": "o-irctc-train-ticket-booking-rules-2026-aadhaar-tatkal-chart",
@@ -1461,7 +1576,8 @@
    "kind": "photo",
    "subj": "fcfcfcf0f0800004",
    "credit": "Photos: Ravi Dwivedi / Wikimedia Commons; Belur Ashok from Secunderabad, India / Wikimedia Commons; Saankav / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "pm-surya-ghar-muft-bijli-yojana-subsidy-how-to-apply": {
   "id": "o-pm-surya-ghar-muft-bijli-yojana-subsidy-how-to-apply",
@@ -1485,7 +1601,8 @@
    "kind": "photo",
    "subj": "fffefc0040c0e030",
    "credit": "Photos: Biswarup Ganguly / Wikimedia Commons; Rakesh from Bangalore / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "punjab-election-2027-how-punjab-voted-2022-117-seats": {
   "id": "o-punjab-election-2027-how-punjab-voted-2022-117-seats",
@@ -1511,7 +1628,8 @@
    "kind": "photo",
    "subj": "181c183c1c3cfe",
    "credit": "Photos: Jaypee / Wikimedia Commons; Mohammad Azahar / Wikimedia Commons; Kuldeepburjbhalaike / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "up-voter-list-2026-check-name-after-sir": {
   "id": "o-up-voter-list-2026-check-name-after-sir",
@@ -1538,7 +1656,8 @@
    "subj": "febe2a20b09088ac",
    "credit": "Photos: Government of India / Wikimedia Commons; Mohammad Azahar / Wikimedia Commons; ArmouredCyborg / Wikimedia Commons; Election Commission of India / Wikimedia Commons"
   },
-  "notile": "tile matched an unrelated story (hourly-14, Nov 22)"
+  "notile": "tile matched an unrelated story (hourly-14, Nov 22)",
+  "cut": false
  },
  "uttarakhand-uniform-civil-code-explained-live-in-marriage-registration": {
   "id": "o-uttarakhand-uniform-civil-code-explained-live-in-marriage-registration",
@@ -1564,7 +1683,8 @@
    "kind": "photo",
    "subj": "c7c78bc9e98181e1",
    "credit": "Photos: Prime Minister's Office / Wikimedia Commons; Utkarsh saxena / Wikimedia Commons; Debasish Dey / Wikimedia Commons; Raj Rewal Associates / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "womens-reservation-33-per-cent-when-will-it-start-explained": {
   "id": "o-womens-reservation-33-per-cent-when-will-it-start-explained",
@@ -1577,7 +1697,8 @@
   "licence": "GODL-India",
   "alt": "The new Parliament building in New Delhi (file photo)",
   "alt_hi": "नई दिल्ली में नया संसद भवन (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Glimpse_of_the_new_Parliament_Building,_in_New_Delhi.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Glimpse_of_the_new_Parliament_Building,_in_New_Delhi.jpg",
+  "cut": false
  },
  "ayushman-vay-vandana-card-70-plus-5-lakh-cover-how-to-apply": {
   "id": "o-ayushman-vay-vandana-card-70-plus-5-lakh-cover-how-to-apply",
@@ -1602,6 +1723,12 @@
    "kind": "photo",
    "subj": "e7c39bffff3c1800",
    "credit": "Photos: Ministry of Health and Family Welfare / Wikimedia Commons; শরদিন্দু ভট্টাচার্য্য / Wikimedia Commons; WakeMed Heart & Vascular / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-ayushman-vay-vandana-card-70-plus-5-lakh-cover-how-to-apply-1280.webp",
+   "src800": "/photos/cut-o-ayushman-vay-vandana-card-70-plus-5-lakh-cover-how-to-apply-640.webp",
+   "width": 1222,
+   "height": 772
   }
  },
  "manipur-election-2027-60-seats-after-presidents-rule": {
@@ -1672,7 +1799,8 @@
    "kind": "photo",
    "subj": "ffff171a000000f0",
    "credit": "Photos: A. J. T. Johnsingh, WWF-India and NCF / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Bnarayan22 / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "megamalai-ruling-forest-rights-line-must-be-honest": {
   "id": "o-megamalai-ruling-forest-rights-line-must-be-honest",
@@ -1698,7 +1826,8 @@
    "kind": "photo",
    "subj": "ff1f404603020000",
    "credit": "Photos: Shanmugam. M / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons; Vroomtrapit at English Wikipedia / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "delhi-air-monitors-that-go-blank-on-the-worst-night": {
   "id": "o-delhi-air-monitors-that-go-blank-on-the-worst-night",
@@ -1724,7 +1853,8 @@
    "kind": "photo",
    "subj": "ffff3c1838380000",
    "credit": "Photos: Sumita Roy Dutta / Wikimedia Commons; wili hybrid / Wikimedia Commons; Sumitmpsd / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "kharge-hawa-ka-hisaab-delhi-air-figures-claim": {
   "id": "o-kharge-hawa-ka-hisaab-delhi-air-figures-claim",
@@ -1750,7 +1880,8 @@
    "kind": "photo",
    "subj": "f8f0f0f080e0f0f3",
    "credit": "Photos: Ajay Kumar Koli / Wikimedia Commons; Sumita Roy Dutta / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Reply.rajrewal / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "digital-arrest-victims-should-be-repaid-by-the-bank-first": {
   "id": "r-digital-arrest-victims-should-be-repaid-by-the-bank-first",
@@ -1775,7 +1906,8 @@
    "kind": "photo",
    "subj": "ffffff8c8cf00000",
    "credit": "Photos: Subhashish Panigrahi / Wikimedia Commons; Pinakpani / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "digital-arrest-scam-explained-supreme-court-banks-whatsapp": {
   "id": "r-digital-arrest-scam-explained-supreme-court-banks-whatsapp",
@@ -1800,7 +1932,8 @@
    "kind": "photo",
    "subj": "fffff9f8c0000020",
    "credit": "Photos: Pinakpani / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; AroundTheGlobe / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "amit-shah-3-crore-infiltrators-sir-absent-voters-claim": {
   "id": "o-amit-shah-3-crore-infiltrators-sir-absent-voters-claim",
@@ -1826,7 +1959,8 @@
    "kind": "photo",
    "subj": "ffffe7e7e3c38383",
    "credit": "Photos: Ministry of Cooperation / Wikimedia Commons; Ramesh Lalwani / Wikimedia Commons; Arupparia / Wikimedia Commons; Tanvir Rahat / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "extradition-explained-hasina-india-bangladesh-treaty": {
   "id": "o-extradition-explained-hasina-india-bangladesh-treaty",
@@ -1851,7 +1985,8 @@
    "kind": "photo",
    "subj": "dfdfc7c3c3c3c3c7",
    "credit": "Photos: Press Information Department / Wikimedia Commons; Nahid.rajbd / Wikimedia Commons; Tanvir Rahat / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "parameshwara-constitution-says-reservation-in-proportion-to-population-claim": {
   "id": "o-parameshwara-constitution-says-reservation-in-proportion-to-population-claim",
@@ -1877,7 +2012,8 @@
    "kind": "photo",
    "subj": "81810383113fbf3",
    "credit": "Photos: Manjeshpv / Wikimedia Commons; SpeakingArch / Wikimedia Commons; Moheen Reeyad / Wikimedia Commons; Pinakpani / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "swachh-survekshan-rankings-need-sewage-and-waste-data-not-awards": {
   "id": "o-swachh-survekshan-rankings-need-sewage-and-waste-data-not-awards",
@@ -1902,7 +2038,8 @@
    "kind": "photo",
    "subj": "3fff9f9fb8203000",
    "credit": "Photos: PIB; Legaleagle86 / Wikimedia Commons; Delhi High Court / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "reservation-50-per-cent-ceiling-explained-indra-sawhney-karnataka": {
   "id": "o-reservation-50-per-cent-ceiling-explained-indra-sawhney-karnataka",
@@ -1928,7 +2065,8 @@
    "kind": "photo",
    "subj": "ffffc08000000000",
    "credit": "Photos: Moheen Reeyad / Wikimedia Commons; N. Vivekananthamoorthy / Wikimedia Commons; Pinakpani / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "karnataka-ninth-schedule-only-permanent-safeguard-quota-claim": {
   "id": "o-karnataka-ninth-schedule-only-permanent-safeguard-quota-claim",
@@ -1954,6 +2092,12 @@
    "kind": "photo",
    "subj": "24203038383e7e7e",
    "credit": "Photos: DAR.45m / Wikimedia Commons; Moheen Reeyad / Wikimedia Commons; Pinakpani / Wikimedia Commons; SpeakingArch / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-karnataka-ninth-schedule-only-permanent-safeguard-quota-claim-1280.webp",
+   "src800": "/photos/cut-o-karnataka-ninth-schedule-only-permanent-safeguard-quota-claim-640.webp",
+   "width": 758,
+   "height": 636
   }
  },
  "nbs-explained-fertiliser-subsidy-rabi-2026-27-dap-urea": {
@@ -2066,6 +2210,12 @@
    "kind": "photo",
    "subj": "ffffcb8981818181",
    "credit": "Photos: IAEA Imagebank / Wikimedia Commons; Ramesh Lalwani / Wikimedia Commons; Photo Division, Ministry of Information & Broadcasting, / Wikimedia Commons; Nikhilb239 / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-r-delimitation-bill-361-votes-needed-two-thirds-claim-1280.webp",
+   "src800": "/photos/cut-r-delimitation-bill-361-votes-needed-two-thirds-claim-640.webp",
+   "width": 914,
+   "height": 895
   }
  },
  "nadda-tb-deaths-38-percent-who-report-claim": {
@@ -2091,7 +2241,8 @@
    "kind": "photo",
    "subj": "307477febff",
    "credit": "Photos: Ministry of Health and Family Welfare / Wikimedia Commons; শরদিন্দু ভট্টাচার্য্য / Wikimedia Commons; WakeMed Heart & Vascular / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "website-blocking-explained-section-69a-forged-court-orders-129-betting-sites": {
   "id": "o-website-blocking-explained-section-69a-forged-court-orders-129-betting-sites",
@@ -2117,7 +2268,8 @@
    "kind": "photo",
    "subj": "8f8fd7d7df070000",
    "credit": "Photos: Ramesh Lalwani / Wikimedia Commons; Vroomtrapit / Wikimedia Commons; Pinakpani / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "monsoon-session-unprorogued-record-88-days-ramesh-claim": {
   "id": "o-monsoon-session-unprorogued-record-88-days-ramesh-claim",
@@ -2139,6 +2291,12 @@
    "kind": "photo",
    "subj": "183818002c6efe",
    "credit": "Photo: Yann Forget from India / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-monsoon-session-unprorogued-record-88-days-ramesh-claim-1280.webp",
+   "src800": "/photos/cut-o-monsoon-session-unprorogued-record-88-days-ramesh-claim-640.webp",
+   "width": 1057,
+   "height": 771
   }
  },
  "goyal-record-october-exports-90-billion-claim": {
@@ -2160,6 +2318,12 @@
    "kind": "photo",
    "subj": "ffffbefe88888080",
    "credit": "Photo: Office of the United States Trade Representative / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-r-goyal-record-october-exports-90-billion-claim-1280.webp",
+   "src800": "/photos/cut-r-goyal-record-october-exports-90-billion-claim-640.webp",
+   "width": 876,
+   "height": 698
   }
  },
  "telangana-gig-workers-law-will-be-judged-by-the-first-claim-paid": {
@@ -2185,6 +2349,12 @@
    "kind": "photo",
    "subj": "f7e3e3e3c3878787",
    "credit": "Photos: Sidheeq / Wikimedia Commons; Yakshitha / Wikimedia Commons; Department of Language and Culture, Government of Telangana / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-r-telangana-gig-workers-law-will-be-judged-by-the-first-claim-paid-1280.webp",
+   "src800": "/photos/cut-r-telangana-gig-workers-law-will-be-judged-by-the-first-claim-paid-640.webp",
+   "width": 1048,
+   "height": 782
   }
  },
  "rahul-gandhi-70-lakh-voters-maharashtra-bharat-summit-claim": {
@@ -2211,7 +2381,8 @@
    "kind": "portrait",
    "subj": "f7e3e3e3c3c1c1c1",
    "credit": "Photos: Sidheeq / Wikimedia Commons, CC BY-SA 4.0; Photo Division, Ministry of Information & Broadcasting, Government of India / Wikimedia Commons; Wasiul Bahar / Wikimedia Commons; Ramesh Lalwani / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "ninth-schedule-explained-karnataka-sc-st-quota-article-31b": {
   "id": "o-ninth-schedule-explained-karnataka-sc-st-quota-article-31b",
@@ -2237,6 +2408,12 @@
    "kind": "photo",
    "subj": "ffe7c3c3e7e7d181",
    "credit": "Photos: Government of India / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Moheen Reeyad / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-ninth-schedule-explained-karnataka-sc-st-quota-article-31b-1280.webp",
+   "src800": "/photos/cut-o-ninth-schedule-explained-karnataka-sc-st-quota-article-31b-640.webp",
+   "width": 1000,
+   "height": 817
   }
  },
  "india-us-trade-deal-explained-first-tranche-what-is-settled-what-is-left": {
@@ -2261,6 +2438,12 @@
    "kind": "photo",
    "subj": "7001018196ff7ff",
    "credit": "Photos: Ministry of Commerce and Industry (India) / Wikimedia Commons; Architect of the Capitol / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-india-us-trade-deal-explained-first-tranche-what-is-settled-what-is-left-1280.webp",
+   "src800": "/photos/cut-o-india-us-trade-deal-explained-first-tranche-what-is-settled-what-is-left-640.webp",
+   "width": 1205,
+   "height": 772
   }
  },
  "kharge-petrol-up-43-percent-diesel-68-percent-since-2014-claim": {
@@ -2286,7 +2469,8 @@
    "kind": "photo",
    "subj": "207672f3f7f7e",
    "credit": "Photos: Ministry of Railways / Wikimedia Commons; Bill Strong from Melbourne, Australia / Wikimedia Commons; Raj Rewal Associates / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "modi-tribals-full-rights-over-bamboo-claim": {
   "id": "o-modi-tribals-full-rights-over-bamboo-claim",
@@ -2308,7 +2492,8 @@
    "kind": "portrait",
    "subj": "ffe7e7e7e1e1c0c0",
    "credit": "Photo: Narendra Modi / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "nha-2023-24-govt-health-spending-4-14-lakh-crore-oop-42-7": {
   "id": "o-nha-2023-24-govt-health-spending-4-14-lakh-crore-oop-42-7",
@@ -2333,7 +2518,8 @@
    "kind": "photo",
    "subj": "b9b9113d2d21ffe7",
    "credit": "Photos: Ministry of Health and Family Welfare / Wikimedia Commons; শরদিন্দু ভট্টাচার্য্য / Wikimedia Commons; WakeMed Heart & Vascular / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "suvendu-adhikari-caa-all-eligible-applications-disposed-by-december-31-claim": {
   "id": "o-suvendu-adhikari-caa-all-eligible-applications-disposed-by-december-31-claim",
@@ -2358,7 +2544,8 @@
    "kind": "photo",
    "subj": "f7e3e3e3e3e3e7e3",
    "credit": "Photos: Prime Minister's Office / Wikimedia Commons; Biswarup Ganguly / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts": {
   "id": "r-supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts",
@@ -2383,7 +2570,8 @@
    "kind": "photo",
    "subj": "ffff677f67000000",
    "credit": "Photos: Subhashish Panigrahi / Wikimedia Commons; Vroomtrapit / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "india-japan-2plus2-explained-tokyo-defence-foreign-ministers": {
   "id": "o-india-japan-2plus2-explained-tokyo-defence-foreign-ministers",
@@ -2409,6 +2597,12 @@
    "kind": "photo",
    "subj": "ffe7e7e7c2424246",
    "credit": "Photos: Ministry of Defence / Wikimedia Commons; https://www.mod.go.jp/msdf/index.html 海上自衛隊 / Wikimedia Commons; Syced / Wikimedia Commons; CEphoto, Uwe Aranas / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-india-japan-2plus2-explained-tokyo-defence-foreign-ministers-1280.webp",
+   "src800": "/photos/cut-o-india-japan-2plus2-explained-tokyo-defence-foreign-ministers-640.webp",
+   "width": 823,
+   "height": 643
   }
  },
  "latif-bhat-last-local-lashkar-terrorist-valley-shah-claim": {
@@ -2431,7 +2625,8 @@
    "kind": "photo",
    "subj": "ffffe7e7e3c38383",
    "credit": "Photo: Ministry of Cooperation / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "air-india-crash-probe-final-stages-supreme-court": {
   "id": "o-air-india-crash-probe-final-stages-supreme-court",
@@ -2457,7 +2652,8 @@
    "kind": "photo",
    "subj": "c7e7c7c3e7e3c381",
    "credit": "Photos: Inter-Pacific Bar Association (IPBA) / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Manishontop02 / Wikimedia Commons; Colin Cooke Photo / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "air-india-ai171-final-report-must-be-public": {
   "id": "o-air-india-ai171-final-report-must-be-public",
@@ -2483,7 +2679,8 @@
    "kind": "photo",
    "subj": "4f0707070307c6f4",
    "credit": "Photos: Prime Minister's Office / Wikimedia Commons; Premkudva / Wikimedia Commons; Bernard Gagnon / Wikimedia Commons; Gujaratin / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "modi-world-bank-50-crore-poverty-claim": {
   "id": "o-modi-world-bank-50-crore-poverty-claim",
@@ -2509,7 +2706,8 @@
    "kind": "portrait",
    "subj": "ffe7e7e7e1e1c0c0",
    "credit": "Photos: Narendra Modi / Wikimedia Commons; PareeKatti24 / Wikimedia Commons; Pinakpani / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "sc-dalmia-sundargarh-gram-sabha-consent-quashed": {
   "id": "r-sc-dalmia-sundargarh-gram-sabha-consent-quashed",
@@ -2534,7 +2732,8 @@
    "kind": "photo",
    "subj": "ffff677f67000000",
    "credit": "Photos: Subhashish Panigrahi / Wikimedia Commons; Hpsatapathy / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "bird-flu-vaccine-h5n1-chouhan-nihsad-bhopal": {
   "id": "o-bird-flu-vaccine-h5n1-chouhan-nihsad-bhopal",
@@ -2556,7 +2755,8 @@
    "kind": "photo",
    "subj": "ffff2010000c7cff",
    "credit": "Photo: Ministry of Agriculture and Farmers' Welfare / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "rahul-gandhi-india-given-up-manufacturing-chicago-claim": {
   "id": "o-rahul-gandhi-india-given-up-manufacturing-chicago-claim",
@@ -2582,7 +2782,8 @@
    "kind": "portrait",
    "subj": "f7e3e3e3c3c1c1c1",
    "credit": "Photos: Sidheeq / Wikimedia Commons, CC BY-SA 4.0; Nikhilb239 / Wikimedia Commons; Shagil Kannur / Wikimedia Commons; Kuldeepburjbhalaike / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "gram-sabha-consent-must-come-before-the-land-is-taken-sundargarh": {
   "id": "o-gram-sabha-consent-must-come-before-the-land-is-taken-sundargarh",
@@ -2608,7 +2809,8 @@
    "kind": "photo",
    "subj": "f0800007fffffff",
    "credit": "Photos: Bikash Lakra / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Hpsatapathy / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "icj-myanmar-rohingya-genocide-ruling-explained-what-it-means-india": {
   "id": "o-icj-myanmar-rohingya-genocide-ruling-explained-what-it-means-india",
@@ -2634,7 +2836,8 @@
    "kind": "photo",
    "subj": "8080bcbfffdf1f08",
    "credit": "Photos: Velvet / Wikimedia Commons; Bill Strong from Melbourne, Australia / Wikimedia Commons; Narendra Modi / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "supreme-court-stays-madras-hc-thiruparankundram-deepam-lamp": {
   "id": "o-supreme-court-stays-madras-hc-thiruparankundram-deepam-lamp",
@@ -2660,7 +2863,8 @@
    "kind": "photo",
    "subj": "ffff200818080000",
    "credit": "Photos: Pratyeka / Wikimedia Commons; Legaleagle86 / Wikimedia Commons; Yercaud-elango / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "nitish-setu-modi-dedicates-vaishali-34470-crore-tejashwi-credit-row": {
   "id": "o-nitish-setu-modi-dedicates-vaishali-34470-crore-tejashwi-credit-row",
@@ -2685,7 +2889,8 @@
    "kind": "portrait",
    "subj": "ffffe7e7fb818282",
    "credit": "Photos: Government of India / Wikimedia Commons, GODL-India; Rahulkrsah / Wikimedia Commons; SmTkMrVrA / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "amit-shah-arunachal-police-colour-banderdewa-siang-dam-protesters": {
   "id": "o-amit-shah-arunachal-police-colour-banderdewa-siang-dam-protesters",
@@ -2710,7 +2915,8 @@
    "kind": "photo",
    "subj": "fff7f7f2b0101033",
    "credit": "Photos: PIB; ঈশান জ্যোতি বৰা / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "manipur-chandel-spurious-liquor-deaths": {
   "id": "i-manipur-chandel-spurious-liquor-deaths",
@@ -2766,7 +2972,8 @@
   "licence": "Attribution",
   "alt": "Tejashwi Yadav, as deputy chief minister, with Nitish Kumar at a Patna Metro works review (file photo)",
   "alt_hi": "उपमुख्यमंत्री रहते तेजस्वी यादव, नीतीश कुमार के साथ पटना मेट्रो के काम की समीक्षा में (फाइल फोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Nitish_Kumar_and_Tejaswi_Yadav_examining_the_work_of_Patna_Metro.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Nitish_Kumar_and_Tejaswi_Yadav_examining_the_work_of_Patna_Metro.jpg",
+  "cut": false
  },
  "india-canada-cepa-sixth-round-concludes-goyal-sidhu": {
   "id": "o-india-canada-cepa-sixth-round-concludes-goyal-sidhu",
@@ -2788,7 +2995,8 @@
    "kind": "photo",
    "subj": "98383c3e3e3c3c78",
    "credit": "Photo: U.S. Department of State from United States / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "rbi-panchayat-finances-grants-90-per-cent-report": {
   "id": "r-rbi-panchayat-finances-grants-90-per-cent-report",
@@ -2812,7 +3020,8 @@
    "kind": "photo",
    "subj": "ff5f000060787e1e",
    "credit": "Photos: মঞ্জুর আলম খান / Wikimedia Commons; Suhasajgaonkar / Wikimedia Commons; Sailko / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "nepal-india-ties-explained-shah-modi-talks-border-power-trade": {
   "id": "o-nepal-india-ties-explained-shah-modi-talks-border-power-trade",
@@ -2837,6 +3046,12 @@
    "kind": "photo",
    "subj": "ffc7171426004c1f",
    "credit": "Photos: Metro News / Wikimedia Commons; ::ErWin / Wikimedia Commons; Poida Smith / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-nepal-india-ties-explained-shah-modi-talks-border-power-trade-1280.webp",
+   "src800": "/photos/cut-o-nepal-india-ties-explained-shah-modi-talks-border-power-trade-640.webp",
+   "width": 786,
+   "height": 662
   }
  },
  "rafale-india-active-fleet-32-of-36-four-lost-claim": {
@@ -2863,7 +3078,8 @@
    "kind": "photo",
    "subj": "ffffff4d00000000",
    "credit": "Photos: Dylan Agbagni / Wikimedia Commons; Colin Cooke Photo / Wikimedia Commons; Rameshng / Wikimedia Commons; Premkudva / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "supertech-cji-surya-kant-recuses-special-bench": {
   "id": "o-supertech-cji-surya-kant-recuses-special-bench",
@@ -2888,6 +3104,12 @@
    "kind": "photo",
    "subj": "efcfc7c7c7c78118",
    "credit": "Photos: Supreme Court of India / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-supertech-cji-surya-kant-recuses-special-bench-1280.webp",
+   "src800": "/photos/cut-o-supertech-cji-surya-kant-recuses-special-bench-640.webp",
+   "width": 1213,
+   "height": 850
   }
  },
  "west-bengal-cabinet-paschim-banga-rename-december-9": {
@@ -2913,7 +3135,8 @@
    "kind": "photo",
    "subj": "f7e3e3e3e3e3e7e3",
    "credit": "Photos: Prime Minister's Office / Wikimedia Commons; Pinakpani / Wikimedia Commons; P.K.Niyogi / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "sc-bs-vi-only-delhi-ncr-commercial-vehicles-ban-mooted": {
   "id": "r-sc-bs-vi-only-delhi-ncr-commercial-vehicles-ban-mooted",
@@ -2938,7 +3161,8 @@
    "kind": "photo",
    "subj": "7fff7f0000c080",
    "credit": "Photos: wili hybrid / Wikimedia Commons; Prami.ap90 / Wikimedia Commons; Pinakpani / Wikimedia Commons; NOAA / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "bs-vi-only-delhi-supreme-court-needs-written-order-and-phased-plan-for-trucks": {
   "id": "o-bs-vi-only-delhi-supreme-court-needs-written-order-and-phased-plan-for-trucks",
@@ -2964,7 +3188,8 @@
    "kind": "photo",
    "subj": "f9e3e3d181800001",
    "credit": "Photos: Andreweland / Wikimedia Commons; Pinakpani / Wikimedia Commons; wili hybrid / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "sebi-fpi-additional-disclosure-jairam-ramesh-reopens-loophole-claim": {
   "id": "o-sebi-fpi-additional-disclosure-jairam-ramesh-reopens-loophole-claim",
@@ -2990,6 +3215,12 @@
    "kind": "photo",
    "subj": "183818002c6efe",
    "credit": "Photos: Yann Forget from India / Wikimedia Commons; Nikhilb239 / Wikimedia Commons; Narendra Modi / Wikimedia Commons; Appaiah / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-o-sebi-fpi-additional-disclosure-jairam-ramesh-reopens-loophole-claim-1280.webp",
+   "src800": "/photos/cut-o-sebi-fpi-additional-disclosure-jairam-ramesh-reopens-loophole-claim-640.webp",
+   "width": 1057,
+   "height": 771
   }
  },
  "sc-bengal-sir-appeals-deleted-voters-priority-more-tribunals": {
@@ -3016,7 +3247,8 @@
    "kind": "photo",
    "subj": "bfffbfbd98106060",
    "credit": "Photos: Supreme Court of India / Wikimedia Commons; G41rn8 / Wikimedia Commons; Pinakpani / Wikimedia Commons; Biswarup Ganguly / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "anaemia-icmr-sampada-survey-2023-25-nfhs-5": {
   "id": "o-anaemia-icmr-sampada-survey-2023-25-nfhs-5",
@@ -3041,7 +3273,8 @@
    "kind": "photo",
    "subj": "f3f3c1c0c080c6c2",
    "credit": "Photos: Jaisuvyas / Wikimedia Commons; শরদিন্দু ভট্টাচার্য্য / Wikimedia Commons; WakeMed Heart & Vascular / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "rbi-stop-switch-trusted-person-explained-draft-digital-fraud": {
   "id": "r-rbi-stop-switch-trusted-person-explained-draft-digital-fraud",
@@ -3066,7 +3299,8 @@
    "kind": "photo",
    "subj": "3838387e7f7c6464",
    "credit": "Photos: सुबोध कुलकर्णी / Wikimedia Commons; Pinakpani / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "shivraj-chouhan-punjab-pmfby-not-implemented-claim": {
   "id": "o-shivraj-chouhan-punjab-pmfby-not-implemented-claim",
@@ -3092,7 +3326,8 @@
    "kind": "photo",
    "subj": "ffff2010000c7cff",
    "credit": "Photos: Ministry of Agriculture and Farmers' Welfare / Wikimedia Commons; CIAT / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "nipu-urea-six-brownfield-plants-54000-crore": {
   "id": "o-nipu-urea-six-brownfield-plants-54000-crore",
@@ -3114,7 +3349,8 @@
    "kind": "photo",
    "subj": "b9b9113d2d21ffe7",
    "credit": "Photo: Ministry of Health and Family Welfare / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "nipu-urea-explained": {
   "id": "o-nipu-urea-explained",
@@ -3136,7 +3372,8 @@
    "kind": "photo",
    "subj": "c9c1c1c1c1c3c3c3",
    "credit": "Photo: President's Secretariat / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "commerce-ministry-no-structural-excess-capacity-any-sector-claim": {
   "id": "o-commerce-ministry-no-structural-excess-capacity-any-sector-claim",
@@ -3149,7 +3386,8 @@
   "licence": "Public domain",
   "alt": "Piyush Goyal (file photo)",
   "alt_hi": "पीयूष गोयल (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Piyush_Goyal_(cropped).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Piyush_Goyal_(cropped).jpg",
+  "cut": false
  },
  "constitution-day-77th-modi-article-congress-samvidhan-raksha-marches": {
   "id": "r-constitution-day-77th-modi-article-congress-samvidhan-raksha-marches",
@@ -3174,6 +3412,12 @@
    "kind": "photo",
    "subj": "ffe7e7e7e1e1c0c0",
    "credit": "Photos: Narendra Modi / Wikimedia Commons; Election Commission of India / Wikimedia Commons; Ramesh Lalwani / Wikimedia Commons; Bill Strong from Melbourne, Australia / Wikimedia Commons"
+  },
+  "cut": {
+   "src": "/photos/cut-r-constitution-day-77th-modi-article-congress-samvidhan-raksha-marches-1280.webp",
+   "src800": "/photos/cut-r-constitution-day-77th-modi-article-congress-samvidhan-raksha-marches-640.webp",
+   "width": 635,
+   "height": 736
   }
  },
  "gadkari-bengal-75000-crore-highways-kolkata-ring-road": {
@@ -3198,7 +3442,8 @@
    "kind": "photo",
    "subj": "83c7eff3f",
    "credit": "Photos: PIB; P.K.Niyogi / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "front-of-pack-warning-labels-explained-supreme-court-sugar-salt-fat": {
   "id": "s-front-of-pack-warning-labels-explained-supreme-court-sugar-salt-fat",
@@ -3265,7 +3510,8 @@
    "kind": "photo",
    "subj": "ffdec0e7ff030000",
    "credit": "Photos: Nanditha Gogate, WELL Labs / Wikimedia Commons; Ravi Dwivedi / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "assam-toll-plazas-only-three-legal-nhai-rti-claim": {
   "id": "s-assam-toll-plazas-only-three-legal-nhai-rti-claim",
@@ -3330,7 +3576,8 @@
    "kind": "photo",
    "subj": "c0c0c0c8e0e0f0fc",
    "credit": "Photo: Prime Minister's Office / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "trai-1601-series-phase-ii-hospitals-ecommerce-airlines-service-calls": {
   "id": "s-trai-1601-series-phase-ii-hospitals-ecommerce-airlines-service-calls",
@@ -3397,7 +3644,8 @@
    "kind": "photo",
    "subj": "c7c7c7c7c7c7c3d1",
    "credit": "Photos: Indian Foreign Minister Jaishankar in New Delhi / Wikimedia Commons; Bernard Gagnon / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "access-benefit-sharing-explained-ayush-medicinal-plants": {
   "id": "o-access-benefit-sharing-explained-ayush-medicinal-plants",
@@ -3419,7 +3667,8 @@
    "kind": "photo",
    "subj": "7fff4f0701010103",
    "credit": "Photo: Krzysztof Ziarnek, Kenraiz / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "india-to-host-itu-plenipotentiary-conference-2030-pp-30": {
   "id": "o-india-to-host-itu-plenipotentiary-conference-2030-pp-30",
@@ -3443,7 +3692,8 @@
    "kind": "photo",
    "subj": "7fffffe00000000",
    "credit": "Photos: PIB; Pinakpani / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "bal-vivah-mukt-bharat-explained-child-marriage-target-nfhs-6": {
   "id": "o-bal-vivah-mukt-bharat-explained-child-marriage-target-nfhs-6",
@@ -3468,7 +3718,8 @@
    "kind": "photo",
    "subj": "3e1f1f1e1e000000",
    "credit": "Photos: PIB; IM3847 / Wikimedia Commons; Shagil Kannur / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "jute-commissioner-raw-jute-stock-limits-sell-excess-december-10": {
   "id": "o-jute-commissioner-raw-jute-stock-limits-sell-excess-december-10",
@@ -3492,7 +3743,8 @@
    "kind": "photo",
    "subj": "7f3f1e1c06e68010",
    "credit": "Photos: Shafi fotumcatcher / Wikimedia Commons; P.K.Niyogi / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "delimitation-bill-2026-seats-by-state-50-per-cent-explained": {
   "id": "o-delimitation-bill-2026-seats-by-state-50-per-cent-explained",
@@ -3518,7 +3770,8 @@
    "kind": "photo",
    "subj": "1997e7eff3c1818",
    "credit": "Photos: Ministry of Parliamentary Affairs / Wikimedia Commons; IM3847 / Wikimedia Commons; Shoonyea / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support": {
   "id": "o-delimitation-132nd-amendment-bill-50-per-cent-seats-dmk-support",
@@ -3531,7 +3784,8 @@
   "licence": "GODL-India",
   "alt": "DMK president M. K. Stalin with Prime Minister Narendra Modi (file photo)",
   "alt_hi": "प्रधानमंत्री नरेंद्र मोदी के साथ डीएमके अध्यक्ष एम. के. स्टालिन (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_with_M_K_Stalin_-_2024-09-27_-_2.png"
+  "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_with_M_K_Stalin_-_2024-09-27_-_2.png",
+  "cut": false
  },
  "thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers": {
   "id": "o-thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers",
@@ -3544,7 +3798,8 @@
   "licence": "CC BY 2.0",
   "alt": "Thiruparankundram hill above the Subramaniaswamy temple, Madurai (file photo)",
   "alt_hi": "मदुरै में सुब्रमण्यस्वामी मंदिर के ऊपर थिरुपरनकुंद्रम पहाड़ी (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Thiruparankundram_Murugan_temple_and_rock_hill.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Thiruparankundram_Murugan_temple_and_rock_hill.jpg",
+  "cut": false
  },
  "bombay-hc-tata-trusts-tata-sons-board-meeting-november-30": {
   "id": "o-bombay-hc-tata-trusts-tata-sons-board-meeting-november-30",
@@ -3557,7 +3812,8 @@
   "licence": "CC BY-SA 2.0",
   "alt": "Tata Sons Executive Chairman N. Chandrasekaran (file photo)",
   "alt_hi": "टाटा संस के कार्यकारी अध्यक्ष एन. चंद्रशेखरन (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Natarajan_Chandrasekaran_-_India_Economic_Summit_2011.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Natarajan_Chandrasekaran_-_India_Economic_Summit_2011.jpg",
+  "cut": false
  },
  "india-bloc-oppose-delimitation-bill-kharge-sc-st-seats": {
   "id": "r-india-bloc-oppose-delimitation-bill-kharge-sc-st-seats",
@@ -3582,7 +3838,8 @@
    "kind": "photo",
    "subj": "207672f3f7f7e",
    "credit": "Photos: Ministry of Railways / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Fotokannan / Wikimedia Commons; Shagil Kannur / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "packaged-drinking-water-testing-rules-explained-bisleri-fssai": {
   "id": "s-packaged-drinking-water-testing-rules-explained-bisleri-fssai",
@@ -3651,7 +3908,8 @@
    "kind": "photo",
    "subj": "c4d4f0f8f0f0c0c8",
    "credit": "Photos: Ricardo Stuckert/PR / Wikimedia Commons; Pinakpani / Wikimedia Commons; Shagil Kannur / Wikimedia Commons; Photo Division, Ministry of Information & Broadcasting, / Wikimedia Commons"
-  }
+  },
+  "cut": false
  },
  "delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order": {
   "id": "s-delhi-hc-bajaj-finance-facial-recognition-cameras-kyc-only-order",
@@ -3707,7 +3965,8 @@
   "licence": "CC BY 4.0",
   "alt": "Rahul Gandhi (file photo)",
   "alt_hi": "राहुल गांधी (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi.png"
+  "page": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi.png",
+  "cut": false
  },
  "gavai-letter-president-collegium-judges-diversity-explained": {
   "id": "o-gavai-letter-president-collegium-judges-diversity-explained",
@@ -3720,7 +3979,13 @@
   "licence": "GODL-India",
   "alt": "B. R. Gavai (file photo)",
   "alt_hi": "बी. आर. गवई (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:B_R_Gavai.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:B_R_Gavai.jpg",
+  "cut": {
+   "src": "/photos/cut-o-gavai-letter-president-collegium-judges-diversity-explained-1280.webp",
+   "src800": "/photos/cut-o-gavai-letter-president-collegium-judges-diversity-explained-640.webp",
+   "width": 1048,
+   "height": 734
+  }
  },
  "stalin-delimitation-bill-1971-population-claim": {
   "id": "o-stalin-delimitation-bill-1971-population-claim",
@@ -3733,7 +3998,8 @@
   "licence": "GODL-India",
   "alt": "DMK president M. K. Stalin greets Prime Minister Narendra Modi in New Delhi, September 2024 (file photo)",
   "alt_hi": "डीएमके अध्यक्ष एम. के. स्टालिन सितंबर 2024 में नई दिल्ली में प्रधानमंत्री नरेंद्र मोदी का अभिवादन करते हुए (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_with_M_K_Stalin_-_2024-09-27_-_1.png"
+  "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_with_M_K_Stalin_-_2024-09-27_-_1.png",
+  "cut": false
  },
  "delimitation-bills-lok-sabha-today-stalin-pawar-whips": {
   "id": "o-delimitation-bills-lok-sabha-today-stalin-pawar-whips",
@@ -3746,7 +4012,13 @@
   "licence": "GODL-India",
   "alt": "Amit Shah (file photo)",
   "alt_hi": "अमित शाह (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Union_Home_Minister,_Shri_Amit_Shah,_in_New_Delhi_on_August_19,_2019_(cropped).jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:The_Union_Home_Minister,_Shri_Amit_Shah,_in_New_Delhi_on_August_19,_2019_(cropped).jpg",
+  "cut": {
+   "src": "/photos/cut-o-delimitation-bills-lok-sabha-today-stalin-pawar-whips-1280.webp",
+   "src800": "/photos/cut-o-delimitation-bills-lok-sabha-today-stalin-pawar-whips-640.webp",
+   "width": 832,
+   "height": 618
+  }
  },
  "trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule": {
   "id": "o-trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule",
@@ -3759,7 +4031,13 @@
   "licence": "CC0",
   "alt": "Abhishek Banerjee (file photo)",
   "alt_hi": "अभिषेक बनर्जी (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Abhishek_Banerjee_Photo.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Abhishek_Banerjee_Photo.jpg",
+  "cut": {
+   "src": "/photos/cut-o-trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule-1280.webp",
+   "src800": "/photos/cut-o-trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule-640.webp",
+   "width": 867,
+   "height": 830
+  }
  },
  "delimitation-bills-introduced-lok-sabha-vote-december-1": {
   "id": "o-delimitation-bills-introduced-lok-sabha-vote-december-1",
@@ -3772,7 +4050,13 @@
   "licence": "GODL-India",
   "alt": "Amit Shah (file photo)",
   "alt_hi": "अमित शाह (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Shri_Amit_Shah_taking_charge_as_the_Union_Minister_for_Home_Affairs,_in_New_Delhi_on_June_01,_2019.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Shri_Amit_Shah_taking_charge_as_the_Union_Minister_for_Home_Affairs,_in_New_Delhi_on_June_01,_2019.jpg",
+  "cut": {
+   "src": "/photos/cut-o-delimitation-bills-introduced-lok-sabha-vote-december-1-1280.webp",
+   "src800": "/photos/cut-o-delimitation-bills-introduced-lok-sabha-vote-december-1-640.webp",
+   "width": 861,
+   "height": 648
+  }
  },
  "supreme-court-refuses-stay-vande-mataram-six-stanzas": {
   "id": "r-supreme-court-refuses-stay-vande-mataram-six-stanzas",
@@ -3784,6 +4068,7 @@
   "licence": "CC BY-SA 4.0",
   "alt": "Supreme Court of India, New Delhi (file photo)",
   "alt_hi": "नई दिल्ली में भारत का सुप्रीम कोर्ट (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg"
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+  "cut": false
  }
 }

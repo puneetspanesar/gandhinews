@@ -8,7 +8,7 @@ import Pic from '../components/Pic.astro';
 import { content, prefix, urlOf, whole, fmtDate } from '../lib/site';
 import { UI, SECTION_NAMES, HUBS, verdictKey, type Lang } from '../lib/i18n';
 import { websiteLd } from '../lib/seo';
-import { hasTile, tileOf, photoKey, oldCard } from '../lib/tile';
+import { hasTile, tileOf, photoKey, oldCard, cutOf } from '../lib/tile';
 import { ELECTIONS } from '../lib/elections';
 import EDITION from '../../content/edition.json';
 
@@ -52,6 +52,7 @@ const takeTop = (pool: any[], n: number) => { const out: any[] = []; for (const 
 const [L] = takeTop([...pinned.slice(0, 1), ...front.filter(isPhoto), ...front], 1);
 shown.add(photoKey(L.id) ?? '');
 // Under the lead: the pieces it names as related first, then the newest.
+const LC = cutOf(L.id, lang);
 const relOfLead = (L.d.related ?? []).map((id: string) => byId.get(id)).filter(Boolean);
 const leadLinks = takeTop([...relOfLead, ...front], 3);
 // Top of the page, option 3 (owner, November 29, 2026): the lead on a black panel with its picture beside it, then three
@@ -119,14 +120,16 @@ const vclass = (d: any) => (d.factcheck ? `v-${verdictKey(d.factcheck.verdict)}`
   <div class="w">
     {justIn && <a class="a-dev" href={justIn.href} data-ts={+new Date(justIn.d.published)}><b>{G.just}</b><span>{justIn.d.title}</span></a>}
 
-    <section class="a-top3" aria-labelledby="lead-h">
+    <section class={`a-top3${LC ? ' cut' : ''}`} aria-labelledby="lead-h">
       <div class="pn">
         <span class="a-k">{lab(L.d)}</span>
         <a href={L.href}><h1 id="lead-h">{L.d.title}</h1></a>
         <p class="sf">{L.d.standfirst}</p>
         {leadLinks.length > 0 && <div class="rl">{leadLinks.map((x: any) => <a href={x.href}>{pre(x.d)}{x.d.title}</a>)}</div>}
       </div>
-      <a class="pp" href={L.href}><Pic id={L.id} lang={lang} big eager sizes="(max-width: 860px) 100vw, 700px" /></a>
+      <a class="pp" href={L.href}>{LC
+        ? <span class="a-ph big pho cutp"><img src={LC.src} srcset={LC.srcset} sizes="(max-width: 860px) 100vw, 700px" alt={LC.alt} width={LC.width} height={LC.height} loading="eager" fetchpriority="high" decoding="sync" /></span>
+        : <Pic id={L.id} lang={lang} big eager sizes="(max-width: 860px) 100vw, 700px" />}</a>
     </section>
 
     <div class="a-cols3">
