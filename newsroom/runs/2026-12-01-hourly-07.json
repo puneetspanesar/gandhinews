@@ -1,0 +1,26 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-01T06:44:00+05:30",
+ "end": "2026-12-01T07:06:05+05:30",
+ "summary": "Morning edition: Q2 GDP 7.9% news; delimitation day-one piece held; lead is the 4 pm vote",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "delimitation-vote-today-owaisi-abstain-ncp-sp-split-trinamool-whips",
+   "kind": "other",
+   "why": "Rule 15(a)/(b): the piece rests almost entirely on other outlets' reports (LiveLaw, Millennium Post, India TV, ANI, PTI, Indian Express, Hindustan Times). The only primary source is a PIB release about the PM's canteen lunch, which supports one side paragraph, not the story (the vote, AIMIM abstention, NCP (SP) split, Trinamool whips). Also the Hindi Owaisi quote adds a line ('Abdul kya sirf ghulami karega in logon ki?') that the English does not carry.",
+   "fix": "Anchor it on official records the text actually uses: the Constitution (132nd Amendment) Bill text and the Lok Sabha List of Business / Bulletin for December 1 (confirming the 4 pm vote), and the uncorrected Lok Sabha debate of November 30 from sansad.in for the Gogoi, Shah and Owaisi quotes; mark them primary. Make the English and Hindi Owaisi quote say the same thing."
+  }
+ ],
+ "fixed_by_run": [
+  {
+   "id": "gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi",
+   "why": "Standfirst (EN and HI) says investment's 10.4% was 'the fastest of any spending head', but the story's own figures from the MoSPI note have exports growing 15.3%, which is faster. The claim is false as written.",
+   "done": "Standfirst reworded in both languages to 'the fastest of the domestic spending heads'."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

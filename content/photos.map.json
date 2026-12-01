@@ -4089,5 +4089,49 @@
    "width": 782,
    "height": 636
   }
+ },
+ "delimitation-vote-today-owaisi-abstain-ncp-sp-split-trinamool-whips": {
+  "id": "o-delimitation-vote-today-owaisi-abstain-ncp-sp-split-trinamool-whips",
+  "src": "/photos/o-delimitation-vote-today-owaisi-abstain-ncp-sp-split-trinamool-whips-1280.jpg",
+  "src800": "/photos/o-delimitation-vote-today-owaisi-abstain-ncp-sp-split-trinamool-whips-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 762,
+  "credit": "Photo: Planet Bulletin / Wikimedia Commons",
+  "licence": "CC BY 3.0",
+  "alt": "Asaduddin Owaisi (file photo)",
+  "alt_hi": "असदुद्दीन ओवैसी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:OwaisiMIM.png",
+  "cut": false
+ },
+ "gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi": {
+  "id": "o-gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi",
+  "src": "/photos/o-gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi-1280.jpg",
+  "src800": "/photos/o-gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 5184,
+  "credit": "Photo: Jim Carter / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "A construction worker on bamboo scaffolding in India (file photo)",
+  "alt_hi": "भारत में बांस के मचान पर एक निर्माण मज़दूर (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Male_labour_working_at_Building_construction_site.jpg",
+  "cut": {
+   "src": "/photos/cut-o-gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi-1280.webp",
+   "src800": "/photos/cut-o-gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi-640.webp",
+   "width": 667,
+   "height": 573
+  },
+  "treated": {
+   "src": "/photos/t-gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi-1280.jpg",
+   "src800": "/photos/t-gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi-640.jpg",
+   "cutout": false,
+   "with": [
+    "8th-pay-commission-explained-salary-pension-fitment-factor"
+   ],
+   "kind": "photo",
+   "subj": "d0c0d0d0d0d8d8d8",
+   "credit": "Photos: Jim Carter / Wikimedia Commons; Pinakpani / Wikimedia Commons"
+  }
  }
 }
