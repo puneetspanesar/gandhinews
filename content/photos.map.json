@@ -4133,5 +4133,49 @@
    "subj": "d0c0d0d0d0d8d8d8",
    "credit": "Photos: Jim Carter / Wikimedia Commons; Pinakpani / Wikimedia Commons"
   }
+ },
+ "abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day": {
+  "id": "s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day",
+  "src": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-en-3x2-1280.jpg",
+  "src800": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Tamluk MP Abhijit Gangopadhyay dies on vote day",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: तामलुक सांसद अभिजीत गंगोपाध्याय का मतदान के दिन निधन",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-hi-3x2-1280.jpg",
+    "src800": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-en-t-1280.jpg",
+    "src800": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-hi-t-1280.jpg",
+    "src800": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-en-1280.jpg",
+    "src800": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-hi-1280.jpg",
+    "src800": "/photos/s-abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day-hi-640.jpg"
+   }
+  },
+  "ihash": "7f802eceb3f8",
+  "nophoto": "no free photo of Abhijit Gangopadhyay; library, quick_photo, finder m13, PIB g13"
  }
 }

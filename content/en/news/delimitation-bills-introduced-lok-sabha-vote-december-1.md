@@ -24,7 +24,7 @@ hero:
   overlay:
     value: "Vote at 4 pm, December 1"
 upcoming: {date: 2026-12-01, en: "Lok Sabha votes on the Constitution (132nd Amendment) Bill at 4 pm", hi: "लोकसभा में संविधान (132वां संशोधन) विधेयक पर शाम 4 बजे मतदान"}
-related: [trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule]
+related: [abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day]
 seo:
   title: "Delimitation bills introduced in Lok Sabha; vote on Dec 1"
   description: "The Constitution (132nd Amendment) Bill was introduced on November 30 amid opposition protests. The Lok Sabha debates it for 14 hours and votes on December 1 at 4 pm."
@@ -117,3 +117,5 @@ The whips are pulling in opposite directions in two split parties. Kakoli Ghosh 
 ## What happens next
 
 The debate runs through Monday and Tuesday, with the vote at 4 pm on December 1. If the amendment passes the Lok Sabha, the Rajya Sabha, which sits from December 2, must pass it by the same two-thirds test, and **at least half the state legislatures** must then ratify it before it goes to the President.
+
+On the morning of the vote the House adjourned for an hour after the death of Tamluk MP Abhijit Gangopadhyay; [our report](/politics/abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day/) has the details.

@@ -25,7 +25,7 @@ hero:
   overlay:
     value: "1 दिसंबर, शाम 4 बजे मतदान"
 upcoming: {date: 2026-12-01, en: "Lok Sabha votes on the Constitution (132nd Amendment) Bill at 4 pm", hi: "लोकसभा में संविधान (132वां संशोधन) विधेयक पर शाम 4 बजे मतदान"}
-related: [trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule]
+related: [abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day]
 seo:
   title: "परिसीमन विधेयक लोकसभा में पेश, 1 दिसंबर को मतदान"
   description: "संविधान (132वां संशोधन) विधेयक 30 नवंबर को विपक्ष के विरोध के बीच पेश हुआ। लोकसभा इस पर 14 घंटे बहस करेगी और 1 दिसंबर को शाम 4 बजे मतदान होगा।"
@@ -112,3 +112,5 @@ verification:
 ## आगे क्या
 
 बहस सोमवार और मंगलवार को चलेगी और 1 दिसंबर को शाम 4 बजे मतदान होगा। अगर संशोधन लोकसभा से पारित हुआ, तो 2 दिसंबर से बैठने वाली राज्यसभा को भी इसे उसी दो-तिहाई कसौटी पर पारित करना होगा, और फिर **कम से कम आधे राज्य विधानमंडलों** को इसका अनुमोदन करना होगा, उसके बाद ही यह राष्ट्रपति के पास जाएगा।
+
+मतदान की सुबह तामलुक के सांसद अभिजीत गंगोपाध्याय के निधन के बाद सदन एक घंटे के लिए स्थगित हुआ; [हमारी रिपोर्ट](/hi/politics/abhijit-gangopadhyay-dies-lok-sabha-adjourns-delimitation-vote-day/) में पूरा ब्योरा है।
