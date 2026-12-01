@@ -1,0 +1,19 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-01T17:43:32+05:30",
+ "end": "2026-12-01T19:20:05+05:30",
+ "summary": "Evening edition: Lok Sabha backs delimitation amendment 363 to 166; bills tracker updated",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "homepage",
+   "why": "Lead bullets led with the November 30 'introduced' preview; delimitation crowded the top",
+   "done": "Lead's related list now starts with the Gangopadhyay piece and the seats explainer, so the stale 'introduced' preview is no longer under the lead; top pins changed to the GDP piece and the Vande Mataram ruling so the bullets span three sections. The Trinamool card in the States and world column is filled by the template from the newest politics pieces and was left; the next runs' politics pieces push it down."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

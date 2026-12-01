@@ -4177,5 +4177,36 @@
   },
   "ihash": "7f802eceb3f8",
   "nophoto": "no free photo of Abhijit Gangopadhyay; library, quick_photo, finder m13, PIB g13"
+ },
+ "lok-sabha-delimitation-bill-two-thirds-363-166-vote": {
+  "id": "r-lok-sabha-delimitation-bill-two-thirds-363-166-vote",
+  "src": "/photos/r-lok-sabha-delimitation-bill-two-thirds-363-166-vote-1280.jpg",
+  "src800": "/photos/r-lok-sabha-delimitation-bill-two-thirds-363-166-vote-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Photo: Ministry of Cooperation / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Union Home Minister Amit Shah speaking (file photo)",
+  "alt_hi": "केंद्रीय गृह मंत्री अमित शाह बोलते हुए (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Union_Minister_for_Home_Affairs.jpg",
+  "cut": {
+   "src": "/photos/cut-r-lok-sabha-delimitation-bill-two-thirds-363-166-vote-1280.webp",
+   "src800": "/photos/cut-r-lok-sabha-delimitation-bill-two-thirds-363-166-vote-640.webp",
+   "width": 768,
+   "height": 804
+  },
+  "treated": {
+   "src": "/photos/t-lok-sabha-delimitation-bill-two-thirds-363-166-vote-1280.jpg",
+   "src800": "/photos/t-lok-sabha-delimitation-bill-two-thirds-363-166-vote-640.jpg",
+   "cutout": false,
+   "with": [
+    "delimitation-bill-2026-seats-by-state-50-per-cent-explained",
+    "womens-reservation-33-per-cent-when-will-it-start-explained",
+    "special-intensive-revision-how-to-check-your-name"
+   ],
+   "kind": "photo",
+   "subj": "ffffe7e7e3c38383",
+   "credit": "Photos: Ministry of Cooperation / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Fotokannan / Wikimedia Commons"
+  }
  }
 }

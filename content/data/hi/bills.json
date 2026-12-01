@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "संसद में विधेयकों का ट्रैकर",
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "compiled_by": "गांधी न्यूज़ संपादकीय डेस्क",
     "default_source": "पीआरएस लेजिस्लेटिव रिसर्च के विधेयक पेज (प्रकाशन की तारीख नहीं; 11 अक्टूबर 2026 को देखे गए)",
     "count": 36,
@@ -1132,7 +1132,7 @@
       "stages": {
         "introduced": "2026-11-30",
         "committee": null,
-        "passed_ls": null,
+        "passed_ls": "2026-12-01",
         "passed_rs": null,
         "assent": null,
         "act_name": null
@@ -1145,9 +1145,13 @@
         {
           "title": "Gandhi News, 30 Nov 2026",
           "url": "/elections/delimitation-bills-introduced-lok-sabha-vote-december-1/"
+        },
+        {
+          "title": "Gandhi News, 1 Dec 2026",
+          "url": "/hi/elections/lok-sabha-delimitation-bill-two-thirds-363-166-vote/"
         }
       ],
-      "notes": "विधि मंत्री अर्जुन राम मेघवाल ने 30 नवंबर 2026 को विशेष बैठक में पेश किया; लोकसभा में मतदान 1 दिसंबर 2026 को शाम 4 बजे तय। हर सदन में मौजूद और वोट देने वाले सदस्यों का दो-तिहाई और कम से कम आधी राज्य विधानसभाओं की पुष्टि ज़रूरी।",
+      "notes": "विधि मंत्री अर्जुन राम मेघवाल ने 30 नवंबर 2026 को विशेष बैठक में पेश किया; लोकसभा में मतदान 1 दिसंबर 2026 को शाम 4 बजे तय। हर सदन में मौजूद और वोट देने वाले सदस्यों का दो-तिहाई और कम से कम आधी राज्य विधानसभाओं की पुष्टि ज़रूरी। Lok Sabha vote on 1 Dec 2026: 363 ayes, 166 noes, one abstention (live reports; the House's division record not yet seen). Goes to the Rajya Sabha, then ratification by half the states.",
       "name_hi": "संविधान (132वां संशोधन) विधेयक, 2026",
       "ministry_hi": "विधि और न्याय",
       "house_introduced_hi": "लोकसभा",

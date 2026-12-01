@@ -101,7 +101,7 @@ Parliamentary Affairs Minister Kiren Rijiju said his "contributions in public li
 
 Gangopadhyay became an additional judge of the Calcutta High Court in May 2018 and a permanent judge in July 2020. From November 2021 he passed a run of orders sending the **West Bengal School Service Commission recruitment case** to the CBI, and in May 2022 directed the then education minister Partha Chatterjee to appear before the agency. The orders made him a household name in the state and a target of the Trinamool Congress, then in power.
 
-He resigned from the bench on March 5, 2024 and **joined the BJP two days later**. He won Tamluk in the general election that summer. During that campaign the Election Commission censured him over remarks about Mamata Banerjee and barred him from campaigning for 24 hours.
+He resigned from the bench on March 5, 2024, and **joined the BJP two days later**. He won Tamluk in the general election that summer. During that campaign the Election Commission censured him over remarks about Mamata Banerjee and barred him from campaigning for 24 hours.
 
 ## What it means for today's vote
 
@@ -110,3 +110,5 @@ The debate on the delimitation bills resumed at noon, and the vote on the amendm
 Article 368 asks for two tests at once: a majority of the House's total membership, and two-thirds of the members present and voting. The death of a BJP member **leaves one more seat empty** and takes one vote from the treasury benches. Because the two-thirds is counted among those present and voting, the bar also falls by two-thirds of a vote. With the ruling alliance reported to be near, but not certain of, two-thirds, every absence counts, as [our check of the arithmetic](/elections/delimitation-bill-361-votes-needed-two-thirds-claim/) showed.
 
 Tamluk now falls vacant. The law requires a by-election within six months when more than a year of the House's term is left, which is the case here.
+
+**Update, December 1, 7:15 pm IST:** The Lok Sabha voted 363 to 166 for the amendment that evening. [Read our report of the vote](/elections/lok-sabha-delimitation-bill-two-thirds-363-166-vote/).
