@@ -1,0 +1,19 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-02T17:43:40+05:30",
+ "end": "2026-12-02T18:06:55+05:30",
+ "summary": "BJD backs delimitation bills (lead); Rajya Sabha weight explainer; bills tracker",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "bjd-backs-delimitation-in-upper-house-odisha-32-seats",
+   "why": "The Hindi twin's first paragraph does not say the same thing as the English. English: the BJD gives the government 'five of the votes it was short of' (it was six short: 157 against 163). Hindi: 'इससे सरकार को वे पांच वोट मिल गए जिनकी उसे कमी थी' (the government got the five votes it lacked), which says the gap is closed and contradicts the Hindi headline, standfirst and key points (162, one short of 163).",
+   "done": "Hindi first paragraph changed to 'उन छह वोटों में से पांच मिल गए'; English made explicit: 'five of the six votes it was short of'."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

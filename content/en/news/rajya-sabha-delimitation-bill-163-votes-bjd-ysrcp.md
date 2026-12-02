@@ -125,3 +125,5 @@ The government cleared the bar in the Lok Sabha **with ten votes to spare**, hel
 If the Rajya Sabha passes the amendment by the special majority, it goes to the state legislatures. Because it changes Articles 54 and 55, which govern the election of the President, **at least half the states must ratify it** before it can go for the President's assent. The bill itself says it comes into force on a date the Centre notifies.
 
 The two companion bills need only a simple majority in the Rajya Sabha. Our [state-by-state seat table](/elections/delimitation-bill-2026-seats-by-state-50-per-cent-explained/) shows how many seats each state would get, and our [report on the Lok Sabha vote](/elections/lok-sabha-delimitation-bill-two-thirds-363-166-vote/) has the debate.
+
+**Update, December 2, 6:40 pm:** The BJD said on Wednesday its five members will vote for the bill. [Our report on the BJD's decision](/elections/bjd-backs-delimitation-in-upper-house-odisha-32-seats/) has the new count.
