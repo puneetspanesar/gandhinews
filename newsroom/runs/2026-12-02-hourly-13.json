@@ -1,0 +1,29 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-02T12:43:29+05:30",
+ "end": "2026-12-02T13:05:27+05:30",
+ "summary": "Midday edition: AAP moves against Kang over delimitation whip, SC contempt notice to Nedumpara, India's HIV targets",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "aap-kang-disqualification-whip-delimitation-vote-cross-voting",
+   "why": "Main picture is a smiling close-up of Arvind Kejriwal. He neither spoke nor acted in this story: Sanjay Singh made the statement and Malvinder Singh Kang is the MP facing disqualification. The image also looks over-smoothed, as if machine-upscaled. Separately, the core development (AAP's move against Kang) rests only on one outlet's account of an X post that the run never opened. The only primary source is the Tenth Schedule, which is background, so the news itself reads as a rewrite of another outlet's report (rule 15b).",
+   "done": "Main picture replaced with a checked photo of Sanjay Singh, who made the statement (no photo of Kang exists in the library or finder). The X post cannot be opened (robots disallowed); the piece rests on the Tenth Schedule as its primary record plus on-record statements by Kale, Kolhe, Azad and Sanjay Singh, each attributed."
+  },
+  {
+   "id": "india-hiv-95-95-95-targets-new-infections-down-60-per-cent",
+   "why": "The headline says 'before the 2027 deadline', but the UNAIDS 95-95-95 targets were set for 2025, and the primary PIB release speaks only of the 2030 goal. 'March 2027' comes from one outlet's report of the event, and the piece itself admits this. The picture also fails: it is a 2017 'India State-Level Disease Burden Initiative' event, and its banners (dated 14 November 2017 and naming Venkaiah Naidu) dominate the frame. On the homepage crop, Anupriya Patel is small at the right edge, so the picture reads as an unrelated old event.",
+   "done": "Removed the 2027 deadline from both headlines; replaced the 2017 event photo with a clear 2021 photo of Anupriya Patel."
+  },
+  {
+   "id": "supreme-court-contempt-notice-nedumpara-uploading-court-videos",
+   "why": "The standfirst (English and Hindi) says the bench 'refuses to strike down the Kerala High Court's rule'. It did not. It gave a tentative prima facie view and kept the petition pending to March 9, 2027, as the body itself says ('while the challenge is heard'). The primary order is also linked from an outlet's site rather than the court's own.",
+   "done": "Standfirst in both languages now says the bench found the rule prima facie reasonable while the challenge is pending. The order is not on the Supreme Court website; the digitally signed copy is linked and noted."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

@@ -4278,5 +4278,83 @@
    }
   },
   "ihash": "96f54772d588"
+ },
+ "aap-kang-disqualification-whip-delimitation-vote-cross-voting": {
+  "id": "o-aap-kang-disqualification-whip-delimitation-vote-cross-voting",
+  "src": "/photos/o-aap-kang-disqualification-whip-delimitation-vote-cross-voting-1280.jpg",
+  "src800": "/photos/o-aap-kang-disqualification-whip-delimitation-vote-cross-voting-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1166,
+  "credit": "Photo: Vice President's Secretariat / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "AAP Rajya Sabha MP Sanjay Singh (left), June 2024 (file photo)",
+  "alt_hi": "आप के राज्यसभा सांसद संजय सिंह (बाएं), जून 2024 (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Shri_Sanjay_Singh_calls_on_Vice_President_Of_Bharat_Shri_Jagdeep_Dhankhar.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-aap-kang-disqualification-whip-delimitation-vote-cross-votin-1280.jpg",
+   "src800": "/photos/t-aap-kang-disqualification-whip-delimitation-vote-cross-votin-640.jpg",
+   "cutout": true,
+   "with": [
+    "elections-2027",
+    "special-intensive-revision-how-to-check-your-name",
+    "how-rajya-sabha-elections-work"
+   ],
+   "kind": "photo",
+   "subj": "de9fbf9fce41040c",
+   "credit": "Photos: Vice President's Secretariat / Wikimedia Commons; Photo Division, Ministry of Information & Broadcasting, / Wikimedia Commons; Fotokannan / Wikimedia Commons; IM3847 / Wikimedia Commons"
+  }
+ },
+ "supreme-court-contempt-notice-nedumpara-uploading-court-videos": {
+  "id": "r-supreme-court-contempt-notice-nedumpara-uploading-court-videos",
+  "src": "/photos/r-supreme-court-contempt-notice-nedumpara-uploading-court-videos-1280.jpg",
+  "src800": "/photos/r-supreme-court-contempt-notice-nedumpara-uploading-court-videos-640.jpg",
+  "width": 1280,
+  "height": 960,
+  "credit": "Photo: Subhashish Panigrahi / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "The Supreme Court of India (file photo)",
+  "alt_hi": "भारत का सुप्रीम कोर्ट (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-supreme-court-contempt-notice-nedumpara-uploading-court-vide-1280.jpg",
+   "src800": "/photos/t-supreme-court-contempt-notice-nedumpara-uploading-court-vide-640.jpg",
+   "cutout": false,
+   "with": [
+    "supreme-court-refuses-stay-vande-mataram-six-stanzas",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "ffffff8c8cf00000",
+   "credit": "Photos: Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
+ },
+ "india-hiv-95-95-95-targets-new-infections-down-60-per-cent": {
+  "id": "o-india-hiv-95-95-95-targets-new-infections-down-60-per-cent",
+  "src": "/photos/o-india-hiv-95-95-95-targets-new-infections-down-60-per-cent-1280.jpg",
+  "src800": "/photos/o-india-hiv-95-95-95-targets-new-infections-down-60-per-cent-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 2200,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Anupriya Patel (left), now Minister of State for Health, with Prime Minister Narendra Modi in July 2021 (file photo)",
+  "alt_hi": "अनुप्रिया पटेल (बाएं), अब स्वास्थ्य राज्य मंत्री, जुलाई 2021 में प्रधानमंत्री नरेंद्र मोदी के साथ (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Smt._Anupriya_Singh_Patel_calls_on_the_Prime_Minister,_Shri_Narendra_Modi,_at_7,_Lok_Kalyan_Marg,_New_Delhi_on_July_07,_2021.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-india-hiv-95-95-95-targets-new-infections-down-60-per-cent-1280.jpg",
+   "src800": "/photos/t-india-hiv-95-95-95-targets-new-infections-down-60-per-cent-640.jpg",
+   "cutout": true,
+   "with": [
+    "supreme-court-contempt-notice-nedumpara-uploading-court-videos",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "64060e0f0f8f0706",
+   "credit": "Photos: Prime Minister's Office / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
  }
 }
