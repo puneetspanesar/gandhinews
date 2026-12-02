@@ -95,3 +95,5 @@ Congress MP Gaurav Gogoi alleged that a BJP MP from the south was offering money
 ## What happens next
 
 The Rajya Sabha, which met on Tuesday to swear in new members, must now pass the bill by the same two-thirds test. If it does, at least half the state legislatures must ratify it before it goes to the President. The delimitation itself, and the reserved seats for women, follow only after that. Our [state-by-state table](/elections/delimitation-bill-2026-seats-by-state-50-per-cent-explained/) shows how many seats each state would get.
+
+**Update, December 2, 6:59 am IST:** The bill is before the Rajya Sabha on December 2 and 3. [Read the numbers there](/elections/rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp/).

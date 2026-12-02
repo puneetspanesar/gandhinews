@@ -1,0 +1,29 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-02T06:43:26+05:30",
+ "end": "2026-12-02T07:10:14+05:30",
+ "summary": "Morning edition: Rajya Sabha delimitation arithmetic (lead), November GST up 27%",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp",
+   "why": "Main picture (and the homepage lead image) is a smiling studio headshot of C. P. Radhakrishnan, who is not mentioned anywhere in the story text. The headline is about the government's vote count in the Rajya Sabha and the BJD and YSRCP deciding it, so the picture shows neither who acts nor what the story is about; it reads as a generic stand-in.",
+   "done": "Replaced the C. P. Radhakrishnan headshot with a library portrait of BJD president Naveen Patnaik (the headline names the BJD); named him in the copy in both languages ('The BJD, led by Naveen Patnaik, has five members'); updated hero need, subjects and alt. A Rajya Sabha chamber file photo was tried first but was the old Parliament exterior, mislabelled; it is now on the blocklist."
+  },
+  {
+   "id": "rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp",
+   "why": "Body says the NDA allies run 'from the TDP, JD(U) and NCP with four each to the Shiv Sena, the UPP(L) and seven parties with one member each, add 22'. That sums to 23. The verification note lists six one-member allies (RLD, RLM, RPI(A), AGP, JSP, NPP): 12 + 2 + 2 + 6 = 22. Hindi has the same error ('एक-एक सदस्य वाले सात दलों').",
+   "done": "Changed 'seven parties' to 'six parties' in English and 'सात दलों' to 'छह दलों' in Hindi."
+  },
+  {
+   "id": "gst-november-2026-gross-27-per-cent-imports-refunds",
+   "why": "Main picture is a calm tourist-style view of North Block, a generic government-building stand-in with nothing in the story about it. The caption 'home of the Finance Ministry' may also be out of date, since the ministry has been moving out of North Block to Kartavya Bhavan. The story is driven by GST on imports and by refunds to businesses.",
+   "done": "Replaced the North Block photo with a new-style drawn scene (ship and quay crane, containers, a lorry, shops, coins to scale at ₹10,000 crore each), English and Hindi, previews checked; registered with build.py; hero need and alt updated. The port photo finder (tag e07) found only ceremony photos."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

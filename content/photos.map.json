@@ -4208,5 +4208,75 @@
    "subj": "ffffe7e7e3c38383",
    "credit": "Photos: Ministry of Cooperation / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Fotokannan / Wikimedia Commons"
   }
+ },
+ "rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp": {
+  "id": "o-rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp",
+  "src": "/photos/o-rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp-1280.jpg",
+  "src800": "/photos/o-rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 695,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Naveen Patnaik (file photo)",
+  "alt_hi": "नवीन पटनायक (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Shri_Naveen_Patnaik.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp-1280.jpg",
+   "src800": "/photos/t-rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp-640.jpg",
+   "cutout": true,
+   "with": [
+    "delimitation-bill-2026-seats-by-state-50-per-cent-explained",
+    "special-intensive-revision-how-to-check-your-name",
+    "election-commission"
+   ],
+   "kind": "photo",
+   "subj": "c3c3c3c3c3e3e3c1",
+   "credit": "Photos: Prime Minister's Office / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Fotokannan / Wikimedia Commons; Shagil Kannur / Wikimedia Commons"
+  }
+ },
+ "gst-november-2026-gross-27-per-cent-imports-refunds": {
+  "id": "s-gst-november-2026-gross-27-per-cent-imports-refunds",
+  "src": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-en-3x2-1280.jpg",
+  "src800": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Gross GST up 27%, net domestic revenue up 8%",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: सकल जीएसटी 27% ऊपर, शुद्ध घरेलू राजस्व 8% ऊपर",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-hi-3x2-1280.jpg",
+    "src800": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-en-t-1280.jpg",
+    "src800": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-hi-t-1280.jpg",
+    "src800": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-en-1280.jpg",
+    "src800": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-hi-1280.jpg",
+    "src800": "/photos/s-gst-november-2026-gross-27-per-cent-imports-refunds-hi-640.jpg"
+   }
+  },
+  "ihash": "96f54772d588"
  }
 }

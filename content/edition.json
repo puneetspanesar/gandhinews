@@ -1,8 +1,8 @@
 {
   "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
-  "lead": "lok-sabha-delimitation-bill-two-thirds-363-166-vote",
+  "lead": "rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp",
   "top": [
-    "gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi",
-    "supreme-court-refuses-stay-vande-mataram-six-stanzas"
+    "gst-november-2026-gross-27-per-cent-imports-refunds",
+    "gavai-letter-president-collegium-judges-diversity-explained"
   ]
 }
