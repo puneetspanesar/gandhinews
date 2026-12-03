@@ -1,0 +1,19 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-03T17:43:10+05:30",
+ "end": "2026-12-03T18:09:04+05:30",
+ "summary": "Evening edition: Rajya Sabha passes delimitation amendment 177-65; SC DGP selection rules",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "homepage",
+   "why": "stale and repeated-subject items in the top headlines; two business and three law stories",
+   "done": "content/edition.json top re-pinned to the lead package (ratification explainer), the DGP judgment, the Dec 3 seven-ex-AAP-MPs story, HIV targets and GST (GDP and Nedumpara dropped from the pins). The remaining rows fill themselves from HomeA.astro's section pools; with few fresh pieces in some sections older items still appear there. Not a story fault; homepage notes never hold stories (owner, November 18)."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

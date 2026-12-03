@@ -8,7 +8,7 @@ topics: [delimitation, parliament]
 title: "\"We never called anyone a traitor\": Modi asks the Rajya Sabha for a unanimous vote on delimitation as the row over cross-voting splits the opposition"
 standfirst: "The Prime Minister called April's defeat of the bill the first failure of his 12 years in office and told members who voted against it in the Lok Sabha that Thursday was their chance to correct the mistake. The Rajya Sabha resumed the debate on Thursday morning and is expected to vote after Home Minister Amit Shah replies; the Supreme Court has refused to keep seven former AAP members out of the vote."
 published: 2026-12-03T07:10:00+05:30
-updated: 2026-12-03T13:10:00+05:30
+updated: 2026-12-03T18:03:00+05:30
 location: New Delhi
 follows: bjd-backs-delimitation-in-upper-house-odisha-32-seats
 development: "On December 2 Prime Minister Narendra Modi spoke in the Rajya Sabha debate on the Constitution (132nd Amendment) Bill, appealed for a unanimous vote and attacked the Congress for calling MPs who backed the bill traitors; the vote is due on December 3."
@@ -73,6 +73,8 @@ verification:
     - "Kanimozhi and Stalin's words are from their social media posts as quoted by PTI (ThePrint); the posts themselves could not be opened from here. No Congress response was found by 7 am."
     - "NCP (SP): Rohit Pawar's resignation from party posts, the 27 district presidents, seven of eight Lok Sabha MPs voting for the bill, Supriya Sule's 'delimitation is constitutional' and the December 8 meeting are from Oneindia; Rohit Pawar's 'inconsistent with democracy and the Constitution' is in both Oneindia and The Hans India. Rohit Pawar's allegation of money offered to MPs is not reported because he named no one and gave no evidence."
 ---
+
+*Update, December 3, 6:03 pm IST: the Rajya Sabha passed the bill by 177 votes to 65 on Thursday afternoon. [Our report on the vote](/elections/rajya-sabha-passes-delimitation-amendment-177-65/).*
 
 Prime Minister **Narendra Modi asked the Rajya Sabha to pass the delimitation bills unanimously** on Wednesday, and turned the debate on the Congress for calling the MPs who backed the bill in the Lok Sabha traitors. The House meets again at 11 am on Thursday and is expected to vote later in the day.
 

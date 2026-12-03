@@ -4431,5 +4431,43 @@
    "subj": "e7ffe3e3c3c38191",
    "credit": "Photos: Supreme Court of India / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Pinakpani / Wikimedia Commons; Photo Division, Ministry of Information & Broadcasting, / Wikimedia Commons"
   }
+ },
+ "rajya-sabha-passes-delimitation-amendment-177-65": {
+  "id": "o-rajya-sabha-passes-delimitation-amendment-177-65",
+  "src": "/photos/o-rajya-sabha-passes-delimitation-amendment-177-65-1280.jpg",
+  "src800": "/photos/o-rajya-sabha-passes-delimitation-amendment-177-65-640.jpg",
+  "width": 1280,
+  "height": 852,
+  "srcWidth": 955,
+  "credit": "Photo: Ministry of Home Affairs / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Amit Shah (file photo)",
+  "alt_hi": "अमित शाह (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Union_Home_Minister,_Shri_Amit_Shah,_in_New_Delhi_on_August_19,_2019_(cropped).jpg",
+  "cut": {
+   "src": "/photos/cut-o-rajya-sabha-passes-delimitation-amendment-177-65-1280.webp",
+   "src800": "/photos/cut-o-rajya-sabha-passes-delimitation-amendment-177-65-640.webp",
+   "width": 832,
+   "height": 618
+  }
+ },
+ "supreme-court-dgp-appointments-states-cannot-alter-upsc-list-odisha": {
+  "id": "o-supreme-court-dgp-appointments-states-cannot-alter-upsc-list-odisha",
+  "src": "/photos/o-supreme-court-dgp-appointments-states-cannot-alter-upsc-list-odisha-1280.jpg",
+  "src800": "/photos/o-supreme-court-dgp-appointments-states-cannot-alter-upsc-list-odisha-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 4160,
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Surya Kant (file photo)",
+  "alt_hi": "सूर्यकांत (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Justice_Surya_Kant.jpg",
+  "cut": {
+   "src": "/photos/cut-o-supreme-court-dgp-appointments-states-cannot-alter-upsc-list-odisha-1280.webp",
+   "src800": "/photos/cut-o-supreme-court-dgp-appointments-states-cannot-alter-upsc-list-odisha-640.webp",
+   "width": 1213,
+   "height": 850
+  }
  }
 }
