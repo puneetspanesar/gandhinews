@@ -1,0 +1,89 @@
+---
+id: delimitation-amendment-ratification-half-the-states-explained
+lang: en
+type: explainer
+section: elections
+format_label: "Explained / Delimitation"
+topics: [delimitation, parliament]
+title: "If the Rajya Sabha passes it, is delimitation law? Why 14 state assemblies must ratify the amendment first"
+standfirst: "The Constitution (132nd Amendment) Bill changes how states are represented in Parliament and how the President is elected. Under Article 368, that sends it to the states after Parliament: at least half of them must pass a resolution before it can go to the President."
+published: 2026-12-03T07:10:00+05:30
+shortAnswer: "Not yet. Because the bill changes Articles 54 and 55 on the President's election and the number of seats each state gets in the Lok Sabha, Article 368 requires it to be ratified by the legislatures of at least half the states, which today means 14 of 28, before it is sent to the President. The Constitution sets no deadline; when the GST amendment went through the same step in 2016, 17 states ratified it within a month."
+hero:
+  need: "A state legislative assembly chamber in session"
+  suggested_source: "state legislative assembly India"
+  subjects: ["state legislative assembly"]
+  alt: "Vidhana Soudha in Bengaluru, seat of the Karnataka legislature (file photo)"
+  overlay:
+    value: "14 of 28 states"
+related: [modi-upper-house-speech-never-called-anyone-traitor-unanimous-appeal, delimitation-bill-2026-seats-by-state-50-per-cent-explained, rajya-sabha-weight-joint-sitting-president-election-850-lok-sabha-explained, lok-sabha-delimitation-bill-two-thirds-363-166-vote]
+seo:
+  title: "Delimitation amendment: why 14 states must ratify it"
+  description: "After Parliament, the 132nd Amendment needs resolutions from at least half the state legislatures under Article 368 before it reaches the President. How it works."
+sources:
+  - title: "The Constitution of India (as on date), Article 368"
+    publisher: "India Code, Legislative Department, Ministry of Law and Justice"
+    date: 2026-12-03
+    url: "https://indiacode.nic.in/bitstream/123456789/19150/1/constitution_of_india.pdf"
+    primary: true
+  - title: "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026 (Bill No. 158 of 2026), with Statement of Objects and Reasons"
+    publisher: "Lok Sabha, Parliament of India (Ministry of Law and Justice)"
+    date: 2026-11-27
+    url: "https://sansad.in/getFile/dms/fetch/9b7e1bac-fcc7-41ea-851d-3d369a0d0ee1?source=dsp2"
+    primary: true
+  - title: "GST gets President's approval"
+    publisher: "Business Standard"
+    date: 2016-09-08
+    url: "https://www.business-standard.com/article/economy-policy/gst-gets-president-s-approval-116090800771_1.html"
+    primary: false
+  - title: "BJP's big leap explained: how NDA expanded to 21 states, rewriting India's political map"
+    publisher: "Asianet Newsable"
+    date: 2026-05-05
+    url: "https://newsable.asianetnews.com/india/bjps-big-leap-explained-how-nda-expanded-to-21-states-rewriting-indias-political-map-articleshow-sgi1h7u"
+    primary: false
+verification:
+  status: approved
+  notes:
+    - "Article 368 read in this run in the India Code text of the Constitution. Clause (2): a bill passed by each House by a majority of its total membership and two-thirds of members present and voting goes to the President. The proviso: if the amendment seeks to make any change in (a) article 54, 55, 73, 162, 241 or 279A, (b) Chapter IV of Part V, Chapter V of Part VI or Chapter I of Part XI, (c) any of the Lists in the Seventh Schedule, (d) the representation of States in Parliament, or (e) the provisions of article 368, it must also be ratified by the Legislatures of not less than one-half of the States by resolutions to that effect passed by those Legislatures before it is presented to the President."
+    - "Bill No. 158 of 2026 read in this run: clause 2 amends the Explanation to article 54 (J&K, Delhi and Puducherry count as states in the President's election); clause 3 amends article 55 (1971 population base until 2051); clauses 4 and 5 amend articles 81 and 82 (815 seats from states, 35 from UTs; allocation frozen until 2051). Clause 1(2): the Act comes into force on a date the Central Government notifies."
+    - "28 states, so one-half is 14. Gandhi News arithmetic."
+    - "GST precedent: Business Standard, September 8, 2016: 'as many as 17 states, BJP-ruled Assam being the first, ratified the bill' before assent on September 8, 2016."
+    - "The 21 figure is a May 2026 report counting states and Union territories together; it gives no list, so the copy attributes it and does not give our own count of NDA-governed states."
+    - "The Constitution does not say what majority a ratifying resolution needs or set a time limit; the copy says only that."
+---
+
+The Rajya Sabha is expected to vote on the Constitution (132nd Amendment) Bill on Thursday. If it clears the two-thirds bar, as the Lok Sabha did on Tuesday, **the amendment will still not be law**. It goes next to the state assemblies.
+
+## What does the Constitution say?
+
+Article 368 sets out how the Constitution is amended. Most amendments need only Parliament: a majority of each House's membership and two-thirds of those present and voting, and then the President's assent.
+
+A proviso adds a second step for amendments that touch the federal design. If an amendment changes the articles on the **President's election (54 and 55)**, the powers of the Union and the states, the three Lists in the Seventh Schedule, Article 368 itself, or "**the representation of States in Parliament**", it must also be "ratified by the Legislatures of not less than one-half of the States by resolutions to that effect passed by those Legislatures" before it is presented to the President.
+
+## Why does this amendment need it?
+
+It falls under the proviso on two counts. The bill amends **Article 54**, so that Jammu and Kashmir counts as a state, alongside Delhi and Puducherry, in the election of the President, and **Article 55**, so that the 1971 population base used to weigh MLAs' votes in that election runs until 2051.
+
+It also changes how states are represented in Parliament. It amends **Articles 81 and 82** to raise the Lok Sabha's ceiling to 815 members from the states and 35 from the Union territories, and to fix the new allocation of seats until 2051. That is the heart of the bill: every state's seats go up by half.
+
+```facts
+{"title":"The ratification step","items":[{"value":"28","label":"states whose legislatures can ratify","source":"Constitution of India"},{"value":"14","label":"resolutions needed: not less than one-half","source":"Article 368(2), proviso"},{"value":"None","label":"deadline set by the Constitution","source":"Article 368"},{"value":"17 in a month","label":"states that ratified the GST amendment in 2016","source":"Reports at assent"}]}
+```
+
+## How many states, and how?
+
+There are 28 states, so **at least 14 legislatures** must pass a resolution. The proviso speaks only of states, and an assembly ratifies by passing a resolution to that effect. Article 368 does not ask for a special majority in the assembly, and it sets **no time limit**. A state that votes the resolution down does not block the amendment; what counts is whether 14 say yes.
+
+## How long has it taken before?
+
+The best-known recent amendment to go through this step is the one that created the Goods and Services Tax, which changed the Seventh Schedule's Lists. Parliament passed it in August 2016, and Assam was the first state to ratify it. By the time President Pranab Mukherjee signed it on **September 8, 2016**, 17 states had ratified it, a month after Parliament.
+
+## Will the government get 14?
+
+On paper, yes. After the May 2026 Assembly results, the BJP-led alliance was reported to run governments in 21 states and Union territories, comfortably more than 14 states even after the Union territories are taken out.
+
+States run by parties that opposed the bill can still vote a resolution down. That has no legal effect on ratification, but it would put the state's objection on record.
+
+## And after that?
+
+Once 14 states have ratified it, the bill goes to the President for assent. Even then the amendment **comes into force only on a date the Centre notifies**, under clause 1(2) of the bill. The delimitation itself, which redraws the seats, and the reservation of a third of them for women, follow from that date under the companion delimitation law. Our [state-by-state table](/elections/delimitation-bill-2026-seats-by-state-50-per-cent-explained/) shows how many seats each state would get.

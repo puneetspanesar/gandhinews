@@ -118,3 +118,5 @@ In Odisha, state Congress president Bhakta Charan Das said the BJD's distinction
 ## What happens next
 
 The vote is expected by Thursday, when the special sitting ends. If the amendment passes, it goes to the states: because it changes Articles 54 and 55 on the President's election, **at least half the state legislatures must ratify it** before it can go for the President's assent. The two companion bills need only a simple majority. Our [explainer on what an 824-member Lok Sabha does to the Rajya Sabha's weight](/politics/rajya-sabha-weight-joint-sitting-president-election-850-lok-sabha-explained/) sets out why some members of the upper House have raised that point in the debate.
+
+On Wednesday evening Prime Minister Narendra Modi appealed to the Rajya Sabha for a unanimous vote; [our report on his speech](/politics/modi-upper-house-speech-never-called-anyone-traitor-unanimous-appeal/) has the details.
