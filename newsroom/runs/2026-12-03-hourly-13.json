@@ -1,0 +1,22 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-03T12:43:51+05:30",
+ "end": "2026-12-03T13:08:59+05:30",
+ "summary": "Midday edition: SC refuses to bar seven ex-AAP MPs from Rajya Sabha delimitation vote; Kang piece held",
+ "new": [],
+ "held": [
+  "aap-kang-disqualification-whip-delimitation-vote-cross-voting"
+ ],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "aap-kang-disqualification-whip-delimitation-vote-cross-voting",
+   "kind": "facts",
+   "why": "The English section 'What the anti-defection law says' inverts paragraph 2(1)(b): it says a member is disqualified 'unless the vote \"has not been condoned ... within fifteen days\"', which means the opposite of the Tenth Schedule (disqualified where the vote has NOT been condoned within 15 days). The Hindi twin states it correctly, so the two versions also disagree. Secondary picture problem: the main picture is a 2013 file photo of Sanjay Singh in an old movement cap with a second man's head behind him; Sanjay Singh made the December 2 statement, but the December 3 suspension (the headline) was by AAP's Political Affairs Committee and the story is about Malvinder Singh Kang.",
+   "fix": "Change the sentence to: 'Paragraph 2(1)(b) disqualifies a member \"if he votes or abstains from voting in such House contrary to any direction issued by the political party to which he belongs\", without its prior permission, where the vote \"has not been condoned by such political party, person or authority within fifteen days\" of it.' Keep Hindi as is. For the picture, run the library, quick_photo.py and the finder once more for Malvinder Singh Kang (sitting Anandpur Sahib MP; official Lok Sabha member photo) and use him; failing that, a recent (not 2013) clean photo of Sanjay Singh alone."
+  }
+ ],
+ "fixed_by_run": null,
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

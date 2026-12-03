@@ -6,8 +6,9 @@ section: politics
 format_label: "Politics / Parliament"
 topics: [delimitation, parliament]
 title: "\"We never called anyone a traitor\": Modi asks the Rajya Sabha for a unanimous vote on delimitation as the row over cross-voting splits the opposition"
-standfirst: "The Prime Minister called April's defeat of the bill the first failure of his 12 years in office and told members who voted against it in the Lok Sabha that Thursday was their chance to correct the mistake. The Rajya Sabha meets at 11 am and is expected to vote later in the day."
+standfirst: "The Prime Minister called April's defeat of the bill the first failure of his 12 years in office and told members who voted against it in the Lok Sabha that Thursday was their chance to correct the mistake. The Rajya Sabha resumed the debate on Thursday morning and is expected to vote after Home Minister Amit Shah replies; the Supreme Court has refused to keep seven former AAP members out of the vote."
 published: 2026-12-03T07:10:00+05:30
+updated: 2026-12-03T13:10:00+05:30
 location: New Delhi
 follows: bjd-backs-delimitation-in-upper-house-odisha-32-seats
 development: "On December 2 Prime Minister Narendra Modi spoke in the Rajya Sabha debate on the Constitution (132nd Amendment) Bill, appealed for a unanimous vote and attacked the Congress for calling MPs who backed the bill traitors; the vote is due on December 3."
@@ -27,7 +28,7 @@ upcoming:
   date: 2026-12-03
   en: "Rajya Sabha due to vote on the delimitation bills"
   hi: "राज्यसभा में परिसीमन विधेयकों पर मतदान संभावित"
-related: [bjd-backs-delimitation-in-upper-house-odisha-32-seats, rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp, lok-sabha-delimitation-bill-two-thirds-363-166-vote, aap-kang-disqualification-whip-delimitation-vote-cross-voting, delimitation-amendment-ratification-half-the-states-explained]
+related: [bjd-backs-delimitation-in-upper-house-odisha-32-seats, rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp, lok-sabha-delimitation-bill-two-thirds-363-166-vote, delimitation-amendment-ratification-half-the-states-explained]
 seo:
   title: "Modi in Rajya Sabha: 'We never called anyone a traitor'"
   description: "PM Modi asked the Rajya Sabha for a unanimous vote on the delimitation bill, called April's defeat his first failure, and hit back at the Congress's traitor jibe."

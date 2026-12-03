@@ -4285,25 +4285,17 @@
   "src800": "/photos/o-aap-kang-disqualification-whip-delimitation-vote-cross-voting-640.jpg",
   "width": 1280,
   "height": 853,
-  "srcWidth": 1166,
-  "credit": "Photo: Vice President's Secretariat / Wikimedia Commons",
-  "licence": "GODL-India",
-  "alt": "AAP Rajya Sabha MP Sanjay Singh (left), June 2024 (file photo)",
-  "alt_hi": "आप के राज्यसभा सांसद संजय सिंह (बाएं), जून 2024 (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Shri_Sanjay_Singh_calls_on_Vice_President_Of_Bharat_Shri_Jagdeep_Dhankhar.jpg",
-  "cut": false,
-  "treated": {
-   "src": "/photos/t-aap-kang-disqualification-whip-delimitation-vote-cross-votin-1280.jpg",
-   "src800": "/photos/t-aap-kang-disqualification-whip-delimitation-vote-cross-votin-640.jpg",
-   "cutout": true,
-   "with": [
-    "elections-2027",
-    "special-intensive-revision-how-to-check-your-name",
-    "how-rajya-sabha-elections-work"
-   ],
-   "kind": "photo",
-   "subj": "de9fbf9fce41040c",
-   "credit": "Photos: Vice President's Secretariat / Wikimedia Commons; Photo Division, Ministry of Information & Broadcasting, / Wikimedia Commons; Fotokannan / Wikimedia Commons; IM3847 / Wikimedia Commons"
+  "srcWidth": 1343,
+  "credit": "Photo: DelhiiteRock / Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "alt": "AAP MP Sanjay Singh, 2013 (file photo)",
+  "alt_hi": "आप सांसद संजय सिंह, 2013 (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Sanjay_Singh_(cropped).jpg",
+  "cut": {
+   "src": "/photos/cut-o-aap-kang-disqualification-whip-delimitation-vote-cross-voting-1280.webp",
+   "src800": "/photos/cut-o-aap-kang-disqualification-whip-delimitation-vote-cross-voting-640.webp",
+   "width": 730,
+   "height": 706
   }
  },
  "supreme-court-contempt-notice-nedumpara-uploading-court-videos": {
@@ -4412,5 +4404,32 @@
   "alt_hi": "बेंगलुरु में विधान सौध, कर्नाटक विधानमंडल का भवन (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg",
   "cut": false
+ },
+ "supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote": {
+  "id": "o-supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote",
+  "src": "/photos/o-supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote-1280.jpg",
+  "src800": "/photos/o-supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 654,
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Vikram Nath (file photo)",
+  "alt_hi": "विक्रम नाथ (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Hon%27ble_Justice_Vikram_Nath.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote-1280.jpg",
+   "src800": "/photos/t-supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote-640.jpg",
+   "cutout": true,
+   "with": [
+    "rajya-sabha-weight-joint-sitting-president-election-850-lok-sabha-explained",
+    "two-child-norm-explained-javed-ruling-larger-bench",
+    "elections-2027"
+   ],
+   "kind": "photo",
+   "subj": "e7ffe3e3c3c38191",
+   "credit": "Photos: Supreme Court of India / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Pinakpani / Wikimedia Commons; Photo Division, Ministry of Information & Broadcasting, / Wikimedia Commons"
+  }
  }
 }

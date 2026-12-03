@@ -1838,16 +1838,6 @@
   "articleId": "supreme-court-contempt-notice-nedumpara-uploading-court-videos"
  },
  {
-  "id": "o-aap-kang-disqualification-whip-delimitation-vote-cross-voting",
-  "articleId": "aap-kang-disqualification-whip-delimitation-vote-cross-voting",
-  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Shri_Sanjay_Singh_calls_on_Vice_President_Of_Bharat_Shri_Jagdeep_Dhankhar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "credit": "Photo: Vice President's Secretariat / Wikimedia Commons",
-  "licence": "GODL-India",
-  "alt": "AAP Rajya Sabha MP Sanjay Singh (left), June 2024 (file photo)",
-  "alt_hi": "आप के राज्यसभा सांसद संजय सिंह (बाएं), जून 2024 (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Shri_Sanjay_Singh_calls_on_Vice_President_Of_Bharat_Shri_Jagdeep_Dhankhar.jpg"
- },
- {
   "id": "o-india-hiv-95-95-95-targets-new-infections-down-60-per-cent",
   "articleId": "india-hiv-95-95-95-targets-new-infections-down-60-per-cent",
   "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Smt._Anupriya_Singh_Patel_calls_on_the_Prime_Minister%2C_Shri_Narendra_Modi%2C_at_7%2C_Lok_Kalyan_Marg%2C_New_Delhi_on_July_07%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -1896,5 +1886,25 @@
   "alt": "Vidhana Soudha in Bengaluru, seat of the Karnataka legislature (file photo)",
   "alt_hi": "बेंगलुरु में विधान सौध, कर्नाटक विधानमंडल का भवन (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Vidhana_Soudha,_front_(01).jpg"
+ },
+ {
+  "id": "o-aap-kang-disqualification-whip-delimitation-vote-cross-voting",
+  "articleId": "aap-kang-disqualification-whip-delimitation-vote-cross-voting",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Sanjay_Singh_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credit": "Photo: DelhiiteRock / Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "alt": "AAP MP Sanjay Singh, 2013 (file photo)",
+  "alt_hi": "आप सांसद संजय सिंह, 2013 (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Sanjay_Singh_(cropped).jpg"
+ },
+ {
+  "id": "o-supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote",
+  "articleId": "supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hon%27ble_Justice_Vikram_Nath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Vikram Nath (file photo)",
+  "alt_hi": "विक्रम नाथ (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Hon%27ble_Justice_Vikram_Nath.jpg"
  }
 ]

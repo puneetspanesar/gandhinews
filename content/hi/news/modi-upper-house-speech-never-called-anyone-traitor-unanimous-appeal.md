@@ -7,8 +7,9 @@ section: politics
 format_label: "राजनीति / संसद"
 topics: [delimitation, parliament]
 title: "\"हमने किसी को गद्दार नहीं कहा\": मोदी ने राज्यसभा से परिसीमन पर सर्वसम्मति से फ़ैसले की अपील की, क्रॉस-वोटिंग पर विवाद से विपक्ष में दरार"
-standfirst: "प्रधानमंत्री ने अप्रैल में विधेयक के गिरने को अपने 12 साल के करियर की पहली विफलता बताया और लोकसभा में विरोध करने वाले सदस्यों से कहा कि गुरुवार गलती सुधारने का मौका है। राज्यसभा सुबह 11 बजे बैठेगी और दिन में बाद में मतदान होने की उम्मीद है।"
+standfirst: "प्रधानमंत्री ने अप्रैल में विधेयक के गिरने को अपने 12 साल के करियर की पहली विफलता बताया और लोकसभा में विरोध करने वाले सदस्यों से कहा कि गुरुवार गलती सुधारने का मौका है। राज्यसभा ने गुरुवार सुबह बहस फिर शुरू की और गृह मंत्री अमित शाह के जवाब के बाद मतदान की उम्मीद है; सुप्रीम कोर्ट ने आप के सात पूर्व सदस्यों को मतदान से बाहर रखने से इनकार कर दिया है।"
 published: 2026-12-03T07:10:00+05:30
+updated: 2026-12-03T13:10:00+05:30
 location: नई दिल्ली
 follows: bjd-backs-delimitation-in-upper-house-odisha-32-seats
 development: "2 दिसंबर को प्रधानमंत्री नरेंद्र मोदी ने संविधान (132वां संशोधन) विधेयक पर राज्यसभा की बहस में बोलते हुए सर्वसम्मति से मतदान की अपील की और विधेयक का समर्थन करने वाले सांसदों को गद्दार कहने पर कांग्रेस पर हमला बोला; मतदान 3 दिसंबर को होना है।"
@@ -28,7 +29,7 @@ upcoming:
   date: 2026-12-03
   en: "Rajya Sabha due to vote on the delimitation bills"
   hi: "राज्यसभा में परिसीमन विधेयकों पर मतदान संभावित"
-related: [bjd-backs-delimitation-in-upper-house-odisha-32-seats, rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp, lok-sabha-delimitation-bill-two-thirds-363-166-vote, aap-kang-disqualification-whip-delimitation-vote-cross-voting, delimitation-amendment-ratification-half-the-states-explained]
+related: [bjd-backs-delimitation-in-upper-house-odisha-32-seats, rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp, lok-sabha-delimitation-bill-two-thirds-363-166-vote, delimitation-amendment-ratification-half-the-states-explained]
 seo:
   title: "राज्यसभा में मोदी: 'हमने किसी को गद्दार नहीं कहा'"
   description: "प्रधानमंत्री मोदी ने राज्यसभा से परिसीमन विधेयक पर सर्वसम्मति की अपील की, अप्रैल की हार को पहली विफलता बताया और कांग्रेस के गद्दार वाले तंज़ पर पलटवार किया।"

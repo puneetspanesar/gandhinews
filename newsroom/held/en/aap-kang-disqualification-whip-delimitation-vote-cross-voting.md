@@ -5,9 +5,10 @@ type: news
 section: politics
 format_label: "Politics / Parliament"
 topics: [parliament, delimitation]
-title: "AAP seeks Malvinder Kang's disqualification as parties count whip breakers on delimitation"
-standfirst: "AAP says its Anandpur Sahib MP defied the whip and voted for the amendment. The NCP (SP), Trinamool and the Samajwadi Party are each dealing with members who broke ranks in the 363 to 166 vote."
+title: "AAP suspends MP Malvinder Kang and seeks his disqualification for backing the delimitation bill"
+standfirst: "AAP suspended its Anandpur Sahib MP on December 3, saying he defied the whip and voted for the amendment, and says it will ask the Speaker to end his membership. The NCP (SP), Trinamool and the Samajwadi Party are each dealing with members who broke ranks in the 363 to 166 vote."
 published: 2026-12-02T12:55:00+05:30
+updated: 2026-12-03T12:55:00+05:30
 location: New Delhi
 follows: lok-sabha-delimitation-bill-two-thirds-363-166-vote
 development: "On December 2 AAP said it would ask the Speaker to end MP Malvinder Singh Kang's Lok Sabha membership for defying its whip on the delimitation amendment, the first party to start disqualification proceedings over the December 1 vote."
@@ -20,13 +21,13 @@ hero:
   need: "Sanjay Singh, the AAP MP who announced the move against Kang"
   suggested_source: "Sanjay Singh"
   subjects: ["Sanjay Singh"]
-  alt: "AAP Rajya Sabha MP Sanjay Singh (left), June 2024 (file photo)"
+  alt: "AAP MP Sanjay Singh, 2013 (file photo)"
   overlay:
     value: "15 days"
 related: [lok-sabha-delimitation-bill-two-thirds-363-166-vote, anti-defection-law-explained, trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule, rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp]
 seo:
-  title: "AAP seeks Kang's disqualification over delimitation vote"
-  description: "AAP will ask the Speaker to disqualify MP Malvinder Kang for defying its whip on the delimitation amendment. Who else broke ranks, and what the Tenth Schedule says."
+  title: "AAP suspends MP Kang over delimitation vote"
+  description: "AAP has suspended MP Malvinder Kang and will ask the Speaker to disqualify him for defying its whip on the delimitation amendment. Who else broke ranks, and what the Tenth Schedule says."
 sources:
   - title: "The Constitution of India (as on date): Tenth Schedule, paragraphs 2(1)(b) and 6(1)"
     publisher: "Legislative Department, Ministry of Law and Justice"
@@ -58,9 +59,15 @@ sources:
     date: 2026-12-02
     url: "https://thedailyjagran.com/india/news/delimitation-bill-opposition-defeat-has-far-more-consequences-than-lok-sabha-setback-tmc-rjd-sp-congress-no-party-left-without-discord-10338407"
     primary: false
+  - title: "'Betrayed people of Punjab': AAP MP Kang suspended from party for voting in favour of delimitation bill"
+    publisher: "Millennium Post"
+    date: 2026-12-03
+    url: "https://www.millenniumpost.in/nation/betrayed-people-of-punjab-aap-mp-kang-suspended-from-party-for-voting-in-favour-of-delimitation-bill-685515"
+    primary: false
 verification:
   status: approved
   notes:
+    - "December 3 update: suspension by the Political Affairs Committee and the Punjab AAP post ('betrayed the people of Punjab and the country in collusion with the BJP') as reported by Millennium Post, 12 pm; the X posts were not opened. No statement from Kang found."
     - "Tenth Schedule paragraphs 2(1)(b) and 6(1) read in this run in the Legislative Department's text of the Constitution and quoted exactly."
     - "No photo of Malvinder Singh Kang was found in the library or the finder; the picture shows Sanjay Singh, who made the statement."
     - "Sanjay Singh's statement (posted on X on December 2, quoted by Daily Jagran): 'Kang has violated the party whip' and that Meet Hayer will give notice on Arvind Kejriwal's instructions. The X post itself was not opened. No response from Kang was found."
@@ -71,13 +78,15 @@ verification:
     - "The 15-day condonation window counted from the vote on December 1; the Constitution does not fix a date for the Speaker's decision."
 ---
 
+**Update, December 3:** AAP's Political Affairs Committee **suspended Kang from the party** on Thursday; party leaders said on X that he had "betrayed the people of Punjab". The disqualification petition to the Speaker had not been filed by midday. The same morning the Supreme Court [refused to stop seven former AAP Rajya Sabha MPs](/law/supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote/) from voting on the bill in the Upper House.
+
 The Aam Aadmi Party will ask the Speaker to **disqualify its Anandpur Sahib MP Malvinder Singh Kang**, saying he defied the party whip and voted for the delimitation amendment in the Lok Sabha on Tuesday. AAP MP Sanjay Singh said on Wednesday that "Kang has violated the party whip" and that the party's Lok Sabha leader, Meet Hayer, would give notice to end his membership on the instructions of the party's national convenor, Arvind Kejriwal.
 
 It is the first formal move by any party against a member over the vote. The Constitution (132nd Amendment) Bill passed by [363 votes to 166](/elections/lok-sabha-delimitation-bill-two-thirds-363-166-vote/), ten more than the two-thirds it needed, and opposition leaders have since been counting who crossed over. Kang has not spoken publicly about how he voted.
 
 ## What the anti-defection law says
 
-The Tenth Schedule of the Constitution is the rule every party is now reading. Paragraph 2(1)(b) disqualifies a member "if he votes or abstains from voting in such House contrary to any direction issued by the political party to which he belongs", without its prior permission, unless the vote "has not been condoned by such political party, person or authority **within fifteen days** from the date of such voting or abstention".
+The Tenth Schedule of the Constitution is the rule every party is now reading. Paragraph 2(1)(b) disqualifies a member "if he votes or abstains from voting in such House contrary to any direction issued by the political party to which he belongs", without its prior permission, where the vote "has not been condoned by such political party, person or authority **within fifteen days** from the date of such voting or abstention".
 
 Paragraph 6(1) gives the decision to the presiding officer: the question "shall be referred for the decision of the Chairman or, as the case may be, the Speaker of such House and his decision shall be final". The Constitution sets no deadline for that decision. Our [explainer on the anti-defection law](/politics/anti-defection-law-explained/) sets out how courts have treated delays.
 

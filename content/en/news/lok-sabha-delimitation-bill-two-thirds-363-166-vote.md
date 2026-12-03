@@ -99,4 +99,4 @@ The Rajya Sabha, which met on Tuesday to swear in new members, must now pass the
 
 **Update, December 2, 6:59 am IST:** The bill is before the Rajya Sabha on December 2 and 3. [Read the numbers there](/elections/rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp/).
 
-**Update, December 2, 12:55 pm IST:** AAP says it will seek MP Malvinder Kang's disqualification for defying its whip on this vote. [Who broke ranks, and what the anti-defection law says](/politics/aap-kang-disqualification-whip-delimitation-vote-cross-voting/).
+**Update, December 2, 12:55 pm IST:** AAP says it will seek MP Malvinder Kang's disqualification for defying its whip on this vote. Who broke ranks, and what the anti-defection law says.
