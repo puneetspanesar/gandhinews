@@ -4483,5 +4483,71 @@
    "width": 1154,
    "height": 805
   }
+ },
+ "rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026": {
+  "id": "o-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026",
+  "src": "/photos/o-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-1280.jpg",
+  "src800": "/photos/o-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-640.jpg",
+  "width": 1280,
+  "height": 960,
+  "srcWidth": 4608,
+  "credit": "Photo: Anurag Vijay 03 / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "The Reserve Bank of India's headquarters in Mumbai (file photo)",
+  "alt_hi": "मुंबई में भारतीय रिज़र्व बैंक का मुख्यालय (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
+  "cut": false
+ },
+ "supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-adani": {
+  "id": "o-supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-adani",
+  "src": "/photos/o-supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-adani-1280.jpg",
+  "src800": "/photos/o-supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-adani-640.jpg",
+  "width": 1280,
+  "height": 854,
+  "srcWidth": 2560,
+  "credit": "Photo: Everhard van Eimeren / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "Workers cleaning metal barrels for reuse in Dharavi, Mumbai (file photo)",
+  "alt_hi": "मुंबई के धारावी में दोबारा इस्तेमाल के लिए धातु के ड्रम साफ़ करते मज़दूर (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Dharavi_industry_cleaning_metal_barrels_for_reuse_Mumbai_India_22Aug2006.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-1280.jpg",
+   "src800": "/photos/t-supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-640.jpg",
+   "cutout": false,
+   "with": [
+    "digital-arrest-scam-explained-supreme-court-banks-whatsapp",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell",
+    "rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026"
+   ],
+   "kind": "photo",
+   "subj": "1e1e3e3018181c3c",
+   "credit": "Photos: Everhard van Eimeren / Wikimedia Commons; Pinakpani / Wikimedia Commons; Legaleagle86 / Wikimedia Commons; Anurag Vijay 03 / Wikimedia Commons"
+  }
+ },
+ "gold-loan-rbi-ltv-rules-falling-gold-prices-auction-explained": {
+  "id": "o-gold-loan-rbi-ltv-rules-falling-gold-prices-auction-explained",
+  "src": "/photos/o-gold-loan-rbi-ltv-rules-falling-gold-prices-auction-explained-1280.jpg",
+  "src800": "/photos/o-gold-loan-rbi-ltv-rules-falling-gold-prices-auction-explained-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 2100,
+  "credit": "Photo: Aviral Mediratta / Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "alt": "Jewellery shops in Zaveri Bazaar, Manek Chowk, Ahmedabad (file photo)",
+  "alt_hi": "अहमदाबाद के माणेक चौक स्थित ज़वेरी बाज़ार में गहनों की दुकानें (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Manekchowk_-_Zaveri_Bazaar.JPG",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-gold-loan-rbi-ltv-rules-falling-gold-prices-auction-explaine-1280.jpg",
+   "src800": "/photos/t-gold-loan-rbi-ltv-rules-falling-gold-prices-auction-explaine-640.jpg",
+   "cutout": false,
+   "with": [
+    "8th-pay-commission-explained-salary-pension-fitment-factor"
+   ],
+   "kind": "photo",
+   "subj": "c30fcc0000f8f9ff",
+   "credit": "Photos: Aviral Mediratta / Wikimedia Commons; Pinakpani / Wikimedia Commons"
+  }
  }
 }

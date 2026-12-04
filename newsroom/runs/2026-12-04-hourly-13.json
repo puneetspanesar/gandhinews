@@ -1,0 +1,31 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-04T12:43:22+05:30",
+ "end": "2026-12-04T13:05:34+05:30",
+ "summary": "Midday: Dharavi SecLink ruling, gold loan rules explainer; RBI rate story held for a photo",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026",
+   "kind": "picture",
+   "why": "Main picture (and the homepage lead image) is the RBI headquarters building, an office-building stand-in. The person who acted and announced the decision is Governor Sanjay Malhotra, a well-known figure with free photos available.",
+   "fix": "Use a clear, recent photo of RBI Governor Sanjay Malhotra (serious expression, ideally at a policy press conference), captioned as such. Text and figures checked against RBI press releases 2026-2027/1638 and 1639: all correct, no change needed."
+  }
+ ],
+ "fixed_by_run": [
+  {
+   "id": "supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-adani",
+   "why": "English timeline uses abbreviated dates \"Dec 20, 2024\" and \"Dec 4, 2026\", breaking the house date style.",
+   "done": "Timeline dates changed to December 20, 2024 and December 4, 2026."
+  },
+  {
+   "id": "gold-loan-rbi-ltv-rules-falling-gold-prices-auction-explained",
+   "why": "Several claims have no source in the sources list: lenders asking the RBI for six months of relief (\"reported on December 4\", by no one cited), the gold loan book being \"about 12.6% of all retail loans\", and \"early repayment delays had begun to tick up\" (the notes say the only source for rising delays was an unnamed report that was left out). The Chennai borrower asked to repay Rs 63,000 is lifted from another outlet's report with no own reporting.",
+   "done": "Cut the six-month relief sentence, the repayment-delays clause and the Chennai borrower anecdote in both languages. The 12.6% share is in the Business Today source already listed (CRIF data)."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
