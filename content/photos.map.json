@@ -4485,18 +4485,47 @@
   }
  },
  "rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026": {
-  "id": "o-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026",
-  "src": "/photos/o-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-1280.jpg",
-  "src800": "/photos/o-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-640.jpg",
+  "id": "s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026",
+  "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-3x2-1280.jpg",
+  "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-3x2-640.jpg",
   "width": 1280,
-  "height": 960,
-  "srcWidth": 4608,
-  "credit": "Photo: Anurag Vijay 03 / Wikimedia Commons",
-  "licence": "CC BY-SA 4.0",
-  "alt": "The Reserve Bank of India's headquarters in Mumbai (file photo)",
-  "alt_hi": "मुंबई में भारतीय रिज़र्व बैंक का मुख्यालय (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_Of_India_-_RBI_Mumbai.jpg",
-  "cut": false
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Repo rate rises to 6%",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: रेपो रेट बढ़कर 6% हुआ",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-3x2-1280.jpg",
+    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-t-1280.jpg",
+    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-t-1280.jpg",
+    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-1280.jpg",
+    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-1280.jpg",
+    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-640.jpg"
+   }
+  },
+  "nophoto": "no usable photo of RBI Governor Sanjay Malhotra: library none, quick_photo none, PIB none, finder e18/e18b only 391px and 484px portraits"
  },
  "supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-adani": {
   "id": "o-supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-adani",

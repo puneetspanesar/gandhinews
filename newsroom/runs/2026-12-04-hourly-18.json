@@ -1,0 +1,19 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-04T17:43:10+05:30",
+ "end": "2026-12-04T18:12:15+05:30",
+ "summary": "Evening: RBI repo rate story republished with a drawn scene; Bills tracker updated for the delimitation bills",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026",
+   "why": "The text contradicts its own chart. It says the RBI expects inflation to stay 'above or close to 6 per cent over the next three quarters' before easing from January to March. Those three quarters run from October-December 2026 to April-June 2027 (6.3%, 6.1%, 5.8% in the chart), so the easing cannot start in January to March. The Hindi twin repeats the error. I could not re-open the RBI resolution (prid=64116) from this check to confirm the exact wording.",
+   "done": "Rewrote the sentence in both languages to match the quarterly projections: inflation above or close to 6% for three quarters, falling to 5.3% only in July to September 2027. '64th meeting' and 'first time in two years' were checked against the resolution by the midday run and passed that run's editor."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

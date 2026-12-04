@@ -7,17 +7,17 @@ format_label: "Economy / RBI"
 topics: []
 title: "RBI raises the repo rate by 50 basis points to 6% as retail inflation crosses the 6% ceiling"
 standfirst: "The second increase in two months, voted 5 to 1, takes the policy rate to 6%. The Monetary Policy Committee said price pressures were becoming entrenched and broad-based, and that it does not yet know how long the tightening will last."
-published: 2026-12-04T12:57:00+05:30
+published: 2026-12-04T17:55:00+05:30
 location: Mumbai
 keyPoints:
   - "The Monetary Policy Committee **raised the repo rate by 50 basis points to 6%** on December 4, after a 25 basis point rise to 5.5% in October."
   - "Retail inflation reached **6.1% in October**, above the 6% upper limit of the RBI's target band for the first time in two years."
   - "Five members voted for 50 basis points and **Nagesh Kumar voted for 25**; the RBI raised its growth forecast for 2026-27 to 7.5% and its inflation forecast to 5.3%."
 hero:
-  need: "The Reserve Bank of India, whose Monetary Policy Committee took the decision"
-  suggested_source: "Reserve Bank of India Mumbai"
-  subjects: ["Reserve Bank of India Mumbai"]
-  alt: "The Reserve Bank of India's headquarters in Mumbai (file photo)"
+  need: "No photo of the Governor large enough exists; a drawn scene of the central bank, the repo rate and inflation"
+  suggested_source: ""
+  subjects: []
+  alt: "Drawing: a central bank building, the repo rate rising from 5.5% to 6%, and a thermometer showing inflation at 6.1%"
   overlay:
     value: "Repo rate 6%"
 infographic:
@@ -85,7 +85,7 @@ Retail inflation, measured by the Consumer Price Index, **rose to 6.1% in Octobe
 
 The resolution blamed food first. Prices of cereals and pulses rose "as prevailing El Niño conditions continued to impact farm productivity", while fuel inflation stayed flat because retail prices did not change. But it said the rise was no longer confined to food. **Core inflation, which leaves out food and fuel, rose to 4.5%** in October from 4.3% in September and from 3.7% at the start of the year. More than half of the items in the CPI basket are rising faster than 4% a year, and about a third faster than 6%.
 
-"Inflationary pressures are becoming more entrenched and broad-based," the committee said. It now expects inflation to stay "above or close to 6 per cent over the next three quarters" before easing from January to March.
+"Inflationary pressures are becoming more entrenched and broad-based," the committee said. It now expects inflation to stay "above or close to 6 per cent over the next three quarters", and its projections show it falling to 5.3% only in July to September 2027.
 
 ```chart
 {"type":"vbar","title":"Where the RBI expects inflation to go","subtitle":"CPI inflation, projected, %","unit":"%","data":[{"label":"Oct to Dec 2026","value":6.3,"highlight":true},{"label":"Jan to Mar 2027","value":6.1},{"label":"Apr to Jun 2027","value":5.8},{"label":"Jul to Sep 2027","value":5.3}],"source":"RBI Monetary Policy Statement, December 4, 2026"}

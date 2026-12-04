@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "संसद में विधेयकों का ट्रैकर",
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-04",
     "compiled_by": "गांधी न्यूज़ संपादकीय डेस्क",
     "default_source": "पीआरएस लेजिस्लेटिव रिसर्च के विधेयक पेज (प्रकाशन की तारीख नहीं; 11 अक्टूबर 2026 को देखे गए)",
-    "count": 36,
+    "count": 38,
     "stage_values": {
       "in_committee": "समिति को भेजा गया, रिपोर्ट अभी पेश नहीं हुई",
       "committee_reported": "समिति रिपोर्ट दे चुकी है; विधेयक सदन में लंबित",
@@ -1133,11 +1133,11 @@
         "introduced": "2026-11-30",
         "committee": null,
         "passed_ls": "2026-12-01",
-        "passed_rs": null,
+        "passed_rs": "2026-12-03",
         "assent": null,
         "act_name": null
       },
-      "current_stage": "pending",
+      "current_stage": "passed_both",
       "status": "confirmed",
       "summary": "विधेयक संख्या 158, 2026। महिला आरक्षण तुरंत लागू करने के लिए अगले परिसीमन में हर राज्य की लोकसभा और विधानसभा सीटें 50% बढ़ाता है, लोकसभा की सीमा राज्यों से 815 और केंद्र शासित प्रदेशों से 35 सदस्य करता है, और नई सीटों का हिस्सा 2051 तक स्थिर रखता है।",
       "source_url": "https://sansad.in/getFile/dms/fetch/9b7e1bac-fcc7-41ea-851d-3d369a0d0ee1?source=dsp2",
@@ -1149,13 +1149,83 @@
         {
           "title": "Gandhi News, 1 Dec 2026",
           "url": "/hi/elections/lok-sabha-delimitation-bill-two-thirds-363-166-vote/"
+        },
+        {
+          "title": "Gandhi News, 3 Dec 2026",
+          "url": "/hi/elections/rajya-sabha-passes-delimitation-amendment-177-65/"
         }
       ],
-      "notes": "विधि मंत्री अर्जुन राम मेघवाल ने 30 नवंबर 2026 को विशेष बैठक में पेश किया; लोकसभा में मतदान 1 दिसंबर 2026 को शाम 4 बजे तय। हर सदन में मौजूद और वोट देने वाले सदस्यों का दो-तिहाई और कम से कम आधी राज्य विधानसभाओं की पुष्टि ज़रूरी। Lok Sabha vote on 1 Dec 2026: 363 ayes, 166 noes, one abstention (live reports; the House's division record not yet seen). Goes to the Rajya Sabha, then ratification by half the states.",
+      "notes": "विधि मंत्री अर्जुन राम मेघवाल ने 30 नवंबर 2026 को विशेष बैठक में पेश किया। हर सदन में मौजूद और वोट देने वाले सदस्यों का दो-तिहाई और कम से कम आधी राज्य विधानसभाओं की पुष्टि ज़रूरी। लोकसभा में 1 दिसंबर 2026 को 363 पक्ष में, 166 विरोध में, एक अनुपस्थित; राज्यसभा में 3 दिसंबर 2026 को 177 पक्ष में, 65 विरोध में, कोई अनुपस्थित नहीं (सीधी रिपोर्टों के आधार पर; सदनों का आधिकारिक मत-विभाजन रिकॉर्ड अभी नहीं देखा)। दोनों सदनों से पास; अब राष्ट्रपति की मंजूरी से पहले कम से कम आधी राज्य विधानसभाओं की पुष्टि चाहिए।",
       "name_hi": "संविधान (132वां संशोधन) विधेयक, 2026",
       "ministry_hi": "विधि और न्याय",
       "house_introduced_hi": "लोकसभा",
-      "current_stage_hi": "सदन में लंबित",
+      "current_stage_hi": "दोनों सदनों से पास",
+      "status_hi": "पुष्ट"
+    },
+    {
+      "id": "delimitation-second-2026",
+      "name": "Delimitation (Second) Bill, 2026",
+      "ministry": "Law and Justice",
+      "house_introduced": "Lok Sabha",
+      "date_introduced": "2026-11-30",
+      "stages": {
+        "introduced": "2026-11-30",
+        "committee": null,
+        "passed_ls": "2026-12-01",
+        "passed_rs": "2026-12-03",
+        "assent": null,
+        "act_name": null
+      },
+      "current_stage": "passed_both",
+      "status": "confirmed",
+      "summary": "संविधान (132वां संशोधन) विधेयक के तहत लोकसभा और विधानसभा क्षेत्रों को नए सिरे से तय करने के लिए परिसीमन आयोग बनाता है। अप्रैल 2026 के परिसीमन विधेयक की जगह लेता है, जो वापस ले लिया गया था।",
+      "source_url": "/hi/elections/delimitation-bills-introduced-lok-sabha-vote-december-1/",
+      "other_sources": [
+        {
+          "title": "Gandhi News, 1 Dec 2026",
+          "url": "/hi/elections/lok-sabha-delimitation-bill-two-thirds-363-166-vote/"
+        },
+        {
+          "title": "Gandhi News, 3 Dec 2026",
+          "url": "/hi/elections/rajya-sabha-passes-delimitation-amendment-177-65/"
+        }
+      ],
+      "notes": "4 दिसंबर 2026 को जोड़ा गया। 30 नवंबर 2026 की विशेष बैठक में 132वें संशोधन विधेयक के साथ पेश हुआ और उसी के साथ लोकसभा (1 दिसंबर) और राज्यसभा (3 दिसंबर) से पास हुआ, सीधी रिपोर्टों के अनुसार; इस विधेयक के अलग वोट नहीं देखे गए। पीआरएस का विधेयक पेज अभी नहीं खोला गया।",
+      "name_hi": "परिसीमन (द्वितीय) विधेयक, 2026",
+      "ministry_hi": "विधि और न्याय",
+      "house_introduced_hi": "लोकसभा",
+      "current_stage_hi": "दोनों सदनों से पास",
+      "status_hi": "पुष्ट"
+    },
+    {
+      "id": "ut-laws-amendment-second-2026",
+      "name": "Union Territories Laws (Amendment) Second Bill, 2026",
+      "ministry": "Home Affairs",
+      "house_introduced": "Lok Sabha",
+      "date_introduced": "2026-11-30",
+      "stages": {
+        "introduced": "2026-11-30",
+        "committee": null,
+        "passed_ls": "2026-12-01",
+        "passed_rs": "2026-12-03",
+        "assent": null,
+        "act_name": null
+      },
+      "current_stage": "passed_both",
+      "status": "confirmed",
+      "summary": "132वें संशोधन विधेयक के सीट और परिसीमन बदलाव विधानसभा वाले केंद्र शासित प्रदेशों पर लागू करता है। अप्रैल 2026 के विधेयक की जगह लेता है, जो वापस ले लिया गया था।",
+      "source_url": "/hi/elections/delimitation-bills-introduced-lok-sabha-vote-december-1/",
+      "other_sources": [
+        {
+          "title": "Gandhi News, 3 Dec 2026",
+          "url": "/hi/elections/rajya-sabha-passes-delimitation-amendment-177-65/"
+        }
+      ],
+      "notes": "4 दिसंबर 2026 को जोड़ा गया। 30 नवंबर 2026 को पेश करने के लिए सूचीबद्ध, और 132वें संशोधन विधेयक के साथ दोनों सदनों से पास (1 और 3 दिसंबर), सीधी रिपोर्टों के अनुसार; अलग वोट नहीं देखे गए।",
+      "name_hi": "केंद्र शासित प्रदेश विधि (संशोधन) द्वितीय विधेयक, 2026",
+      "ministry_hi": "गृह",
+      "house_introduced_hi": "लोकसभा",
+      "current_stage_hi": "दोनों सदनों से पास",
       "status_hi": "पुष्ट"
     }
   ]
