@@ -4285,18 +4285,13 @@
   "src800": "/photos/o-aap-kang-disqualification-whip-delimitation-vote-cross-voting-640.jpg",
   "width": 1280,
   "height": 853,
-  "srcWidth": 1343,
-  "credit": "Photo: DelhiiteRock / Wikimedia Commons",
-  "licence": "CC BY-SA 3.0",
-  "alt": "AAP MP Sanjay Singh, 2013 (file photo)",
-  "alt_hi": "आप सांसद संजय सिंह, 2013 (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Sanjay_Singh_(cropped).jpg",
-  "cut": {
-   "src": "/photos/cut-o-aap-kang-disqualification-whip-delimitation-vote-cross-voting-1280.webp",
-   "src800": "/photos/cut-o-aap-kang-disqualification-whip-delimitation-vote-cross-voting-640.webp",
-   "width": 730,
-   "height": 706
-  }
+  "srcWidth": 963,
+  "credit": "Photo: Himanshu Arya Khowal / Wikimedia Commons",
+  "licence": "CC BY 4.0",
+  "alt": "Rahul Gandhi (file photo)",
+  "alt_hi": "राहुल गांधी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi.png",
+  "cut": false
  },
  "supreme-court-contempt-notice-nedumpara-uploading-court-videos": {
   "id": "r-supreme-court-contempt-notice-nedumpara-uploading-court-videos",
@@ -4468,6 +4463,25 @@
    "src800": "/photos/cut-o-supreme-court-dgp-appointments-states-cannot-alter-upsc-list-odisha-640.webp",
    "width": 1213,
    "height": 850
+  }
+ },
+ "sibal-26-disputed-mps-delimitation-bill-defeated-claim": {
+  "id": "o-sibal-26-disputed-mps-delimitation-bill-defeated-claim",
+  "src": "/photos/o-sibal-26-disputed-mps-delimitation-bill-defeated-claim-1280.jpg",
+  "src800": "/photos/o-sibal-26-disputed-mps-delimitation-bill-defeated-claim-640.jpg",
+  "width": 1280,
+  "height": 825,
+  "srcWidth": 2000,
+  "credit": "Photo: Ministry of Science and Technology / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Kapil Sibal speaking at a government event, 2007 (file photo)",
+  "alt_hi": "एक सरकारी कार्यक्रम में बोलते कपिल सिब्बल, 2007 (फाइल फोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Kapil_Sibal_addressing_at_the_launch_of_the_Telemedicine_Facility_for_patients_from_Rural_Areas.jpg",
+  "cut": {
+   "src": "/photos/cut-o-sibal-26-disputed-mps-delimitation-bill-defeated-claim-1280.webp",
+   "src800": "/photos/cut-o-sibal-26-disputed-mps-delimitation-bill-defeated-claim-640.webp",
+   "width": 1154,
+   "height": 805
   }
  }
 }

@@ -6,33 +6,33 @@ type: news
 section: politics
 format_label: "राजनीति / संसद"
 topics: [parliament, delimitation]
-title: "आप ने परिसीमन विधेयक का समर्थन करने वाले सांसद मलविंदर कंग को निलंबित किया, अयोग्यता की भी मांग"
-standfirst: "आप ने 3 दिसंबर को अपने आनंदपुर साहिब सांसद को निलंबित कर दिया और कहा है कि वह अध्यक्ष से उनकी सदस्यता खत्म करने को कहेगी। पार्टी का कहना है कि उन्होंने व्हिप तोड़कर संशोधन के पक्ष में वोट दिया। 166 के मुकाबले 363 के मतदान में पार्टी लाइन से हटे सदस्यों को लेकर राकांपा (शरद पवार), तृणमूल और सपा भी उलझन में हैं।"
+title: "परिसीमन के बाद: राहुल गांधी का ₹1,000 करोड़ के सौदे का आरोप, स्टालिन का पलटवार, आप ने कंग को निलंबित किया"
+standfirst: "राहुल गांधी ने कहा कि संशोधन के लिए वोट जुटाने पर ₹1,000 करोड़ से ज़्यादा खर्च हुए; एम.के. स्टालिन ने कहा कि द्रमुक ने तमिलनाडु के बेहतर सौदे के लिए इसका समर्थन किया। आप ने सांसद मलविंदर कंग को निलंबित किया है और रोहित पवार ने राकांपा (शरद पवार) के पद छोड़ दिए हैं। दसवीं अनुसूची दलों को 16 दिसंबर तक का समय देती है।"
 published: 2026-12-02T12:55:00+05:30
-updated: 2026-12-03T12:55:00+05:30
+updated: 2026-12-04T07:00:00+05:30
 location: नई दिल्ली
 follows: lok-sabha-delimitation-bill-two-thirds-363-166-vote
 development: "2 दिसंबर को आप ने कहा कि वह परिसीमन संशोधन पर पार्टी व्हिप तोड़ने के लिए सांसद मलविंदर सिंह कंग की लोकसभा सदस्यता खत्म करने के लिए अध्यक्ष से कहेगी। 1 दिसंबर के मतदान को लेकर अयोग्यता की कार्यवाही शुरू करने वाली यह पहली पार्टी है।"
 keyPoints:
+  - "3 दिसंबर की प्रेस कॉन्फ्रेंस में राहुल गांधी ने आरोप लगाया कि विधेयक के लिए समर्थन जुटाने पर **₹1,000 करोड़ से ज़्यादा** खर्च हुए और कहा कि द्रमुक का वोट तमिल लोगों के खिलाफ है; एम.के. स्टालिन ने जवाब दिया कि द्रमुक ने ऐसे विधेयक का समर्थन किया जो \"तमिलनाडु के लिए बेहतर सौदा\" सुनिश्चित करता है।"
+  - "राकांपा (शरद पवार) में **रोहित पवार ने 2 दिसंबर को पार्टी पदों से इस्तीफा दिया**, यह कहते हुए कि विधेयक को पार्टी का समर्थन लोकतंत्र और संविधान से मेल नहीं खाता।"
   - "आप सांसद संजय सिंह ने बुधवार को कहा कि पार्टी **सांसद मलविंदर सिंह कंग को अयोग्य ठहराने की मांग करेगी**, क्योंकि उन्होंने परिसीमन संशोधन के पक्ष में वोट देकर पार्टी व्हिप तोड़ा।"
-  - "राकांपा (शरद पवार) के **आठ में से सात लोकसभा सांसदों ने पार्टी के निर्देश पर विधेयक का समर्थन किया**; वर्धा के सांसद अमर काले ने विरोध में वोट दिया और कहा कि वे कोई भी कीमत चुकाने को तैयार हैं।"
-  - "तृणमूल के **कीर्ति आज़ाद ने कहा कि उन्होंने पार्टी व्हिप के खिलाफ विधेयक के पक्ष में वोट दिया**, क्योंकि यह महिलाओं का विधेयक था; सपा के दो सांसदों ने वोट ही नहीं दिया।"
   - "दसवीं अनुसूची के तहत पार्टी के निर्देश के खिलाफ वोट देने वाला सदस्य अयोग्य हो जाता है, जब तक पार्टी **15 दिन के भीतर उसे माफ न कर दे**, और फैसला अध्यक्ष करते हैं।"
 hero:
-  need: "संजय सिंह, आप सांसद जिन्होंने कंग के खिलाफ कदम का एलान किया"
-  suggested_source: "Sanjay Singh"
-  subjects: ["Sanjay Singh"]
-  alt: "आप सांसद संजय सिंह, 2013 (फ़ाइल फ़ोटो)"
+  need: "राहुल गांधी, जिनका आरोप इस खबर का ताज़ा मोड़ है"
+  suggested_source: "Rahul Gandhi"
+  subjects: ["Rahul Gandhi"]
+  alt: "राहुल गांधी (फ़ाइल फ़ोटो)"
   overlay:
     value: "15 दिन"
-related: [lok-sabha-delimitation-bill-two-thirds-363-166-vote, anti-defection-law-explained, trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule, rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp]
+related: [rajya-sabha-passes-delimitation-amendment-177-65, sibal-26-disputed-mps-delimitation-bill-defeated-claim, lok-sabha-delimitation-bill-two-thirds-363-166-vote, anti-defection-law-explained, trinamool-speaker-bar-20-rebel-mps-delimitation-vote-tenth-schedule, rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp]
 seo:
-  title: "परिसीमन वोट: आप ने सांसद कंग को निलंबित किया"
-  description: "आप ने सांसद मलविंदर कंग को निलंबित किया और परिसीमन संशोधन पर व्हिप तोड़ने के लिए उन्हें अयोग्य ठहराने की मांग करेगी। और किसने पार्टी लाइन तोड़ी, और दसवीं अनुसूची क्या कहती है।"
+  title: "परिसीमन के बाद: राहुल का ₹1,000 करोड़ के सौदे का आरोप"
+  description: "राहुल गांधी का आरोप कि परिसीमन वोट पर ₹1,000 करोड़ खर्च हुए, स्टालिन का पलटवार, आप ने कंग को निलंबित किया, रोहित पवार का इस्तीफा। दसवीं अनुसूची क्या कहती है।"
 sources:
-  - title: "The Constitution of India (as on date): Tenth Schedule, paragraphs 2(1)(b) and 6(1)"
+  - title: "The Constitution of India (as on May 1, 2026): Tenth Schedule, paragraphs 2(1)(b) and 6(1), and Article 100(2)"
     publisher: "Legislative Department, Ministry of Law and Justice"
-    date: 2025-07-01
+    date: 2026-05-01
     url: "https://legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
     primary: true
   - title: "Delimitation Bill: AAP moves to disqualify MP Malvinder Singh Kang for voting against whip"
@@ -65,7 +65,38 @@ sources:
     date: 2026-12-03
     url: "https://www.millenniumpost.in/nation/betrayed-people-of-punjab-aap-mp-kang-suspended-from-party-for-voting-in-favour-of-delimitation-bill-685515"
     primary: false
+  - title: "Over Rs 1,000 cr paid in bribes, claims Rahul as he slams Oppn MPs who voted in favour of bills"
+    publisher: "Daily Excelsior (PTI)"
+    date: 2026-12-04
+    url: "https://www.dailyexcelsior.com/over-rs-1000-cr-paid-in-bribes-claims-rahul-as-he-slams-oppn-mps-who-voted-in-favour-of-bills"
+    primary: false
+  - title: "'Their U-turn has hurt country': Rahul Gandhi slams Opposition MPs, alleges BJP used money, Cabinet offers to secure support"
+    publisher: "The Week"
+    date: 2026-12-03
+    url: "https://www.theweek.in/news/india/2026/12/03/rahul-gandhi-criticises-opposition-on-delimitation-bill.html"
+    primary: false
+  - title: "Delimitation row: Stalin slams Rahul, says Cong failed to safeguard south representation"
+    publisher: "ThePrint (PTI)"
+    date: 2026-12-03
+    url: "https://theprint.in/india/delimitation-row-stalin-slams-rahul-says-cong-failed-to-safeguard-south-representation/3117132/"
+    primary: false
+  - title: "'Congress Synonymous With Betrayal': DMK's MK Stalin Hits Back At Rahul Gandhi Over Delimitation Bill"
+    publisher: "Free Press Journal"
+    date: 2026-12-03
+    url: "https://www.freepressjournal.in/india/congress-synonymous-with-betrayal-dmks-mk-stalin-hits-back-at-rahul-gandhi-over-delimitation-bill"
+    primary: false
+  - title: "After NCP(SP)'s Pro-Delimitation Vote, Rohit Pawar Quits, Says 'Huge Question Mark' Over Credibility"
+    publisher: "The Wire"
+    date: 2026-12-02
+    url: "https://m.thewire.in/article/politics/after-ncpsps-pro-delimitation-vote-rohit-pawar-quits-says-huge-question-mark-over-credibility"
+    primary: false
 ---
+
+**अपडेट, 4 दिसंबर:** परिसीमन संशोधन का समर्थन किसने किया, यह लड़ाई अब विपक्ष के भीतर की तकरार बन गई है। गुरुवार शाम नई दिल्ली में कांग्रेस मुख्यालय में प्रेस कॉन्फ्रेंस में नेता प्रतिपक्ष **राहुल गांधी** ने कहा: "हमारा आकलन है कि इस कवायद पर आसानी से 1,000 करोड़ रुपये से ज़्यादा खर्च हुए"। उन्होंने आरोप लगाया कि वोट जुटाने के लिए पैसे और कैबिनेट पदों के वादों का इस्तेमाल हुआ। हमने जो रिपोर्टें पढ़ीं, उनमें उन्होंने इस आंकड़े का कोई सबूत नहीं दिया। उन्होंने अप्रैल में विधेयक का विरोध करते द्रमुक और राकांपा (शरद पवार) नेताओं के वीडियो दिखाए और कहा: "हमें लगता है कि द्रमुक ने जो किया है वह बुनियादी तौर पर तमिल लोगों के खिलाफ है।" उन्होंने कहा, "जो हुआ उससे हम बहुत आहत और निराश हैं।"
+
+तमिलनाडु के मुख्यमंत्री **एम.के. स्टालिन** ने गुरुवार देर रात एक्स पर जवाब दिया: "नेता प्रतिपक्ष थिरु @RahulGandhi को इस बात पर हैरानी क्यों होनी चाहिए कि द्रमुक ने ऐसे विधेयक का समर्थन किया जो तमिलनाडु के लिए बेहतर सौदा सुनिश्चित करता है"। उन्होंने लिखा कि कांग्रेस 2027 की जनगणना पर आधारित परिसीमन पर ज़ोर दे रही थी, "जो हमारे राजनीतिक प्रतिनिधित्व को गंभीर रूप से कमज़ोर कर सकता था", और "हमने कांग्रेस की तरह किसी निजी या राजनीतिक फायदे के लिए इस विधेयक का समर्थन नहीं किया।"
+
+महाराष्ट्र में इसकी कीमत राकांपा (शरद पवार) चुका रही है। **रोहित पवार** ने बुधवार को पार्टी के कार्यकारी अध्यक्ष और प्रदेश महासचिव के पदों से इस्तीफा दे दिया। प्रदेश अध्यक्ष शशिकांत शिंदे को लिखे पत्र में उन्होंने कहा कि पार्टी का रुख "लोकतंत्र और संविधान से मेल नहीं खाता"। कई अन्य पदाधिकारी भी पद छोड़ चुके हैं। हमने [कपिल सिब्बल के इस दावे](/hi/elections/sibal-26-disputed-mps-delimitation-bill-defeated-claim/) की जांच की है कि 26 विवादित सांसदों के बिना विधेयक गिर जाता; गिनती बताती है कि यह तब भी पारित होता।
 
 **अपडेट, 3 दिसंबर:** आप की राजनीतिक मामलों की समिति ने गुरुवार को **कंग को पार्टी से निलंबित कर दिया**; पार्टी नेताओं ने एक्स पर कहा कि उन्होंने "पंजाब के लोगों से धोखा किया"। दोपहर तक अध्यक्ष के पास अयोग्यता याचिका दायर नहीं हुई थी। उसी सुबह सुप्रीम कोर्ट ने [आप के सात पूर्व राज्यसभा सांसदों को](/hi/law/supreme-court-declines-bar-seven-ex-aap-mps-rajya-sabha-vote/) उच्च सदन में विधेयक पर वोट देने से रोकने से इनकार किया।
 
@@ -100,4 +131,4 @@ sources:
 
 ## आगे क्या
 
-कंग के खिलाफ आप का नोटिस अगले कुछ दिनों में अध्यक्ष तक पहुंचने की उम्मीद है। 1 दिसंबर को डाले गए वोटों को माफ करने की 15 दिन की अवधि 16 दिसंबर तक है। राज्यसभा में, जहां बुधवार से विधेयक पर बहस हो रही है और इसके लिए 16 घंटे तय हैं, यही नियम वोट देने वाले हर सदस्य पर लागू होता है; वहां के आंकड़े [उच्च सदन की हमारी गिनती](/hi/elections/rajya-sabha-delimitation-bill-163-votes-bjd-ysrcp/) में हैं।
+कंग के खिलाफ आप का नोटिस अगले कुछ दिनों में अध्यक्ष तक पहुंचने की उम्मीद है। लोकसभा में 1 दिसंबर को डाले गए वोटों को माफ करने की 15 दिन की अवधि 16 दिसंबर तक है। राज्यसभा ने 3 दिसंबर को [विधेयक 65 के मुकाबले 177 वोटों से पारित किया](/hi/elections/rajya-sabha-passes-delimitation-amendment-177-65/), और यही नियम वहां वोट देने वाले हर सदस्य पर लागू होता है। संशोधन को अब कम से कम 14 राज्य विधानमंडलों के अनुसमर्थन की ज़रूरत है।

@@ -1,0 +1,13 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-04T06:43:00+05:30",
+ "end": "2026-12-04T07:05:18+05:30",
+ "summary": "Fact check of Sibal's 26-MP claim; delimitation fallout update republished",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": null,
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
