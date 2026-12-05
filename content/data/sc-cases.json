@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Big Supreme Court cases tracker",
-    "as_of": "2026-11-24",
+    "as_of": "2026-12-05",
     "compiled_by": "Gandhi News editorial desk",
     "status_values": [
       "pending",
@@ -28,7 +28,7 @@
       "status_text": "Referred to a Constitution Bench",
       "last_date": "2026-09-23",
       "last_event": "The two judges split on whether a larger bench was needed, then unanimously sent the papers to the CJI so a Constitution Bench can be constituted. Decision had been reserved on 30 Jul 2026.",
-      "next_step": "Constitution Bench to be constituted; no hearing date announced. Separately, on 5 Oct 2026 a bench of CJI Surya Kant and Justices Joymalya Bagchi and V. Mohana issued notice to the Centre and the ECI on a plea asking whether CEC Gyanesh Kumar can individually exercise powers vested in the full Commission, and said 'Any modification to Form 6 has not been approved by us' (IANS; PTI). On 27 Oct 2026 the same bench heard Rakesh Kumar Singh v. Union of India (W.P.(C) No. 1246/2026) and connected pleas alleging the CEC took SIR decisions without the concurrence of Election Commissioners Sukhbir Singh Sandhu and Vivek Joshi, gave the petitioners two weeks to file a rejoinder to the Commission's counter-affidavit, passed no interim order and listed the matter for 17 Nov 2026 (LawChakra).",
+      "next_step": "A five-judge Constitution Bench of Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya has been constituted and will begin hearing the case on December 8, 2026 (LiveLaw, December 4, 2026). A plea to recall the September 23 reference is also pending. The Act has not been stayed.",
       "sources": [
         {
           "title": "SCO case page: Jaya Thakur v Union of India",
@@ -53,9 +53,35 @@
           "publisher": "LawChakra",
           "date": "2026-10-27",
           "url": "https://lawchakra.in/supreme-court/eci-functioning-notice-sc/"
+        },
+        {
+          "title": "Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission Appointments Act",
+          "publisher": "LiveLaw",
+          "date": "2026-12-04",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278"
         }
       ],
       "notes": "27 Oct hearing rests on a single source (LawChakra); the 17 Nov listing should be checked on the Supreme Court cause list."
+    },
+    {
+      "id": "vantara-wildlife-imports",
+      "case": "Karanartham Viramah Foundation v. Union of India (Vantara animal imports; Section 49J(2), Wild Life (Protection) Act)",
+      "issue": "Whether, for Appendix I imports under Section 49J(2), a valid foreign export permit bars any check on whether India's Management and Scientific Authorities performed their statutory duties.",
+      "bench_size": 2,
+      "bench": "Justices Prashant Kumar Mishra and N.V. Anjaria",
+      "status": "referred_to_larger_bench",
+      "status_text": "Question of law referred to a larger bench",
+      "last_date": "2026-12-03",
+      "last_event": "The bench refused to reopen the SIT's findings or restrict their use abroad, held that no person, authority or court can start a fresh inquiry into matters already examined, found its May 27, 2026 directions substantially complied with, and referred the Section 49J(2) question to a larger bench.",
+      "next_step": "The Chief Justice is to constitute a larger bench; no date announced.",
+      "sources": [
+        {
+          "title": "Karanartham Viramah Foundation v. Union of India, order of December 3, 2026",
+          "publisher": "Supreme Court of India",
+          "date": "2026-12-03",
+          "url": "https://www.livelaw.in/pdf_upload/2026/12/04/3251920262026-12-03-715878.pdf"
+        }
+      ]
     },
     {
       "id": "definition-of-industry",
