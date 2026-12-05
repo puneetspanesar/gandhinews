@@ -18,7 +18,7 @@ hero:
   need: "No photo of the Governor large enough exists; a drawn scene of the central bank, the repo rate and inflation"
   suggested_source: ""
   subjects: []
-  alt: "चित्र: केंद्रीय बैंक की इमारत, 5.5% से 6% होता रेपो रेट और 6.1% महंगाई दिखाता थर्मामीटर"
+  alt: "कोलकाता में भारतीय रिज़र्व बैंक का भवन (फ़ाइल फ़ोटो)"
   overlay:
     value: "रेपो रेट 6%"
 infographic:

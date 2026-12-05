@@ -4485,47 +4485,30 @@
   }
  },
  "rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026": {
-  "id": "s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026",
-  "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-3x2-1280.jpg",
-  "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-3x2-640.jpg",
+  "id": "r-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026",
+  "src": "/photos/r-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-1280.jpg",
+  "src800": "/photos/r-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-640.jpg",
   "width": 1280,
   "height": 853,
-  "credit": "Graphic: Gandhi News",
-  "licence": "",
-  "graphic": true,
-  "style": "scene",
-  "alt": "Gandhi News graphic: Repo rate rises to 6%",
-  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: रेपो रेट बढ़कर 6% हुआ",
-  "page": null,
-  "byLang": {
-   "hi": {
-    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-3x2-1280.jpg",
-    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-3x2-640.jpg"
-   }
-  },
-  "thumb": {
-   "en": {
-    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-t-1280.jpg",
-    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-t-640.jpg"
-   },
-   "hi": {
-    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-t-1280.jpg",
-    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-t-640.jpg"
-   }
-  },
-  "cover": {
-   "width": 1280,
-   "height": 720,
-   "en": {
-    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-1280.jpg",
-    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-en-640.jpg"
-   },
-   "hi": {
-    "src": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-1280.jpg",
-    "src800": "/photos/s-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december-2026-hi-640.jpg"
-   }
-  },
-  "nophoto": "no usable photo of RBI Governor Sanjay Malhotra: library none, quick_photo none, PIB none, finder e18/e18b only 391px and 484px portraits"
+  "credit": "Photo: सुबोध कुलकर्णी / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "The Reserve Bank of India building in Kolkata (file photo)",
+  "alt_hi": "कोलकाता में भारतीय रिज़र्व बैंक का भवन (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India_building_in_Kolkata.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december--1280.jpg",
+   "src800": "/photos/t-rbi-raises-repo-rate-50-basis-points-to-6-per-cent-december--640.jpg",
+   "cutout": false,
+   "with": [
+    "gdp-q2-2026-27-7-9-per-cent-manufacturing-construction-mospi",
+    "rajya-sabha-weight-joint-sitting-president-election-850-lok-sabha-explained",
+    "parliamentary-committees-jpc-standing-select-explained"
+   ],
+   "kind": "photo",
+   "subj": "3838387e7f7c6464",
+   "credit": "Photos: सुबोध कुलकर्णी / Wikimedia Commons; Jim Carter / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Reply.rajrewal / Wikimedia Commons"
+  }
  },
  "supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-adani": {
   "id": "o-supreme-court-dismisses-seclink-appeal-dharavi-redevelopment-adani",
@@ -4578,5 +4561,62 @@
    "subj": "c30fcc0000f8f9ff",
    "credit": "Photos: Aviral Mediratta / Wikimedia Commons; Pinakpani / Wikimedia Commons"
   }
+ },
+ "supreme-court-constitution-bench-cec-appointment-law-december-8": {
+  "id": "r-supreme-court-constitution-bench-cec-appointment-law-december-8",
+  "src": "/photos/r-supreme-court-constitution-bench-cec-appointment-law-december-8-1280.jpg",
+  "src800": "/photos/r-supreme-court-constitution-bench-cec-appointment-law-december-8-640.jpg",
+  "width": 1280,
+  "height": 797,
+  "credit": "Photo: Subhashish Panigrahi / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "Supreme Court of India, New Delhi (file photo)",
+  "alt_hi": "नई दिल्ली में भारत का सुप्रीम कोर्ट (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+  "cut": false
+ },
+ "bilkis-bano-supreme-court-impleadment-plea-convicts-bail": {
+  "id": "s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail",
+  "src": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-en-3x2-1280.jpg",
+  "src800": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Two sides heard, one chair empty",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: दो पक्ष सुने गए, एक कुर्सी खाली",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-hi-3x2-1280.jpg",
+    "src800": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-en-t-1280.jpg",
+    "src800": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-hi-t-1280.jpg",
+    "src800": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-en-1280.jpg",
+    "src800": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-hi-1280.jpg",
+    "src800": "/photos/s-bilkis-bano-supreme-court-impleadment-plea-convicts-bail-hi-640.jpg"
+   }
+  },
+  "ihash": "5644a46a54bd",
+  "nophoto": "no free photo of Bilkis Bano; library, quick_photo, finder e07"
  }
 }

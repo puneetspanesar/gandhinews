@@ -8,6 +8,7 @@ topics: [election-commission, supreme-court, parliament]
 title: "How the Chief Election Commissioner is appointed and removed"
 standfirst: "A selection committee led by the Prime Minister picks the CEC under a 2023 law now before a Constitution Bench. Removal needs the same process as a Supreme Court judge."
 published: 2026-10-11T13:30:00+05:30
+updated: 2026-12-05T07:00:00+05:30
 shortAnswer: "Under a 2023 law, the President appoints the Chief Election Commissioner on the advice of a committee of the Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet minister chosen by the Prime Minister. The CEC can be removed only like a Supreme Court judge: on proven misbehaviour or incapacity, by a special majority in both Houses of Parliament."
 hero:
   need: "Nirvachan Sadan exterior, or the President administering an oath (archive)"
@@ -97,7 +98,7 @@ Gyanesh Kumar was chosen in February 2025 by Prime Minister Narendra Modi, Home 
 
 **Because it replaced a court-ordered panel that included the Chief Justice of India.** In Anoop Baranwal v Union of India on March 2, 2023, a five-judge Constitution Bench directed that appointments be made on the advice of the Prime Minister, the Leader of the Opposition and the Chief Justice, until Parliament passed a law. The 2023 Act replaced the Chief Justice with a Cabinet minister. Petitioners in Jaya Thakur v Union of India argue this gives the executive control of the selection. The law has not been stayed: the court refused interim stays in January and March 2024.
 
-On September 23, 2026, a two-judge bench split on whether to refer the case to a larger bench, then unanimously sent the papers to the Chief Justice so that a Constitution Bench can be formed, Supreme Court Observer reported.
+On September 23, 2026, a two-judge bench split on whether to refer the case to a larger bench, then unanimously sent the papers to the Chief Justice so that a Constitution Bench can be formed, Supreme Court Observer reported. On December 4, 2026, the court set up that bench: **Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya will hear the case from December 8** ([our report](/elections/supreme-court-constitution-bench-cec-appointment-law-december-8/)).
 
 ## How can a CEC be removed?
 

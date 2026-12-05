@@ -129,3 +129,5 @@ The order covers only Joshi and Modhiya. No report says that the other nine, who
 ## What happens next
 
 The two men can leave jail once the trial court fixes the bail terms and they comply. The appeals against the 2017 judgment will be heard in due course, according to reports, and no date has been given. If the appeals fail, the men will have to return to complete their sentences.
+
+On December 4, 2026, Bilkis Bano asked the court to make her a party to the appeals and give her the case papers ([our report](/law/bilkis-bano-supreme-court-impleadment-plea-convicts-bail/)).

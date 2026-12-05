@@ -17,7 +17,7 @@ hero:
   need: "No photo of the Governor large enough exists; a drawn scene of the central bank, the repo rate and inflation"
   suggested_source: ""
   subjects: []
-  alt: "Drawing: a central bank building, the repo rate rising from 5.5% to 6%, and a thermometer showing inflation at 6.1%"
+  alt: "The Reserve Bank of India building in Kolkata (file photo)"
   overlay:
     value: "Repo rate 6%"
 infographic:

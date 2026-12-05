@@ -1,0 +1,19 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-05T06:43:46+05:30",
+ "end": "2026-12-05T07:06:13+05:30",
+ "summary": "2 news pieces (CEC law Constitution Bench, Bilkis Bano plea); RBI hike leads",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "bilkis-bano-supreme-court-impleadment-plea-convicts-bail",
+   "why": "The Hindi twin misspells the convict's name. The English text and the October 28, 2026 order name him Bipinchand (Bipinchand Kanaiyalal Joshi), but the Hindi standfirst, key points and body write 'बिपिनचंद्र' (Bipinchandra), so the two versions name him differently. The Hindi hero overlay 'मुझे नहीं सुना गया' also turns the English 'Not heard, she says' into a first-person quote she is not reported to have said.",
+   "done": "Changed every 'बिपिनचंद्र' to 'बिपिनचंद' and the Hindi overlay to 'उन्हें नहीं सुना गया, उनका कहना है'."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

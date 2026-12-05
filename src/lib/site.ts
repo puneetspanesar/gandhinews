@@ -224,7 +224,15 @@ export const PER_PAGE = 40;
 export function whole(text: unknown, max = 100): string {
   const t = String(text ?? '').trim();
   // split only where sentence punctuation is followed by whitespace, so "77.6" or "Rs 1.5" never breaks a sentence
-  const parts = t.split(/(?<=[.!?।]["'’”)]*)\s+/).map((s, i, a) => (i < a.length - 1 ? s + ' ' : s));
+  const raw = t.split(/(?<=[.!?।]["'’”)]*)\s+/);
+  // never break after an initial ("V. Mohana", "M.M. Sundresh") or a title ("Dr.", "Mr.", "Justice J.")
+  const merged: string[] = [];
+  for (const s of raw) {
+    const prev = merged[merged.length - 1];
+    if (prev !== undefined && /(?:^|[\s.])(?:[A-Z]|Dr|Mr|Mrs|Ms|Shri|Smt|St|No|Nos|vs|v)\.$/.test(prev)) merged[merged.length - 1] = prev + ' ' + s;
+    else merged.push(s);
+  }
+  const parts = merged.map((s, i, a) => (i < a.length - 1 ? s + ' ' : s));
   let out = '';
   for (const s of parts) { if (out && (out + s).trim().length > max) break; out += s; }
   return out.trim();
