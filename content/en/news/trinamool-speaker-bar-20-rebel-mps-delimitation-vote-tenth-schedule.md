@@ -8,6 +8,7 @@ topics: [parliament, delimitation]
 title: "Trinamool asks the Speaker to stop 20 rebel MPs from voting on the delimitation bill; their votes may decide it"
 standfirst: "Abhishek Banerjee says the 20 MPs who announced a merger with the NCPI in June are still Trinamool members under the anti-defection law, and that his disqualification petitions against them have been pending since June 19. The Constitution lets them vote until the Speaker rules."
 published: 2026-11-30T06:56:00+05:30
+upcoming: {date: 2026-12-01, en: "Lok Sabha vote on the delimitation bills", hi: "परिसीमन विधेयकों पर लोकसभा में मतदान"}
 updated: 2026-11-30T12:57:00+05:30
 location: New Delhi
 keyPoints:

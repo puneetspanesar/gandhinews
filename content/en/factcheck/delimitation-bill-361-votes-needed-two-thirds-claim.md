@@ -8,6 +8,7 @@ topics: [delimitation, parliament]
 title: "Delimitation Bill 'needs 361 votes': by the Constitution's own rule, the figure is 360 if all 540 members vote"
 standfirst: "Government sources and our own report said a two-thirds majority in the Lok Sabha works out to 361 votes. Article 368 asks for 'not less than' two-thirds, and the April 17 count used exact two-thirds, so the number is one too high."
 published: 2026-11-12T22:25:00+05:30
+upcoming: {date: 2026-12-01, en: "Lok Sabha vote on the delimitation bills", hi: "परिसीमन विधेयकों पर लोकसभा में मतदान"}
 factcheck:
   claim: "With 543 seats and three vacancies, the Delimitation Bill's constitutional amendment needs 361 votes in the Lok Sabha for a two-thirds majority."
   claimant: "Government sources, as reported on November 12, 2026"

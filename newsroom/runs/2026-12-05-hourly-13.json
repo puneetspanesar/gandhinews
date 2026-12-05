@@ -1,0 +1,13 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-05T12:43:03+05:30",
+ "end": "2026-12-05T13:03:22+05:30",
+ "summary": "Ratification explainer updated with state schedule; lead re-picked",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": null,
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

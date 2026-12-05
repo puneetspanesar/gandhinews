@@ -5,19 +5,19 @@ type: explainer
 section: elections
 format_label: "Explained / Delimitation"
 topics: [delimitation, parliament]
-title: "Parliament has passed the delimitation amendment. Is it law? Why 14 state assemblies must ratify it first"
-standfirst: "The Constitution (132nd Amendment) Bill changes how states are represented in Parliament and how the President is elected. Parliament finished with it on December 3, when the Rajya Sabha passed it by 177 votes to 65. Under Article 368, it now goes to the states: at least half of them must pass a resolution before it can go to the President."
+title: "Delimitation amendment: 13 states line up to ratify it from December 7. Why 14 assemblies must say yes before it is law"
+standfirst: "The Constitution (132nd Amendment) Bill changes how states are represented in Parliament and how the President is elected. Parliament finished with it on December 3, when the Rajya Sabha passed it by 177 votes to 65. Under Article 368, it now goes to the states: at least half of them must pass a resolution before it can go to the President. Bihar and Chhattisgarh have called their assemblies for December 7, and 11 other states are reported to be preparing sessions, most of them by December 11."
 published: 2026-12-03T07:10:00+05:30
-updated: 2026-12-03T18:03:00+05:30
-shortAnswer: "Not yet. Because the bill changes Articles 54 and 55 on the President's election and the number of seats each state gets in the Lok Sabha, Article 368 requires it to be ratified by the legislatures of at least half the states, which today means 14 of 28, before it is sent to the President. The Constitution sets no deadline; when the GST amendment went through the same step in 2016, 17 states ratified it within a month."
+updated: 2026-12-05T13:40:00+05:30
+shortAnswer: "Not yet. Ratification is under way: Bihar and Chhattisgarh meet on December 7, and 13 states in all are reported to be preparing. Because the bill changes Articles 54 and 55 on the President's election and the number of seats each state gets in the Lok Sabha, Article 368 requires it to be ratified by the legislatures of at least half the states, which today means 14 of 28, before it is sent to the President. The Constitution sets no deadline; when the GST amendment went through the same step in 2016, 17 states ratified it within a month."
 hero:
   need: "A state legislative assembly chamber in session"
   suggested_source: "state legislative assembly India"
   subjects: ["state legislative assembly"]
-  alt: "Vidhana Soudha in Bengaluru, seat of the Karnataka legislature (file photo)"
+  alt: "The Bihar Vidhan Sabha in Patna, whose assembly meets on December 7 to ratify the amendment (file photo)"
   overlay:
     value: "14 of 28 states"
-related: [modi-upper-house-speech-never-called-anyone-traitor-unanimous-appeal, delimitation-bill-2026-seats-by-state-50-per-cent-explained, rajya-sabha-weight-joint-sitting-president-election-850-lok-sabha-explained, lok-sabha-delimitation-bill-two-thirds-363-166-vote]
+related: [rajya-sabha-passes-delimitation-amendment-177-65, lok-sabha-delimitation-bill-two-thirds-363-166-vote]
 seo:
   title: "Delimitation amendment: why 14 states must ratify it"
   description: "After Parliament, the 132nd Amendment needs resolutions from at least half the state legislatures under Article 368 before it reaches the President. How it works."
@@ -32,6 +32,21 @@ sources:
     date: 2026-11-27
     url: "https://sansad.in/getFile/dms/fetch/9b7e1bac-fcc7-41ea-851d-3d369a0d0ee1?source=dsp2"
     primary: true
+  - title: "States prepare to ratify Delimitation Bill after Parliament nod"
+    publisher: "IANS via Social News XYZ"
+    date: 2026-12-04
+    url: "https://www.socialnews.xyz/2026/12/04/states-prepare-to-ratify-delimitation-bill-after-parliament-nod"
+    primary: false
+  - title: "Special Bihar Assembly session on December 7 to ratify two key bills: CM"
+    publisher: "Awaz The Voice"
+    date: 2026-12-05
+    url: "https://www.awazthevoice.in/india-news/special-bihar-assembly-session-on-december-to-ratify-two-key-bills-cm-72086.html"
+    primary: false
+  - title: "Chhattisgarh: special Assembly session on December 7 and 8 to approve the Constitution (132nd Amendment) Bill, 2026"
+    publisher: "ThePrint Hindi (Bhasha)"
+    date: 2026-12-04
+    url: "https://hindi.theprint.in/india/chhattisgarh-special-assembly-session-on-december-7-8-to-approve-the-constitution-132nd-amendment-bill-2026/1068470/"
+    primary: false
   - title: "GST gets President's approval"
     publisher: "Business Standard"
     date: 2016-09-08
@@ -50,10 +65,24 @@ verification:
     - "28 states, so one-half is 14. Gandhi News arithmetic."
     - "GST precedent: Business Standard, September 8, 2016: 'as many as 17 states, BJP-ruled Assam being the first, ratified the bill' before assent on September 8, 2016."
     - "The 21 figure is a May 2026 report counting states and Union territories together; it gives no list, so the copy attributes it and does not give our own count of NDA-governed states."
+    - "December 5 update: the state schedule rests on reports, attributed in the copy. Bihar, December 7: CM Samrat Choudhary's post of December 5 as reported by Awaz The Voice and Prabhat Khabar (this supersedes the IANS report of December 4, which gave no Bihar date). Chhattisgarh, December 7 and 8: CM Vishnu Deo Sai to reporters on December 4, quoted by Bhasha. All other states and dates from the IANS report of December 4; Odisha's December 10 also in an ANI headline of December 5. Gandhi News could not find the assemblies' own summons notices online in this run, so the copy says the dates are reported and that some are tentative."
+    - "13 states named in the reports; 14 needed. Gandhi News arithmetic."
     - "The Constitution does not say what majority a ratifying resolution needs or set a time limit; the copy says only that."
 ---
 
 The Rajya Sabha passed the Constitution (132nd Amendment) Bill on Thursday by 177 votes to 65, clearing the two-thirds bar as the Lok Sabha did on Tuesday ([our report on the vote](/elections/rajya-sabha-passes-delimitation-amendment-177-65/)). **The amendment is still not law**. It goes next to the state assemblies.
+
+## Which states have called their assemblies?
+
+**Bihar and Chhattisgarh go first, on Monday, December 7.** Bihar's Chief Minister Samrat Choudhary announced on December 5 a one-day special sitting "to ratify the 132nd Constitutional Amendment Bill", calling it a "historic step towards empowering women". Chhattisgarh's Chief Minister Vishnu Deo Sai told reporters on December 4 that the assembly would meet on December 7 and 8 to approve it.
+
+Reports on December 4 listed more states preparing to take it up. Some dates are tentative, and the assemblies' own notices were not yet public when this was updated:
+
+```facts
+{"title":"Reported ratification sittings","items":[{"value":"December 7","label":"Bihar, Chhattisgarh (to December 8), Madhya Pradesh, Andhra Pradesh, Assam; Arunachal Pradesh possibly","source":"Chief ministers; reports"},{"value":"December 9","label":"Rajasthan, Meghalaya; Manipur likely","source":"Reports"},{"value":"December 10","label":"Odisha, Gujarat","source":"Reports"},{"value":"December 11","label":"Uttar Pradesh, likely","source":"Reports"},{"value":"No date","label":"Tripura","source":"Reports"}]}
+```
+
+That is **13 states, one short of the 14** the Constitution asks for, so at least one more legislature has to follow before the bill can go to the President. Madhya Pradesh's Chief Minister Mohan Yadav said his state would try to be the first to ratify. Only the amendment needs the states: the two companion laws passed with it, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, are ordinary bills and do not need the states.
 
 ## What does the Constitution say?
 
@@ -81,7 +110,7 @@ The best-known recent amendment to go through this step is the one that created 
 
 ## Will the government get 14?
 
-On paper, yes. After the May 2026 Assembly results, the BJP-led alliance was reported to run governments in 21 states and Union territories, comfortably more than 14 states even after the Union territories are taken out.
+On paper, yes, and the schedule above suggests quickly. After the May 2026 Assembly results, the BJP-led alliance was reported to run governments in 21 states and Union territories, comfortably more than 14 states even after the Union territories are taken out.
 
 States run by parties that opposed the bill can still vote a resolution down. That has no legal effect on ratification, but it would put the state's objection on record.
 

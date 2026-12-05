@@ -8,6 +8,7 @@ topics: [delimitation, parliament, supreme-court]
 title: "Supreme Court refuses to stop seven former AAP MPs from voting on the delimitation bill in the Rajya Sabha"
 standfirst: "AAP wanted the seven, who moved to the BJP in April, kept out of Thursday's vote while its petition to disqualify them sits with the Chairman. Justice Vikram Nath told it to raise the issue in the House and asked why it had waited so long."
 published: 2026-12-03T12:55:00+05:30
+upcoming: {date: 2026-12-03, en: "Rajya Sabha vote on the delimitation bills", hi: "परिसीमन विधेयकों पर राज्यसभा में मतदान"}
 location: New Delhi
 follows: modi-upper-house-speech-never-called-anyone-traitor-unanimous-appeal
 development: "On December 3 the Supreme Court declined AAP MP Sanjay Singh's urgent plea to stop seven Rajya Sabha MPs who left AAP for the BJP from voting on the delimitation bills, hours before the House was due to vote."
