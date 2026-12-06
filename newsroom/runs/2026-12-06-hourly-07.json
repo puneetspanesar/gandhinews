@@ -1,0 +1,19 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-06T06:43:02+05:30",
+ "end": "2026-12-06T06:58:22+05:30",
+ "summary": "Morning edition: Modi's Canada itinerary and the CEPA; ratification explainer leads",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "homepage",
+   "why": "Rule 11/12: delimitation, a running story, holds the lead plus three more slots near the top: 'Does a bigger Lok Sabha shrink the Rajya Sabha?' (States and the World column head), 'Delimitation fallout: Rahul Gandhi alleges...' (same column), and the card 'Lok Sabha backs the delimitation amendment ",
+   "done": "Re-ordered edition.json top pins so the lead links are Vantara, Allahabad HC and Amarinder (no delimitation), and the Canada piece now heads the States and the world column. The remaining two lines of that column and the Elections block's Lok Sabha card are filled by the template from the only recent pieces in those sections; no edition.json setting removes them."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

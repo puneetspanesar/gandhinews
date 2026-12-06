@@ -8,6 +8,7 @@ topics: []
 title: "India and Canada end a ten-day sixth round of CEPA talks, with no deal yet and the end-2026 target intact"
 standfirst: "Negotiators met in New Delhi from November 11 to 20 across goods, services, rules of origin, trade remedies, intellectual property and investment. Commerce Minister Piyush Goyal and Canada's Maninder Sidhu opened the round."
 published: 2026-11-22T08:19:00+05:30
+updated: 2026-12-06T06:55:00+05:30
 location: New Delhi
 keyPoints:
   - "The **sixth round of India-Canada CEPA talks** ran in New Delhi from November 11 to 20, according to the Commerce Ministry."
@@ -95,3 +96,5 @@ Two of the six negotiating areas, rules of origin and trade remedies, determine 
 ## What happens next
 
 The release gives no date for a seventh round and no list of unresolved issues. The only deadline either side has named is the **end of 2026**, now about six weeks away. India's High Commission in Ottawa announced in October that Mr Modi will visit Canada on December 11 and 12, as we reported on October 18. Neither government has said whether the deal is meant to be ready by then.
+
+**Update, December 6, 2026:** Canada's Prime Minister's Office has set out Mr Modi's itinerary (Toronto on December 11, Ottawa on December 12) and says the leaders will work to finalise the CEPA. [Read our report on the visit](/world/modi-canada-visit-toronto-ottawa-december-11-12-cepa/).
