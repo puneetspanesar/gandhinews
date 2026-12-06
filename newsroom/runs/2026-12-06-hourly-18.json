@@ -1,0 +1,19 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-06T17:43:11+05:30",
+ "end": "2026-12-06T18:12:16+05:30",
+ "summary": "Evening edition: Congress wins half of Ladakh's 100 hill council seats; Ladakh leads",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "ladakh-hill-council-results-congress-largest-party-eight-councils",
+   "why": "Headline, homepage lead and key point 2 say Leh is where 'the BJP had ruled since 2020' / 'the BJP's council since 2020' (Hindi: '2020 से भाजपा के पास रही'). The BJP has run the Leh council since 2015, when it won 18 of 26 seats, and kept it in 2020 (15 of 26). Saying 'since 2020' tells readers the BJP only took Leh in 2020, which is wrong. Everything else checks out: figures match the sources and the Hindi text, the primary regulation and SEC notice are used, there is no outlet named in the text, no em dash, dates are written correctly, and the file photo of a Ladakh polling queue is acceptable.",
+   "done": "Dropped 'since 2020', which implied the BJP first took Leh in 2020. The headline now says Leh is 'a council the BJP won in 2020' and the key point 'where the BJP won 15 of 26 seats in 2020', both sourced; the same change in the Hindi title and key point. The 2015 result is not stated because no source for it was opened in this run."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
