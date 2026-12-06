@@ -108,6 +108,8 @@ verification:
     - "The 15-day condonation window counted from the vote on December 1; the Constitution does not fix a date for the Speaker's decision."
 ---
 
+**Latest, December 6:** The RJD says it will [expel Misa Bharti and two other MPs](/politics/rjd-expel-misa-bharti-three-mps-delimitation-vote/) who voted for the bills.
+
 **Update, December 4:** The fight over who backed the delimitation amendment has turned into a quarrel inside the opposition. At a press conference at the Congress headquarters in New Delhi on Thursday evening, Leader of the Opposition **Rahul Gandhi** said: "Our assessment is Rs 1,000-plus crore easily was spent on this exercise", alleging money and promises of Cabinet posts were used to win votes. He offered no evidence for the figure in the reports we read. He played clips of DMK and NCP (SP) leaders opposing the bill in April and said: "We also think what the DMK has done is fundamentally against the Tamil people." "We are very hurt and disappointed with what has happened," he said.
 
 Tamil Nadu Chief Minister **M.K. Stalin** replied on X late on Thursday: "Why should LoP Thiru @RahulGandhi be surprised that the DMK supported a Bill that secures a better deal for Tamil Nadu". The Congress, he wrote, insisted on delimitation based on the 2027 Census, "which could seriously undermine our political representation", and "We did not support this Bill for any personal or political gain, unlike the Congress."

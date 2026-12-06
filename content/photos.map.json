@@ -4711,5 +4711,24 @@
   "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi.jpg",
   "cut": false
+ },
+ "rjd-expel-misa-bharti-three-mps-delimitation-vote": {
+  "id": "o-rjd-expel-misa-bharti-three-mps-delimitation-vote",
+  "src": "/photos/o-rjd-expel-misa-bharti-three-mps-delimitation-vote-1280.jpg",
+  "src800": "/photos/o-rjd-expel-misa-bharti-three-mps-delimitation-vote-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1200,
+  "credit": "Photo: Ministry of Railways / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Lalu Prasad Yadav (file photo)",
+  "alt_hi": "लालू प्रसाद यादव (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Lalu_Prasad_Yadav_addressing_the_EEC_-_2006_(cropped).jpg",
+  "cut": {
+   "src": "/photos/cut-o-rjd-expel-misa-bharti-three-mps-delimitation-vote-1280.webp",
+   "src800": "/photos/cut-o-rjd-expel-misa-bharti-three-mps-delimitation-vote-640.webp",
+   "width": 1028,
+   "height": 768
+  }
  }
 }

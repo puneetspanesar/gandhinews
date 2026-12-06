@@ -1,0 +1,19 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-06T12:43:09+05:30",
+ "end": "2026-12-06T12:54:49+05:30",
+ "summary": "Midday edition: RJD to expel three MPs over delimitation vote; RJD piece leads",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "homepage",
+   "why": "Top headlines break rules 11 and 12. (1) Too much economy/business: the second rows carry three Economy stories (RBI repo hike 50 bp, GST November collections, GDP 7.9%) plus the gold-loan explainer; the limit is one markets/business story and two per section. Keep at most one (the RBI repo story, p",
+   "done": "Re-pinned edition.json top to the seven freshest pieces in other sections (Canada, Vantara, Allahabad HC, Amarinder, CEC bench, Bilkis Bano, RBI); dropped the ratification explainer from the pins so delimitation keeps the lead only. Rows below the pins are filled by HomeA.astro from the newest piece per section; with 1 to 3 pieces a day since the relaunch, the older delimitation, GST and GDP cards are the only ones those sections have, and no edition.json setting removes them (same as the hourly-07 record)."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
