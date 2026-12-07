@@ -6,9 +6,10 @@ section: law
 format_label: "Explained / Education"
 topics: [supreme-court]
 title: "UGC equity rules explained: what the caste discrimination regulations say and why they are on hold"
-standfirst: "The Centre told the Supreme Court on Thursday it may set up a committee to look again at the UGC's 2026 rules against caste bias on campuses. What the rules require of colleges, why they were challenged, and what a review could change."
+standfirst: "The UGC has set up a committee to look again at its 2026 rules against caste bias on campuses. What the rules require of colleges, why they were challenged, and what a review could change."
 published: 2026-11-05T17:50:00+05:30
-shortAnswer: "The UGC (Promotion of Equity in Higher Education Institutions) Regulations, 2026, notified on January 13, require every college and university to set up an Equal Opportunity Centre, an Equity Committee and a round-the-clock helpline to deal with discrimination complaints, on pain of losing UGC schemes and recognition. Petitioners argued that the rules define caste-based discrimination only as bias against SC, ST and OBC students, leaving others without the same protection, and the Supreme Court put them in abeyance on January 29, reviving the 2012 rules. On November 5 the Centre told the court it is considering a committee to revisit the regulations."
+updated: 2026-12-07T18:03:32+05:30
+shortAnswer: "The UGC (Promotion of Equity in Higher Education Institutions) Regulations, 2026, notified on January 13, require every college and university to set up an Equal Opportunity Centre, an Equity Committee and a round-the-clock helpline to deal with discrimination complaints, on pain of losing UGC schemes and recognition. Petitioners argued that the rules define caste-based discrimination only as bias against SC, ST and OBC students, leaving others without the same protection, and the Supreme Court put them in abeyance on January 29, reviving the 2012 rules. On December 7 the Centre told the court that the UGC has set up a committee to revisit the regulations."
 hero:
   need: "The University Grants Commission, which framed the equity regulations"
   suggested_source: "University Grants Commission"
@@ -32,7 +33,7 @@ infographic:
   source: "UGC regulations, January 2026; Supreme Court hearings, 2026"
 related: [census-2027-what-will-be-asked-caste]
 seo:
-  description: "What the UGC Promotion of Equity in Higher Education Institutions Regulations, 2026 require, why the Supreme Court put them on hold, and what the Centre's review panel could change."
+  description: "What the UGC Promotion of Equity in Higher Education Institutions Regulations, 2026 require, why the Supreme Court put them on hold, and what the review panel could change."
 sources:
   - title: "University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026 (Gazette notification)"
     publisher: "University Grants Commission"
@@ -74,6 +75,8 @@ verification:
     - "News Minute date assumed as the day after notification from its URL context; not confirmed."
 ---
 
+**Update, December 7:** the UGC has [set up the review committee](/law/ugc-equity-regulations-review-committee-eight-weeks-supreme-court/), and the Supreme Court has asked for its report within eight weeks. The 2012 rules continue to apply.
+
 ## What are the UGC equity regulations?
 
 **A set of rules telling every college and university how to prevent and deal with discrimination.** Their full name is the University Grants Commission (Promotion of Equity in Higher Education Institutions) Regulations, 2026. The UGC notified them on January 13, and they apply to **all higher education institutions** in the country, including deemed universities.
@@ -114,11 +117,11 @@ Justice Bagchi asked whether Clause 3(c) was needed at all, given the wider defi
 
 ## What did the Centre say on November 5?
 
-**That it may form a committee to review the rules.** In August Solicitor General Tushar Mehta had told the court the regulations were "under reconsideration". On Thursday the bench went further and asked: "Why don't you revisit the UGC Regulations?"
+**That it may form a committee to review the rules.** In August Solicitor General Tushar Mehta had told the court the regulations were "under reconsideration". On November 5 the bench went further and asked: "Why don't you revisit the UGC Regulations?"
 
 Mr Mehta replied that the government was examining the matter so that **no section feels left out**. "The government has taken a decision that every student should be taken care of," he said. The court deferred the hearing.
 
 
 ## What could change now?
 
-**The definition is the likeliest target.** The bench's own questions centred on Clause 3(c), and petitioners want it made caste-neutral. In August the mothers' counsel asked the court to set a timeline for the government's decision. Until a new version is notified or the court rules, campuses work under **the 2012 rules**, as of November 2026.
+**The definition is the likeliest target.** The bench's own questions centred on Clause 3(c), and petitioners want it made caste-neutral. In August the mothers' counsel asked the court to set a timeline for the government's decision. Until a new version is notified or the court rules, campuses work under **the 2012 rules**, as of December 2026.

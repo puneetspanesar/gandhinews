@@ -8,6 +8,7 @@ topics: [delimitation, parliament, elections-2027]
 title: "The delimitation amendment reaches the states: assemblies in Bihar, Andhra Pradesh, Assam, Manipur, Madhya Pradesh and Maharashtra take it up on the same day"
 standfirst: "Article 368 needs 14 of the 28 state legislatures to pass a resolution before the amendment can go to the President. Bihar's government moved the resolution in Patna and Chandrababu Naidu moved it in Amaravati on Monday. In Bihar the RJD has whipped its MLAs to vote against a bill three of its four MPs voted for in Delhi."
 published: 2026-12-07T13:20:00+05:30
+updated: 2026-12-07T18:03:32+05:30
 location: New Delhi
 follows: rajya-sabha-passes-delimitation-amendment-177-65
 development: "On December 7 the first state legislatures took up resolutions ratifying the Constitution (132nd Amendment) Bill, the step Article 368 requires after Parliament, with six states moving them on the same day."
@@ -90,6 +91,8 @@ verification:
     - "Himanta Biswa Sarma's quotations are from his press conference of December 5 as reported by PTI, before the session."
     - "The reported dates for later states (December 9 to 11) are as given in our December 3 explainer, which is kept current separately."
 ---
+
+**Update, 6 pm:** five of the six assemblies have since [passed the resolution](/elections/five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split/). Maharashtra was still debating it.
 
 The Constitution (132nd Amendment) Bill has reached **the stage where the states decide**. Resolutions ratifying it were moved on Monday in Bihar, Andhra Pradesh, Madhya Pradesh, Assam, Manipur and Maharashtra, the first batch of the 14 state legislatures the Constitution requires before the bill can be sent to the President.
 

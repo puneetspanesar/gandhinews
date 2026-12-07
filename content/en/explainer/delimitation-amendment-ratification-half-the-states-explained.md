@@ -5,11 +5,11 @@ type: explainer
 section: elections
 format_label: "Explained / Delimitation"
 topics: [delimitation, parliament]
-title: "Delimitation amendment: states start voting on it today, December 7. Why 14 assemblies must say yes before it is law"
+title: "Delimitation amendment: five assemblies have ratified it. Why 14 states must say yes before it is law"
 standfirst: "The Constitution (132nd Amendment) Bill changes how states are represented in Parliament and how the President is elected. Parliament finished with it on December 3, when the Rajya Sabha passed it by 177 votes to 65. Under Article 368, it now goes to the states: at least half of them must pass a resolution before it can go to the President. Bihar, Andhra Pradesh, Madhya Pradesh, Assam, Manipur and Maharashtra moved ratification resolutions on December 7, and more states are reported to be lined up, most of them by December 11."
 published: 2026-12-03T07:10:00+05:30
-updated: 2026-12-07T13:22:00+05:30
-shortAnswer: "Not yet. Ratification is under way: six states moved resolutions on December 7, and more than 14 states in all are reported to be preparing. Because the bill changes Articles 54 and 55 on the President's election and the number of seats each state gets in the Lok Sabha, Article 368 requires it to be ratified by the legislatures of at least half the states, which today means 14 of 28, before it is sent to the President. The Constitution sets no deadline; when the GST amendment went through the same step in 2016, 17 states ratified it within a month."
+updated: 2026-12-07T18:03:32+05:30
+shortAnswer: "Not yet. Ratification is under way: five state assemblies passed resolutions on December 7, and more than 14 states in all are reported to be preparing. Because the bill changes Articles 54 and 55 on the President's election and the number of seats each state gets in the Lok Sabha, Article 368 requires it to be ratified by the legislatures of at least half the states, which today means 14 of 28, before it is sent to the President. The Constitution sets no deadline; when the GST amendment went through the same step in 2016, 17 states ratified it within a month."
 hero:
   need: "A state legislative assembly chamber in session"
   suggested_source: "state legislative assembly India"
@@ -86,7 +86,7 @@ verification:
     - "The Constitution does not say what majority a ratifying resolution needs or set a time limit; the copy says only that."
 ---
 
-**Update, December 7:** the first assemblies have [taken up the ratification resolution](/elections/states-begin-ratifying-132nd-amendment-six-assemblies-december-7/). Bihar, Andhra Pradesh, Madhya Pradesh, Assam, Manipur and Maharashtra moved it on Monday.
+**Update, December 7, 6 pm:** the assemblies of Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh have [passed the ratification resolution](/elections/five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split/). Maharashtra has tabled it. No vote had been reported in Bihar's second House, the Legislative Council.
 
 The Rajya Sabha passed the Constitution (132nd Amendment) Bill on Thursday by 177 votes to 65, clearing the two-thirds bar as the Lok Sabha did on Tuesday ([our report on the vote](/elections/rajya-sabha-passes-delimitation-amendment-177-65/)). **The amendment is still not law**. It goes next to the state assemblies.
 

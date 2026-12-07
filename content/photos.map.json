@@ -4836,5 +4836,87 @@
   "alt_hi": "नई दिल्ली में सुप्रीम कोर्ट परिसर के भीतर (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_01.jpg",
   "cut": false
+ },
+ "supreme-court-notice-quo-warranto-gyanesh-kumar-election-commissioners-six-names": {
+  "id": "o-supreme-court-notice-quo-warranto-gyanesh-kumar-election-commissioners-six-names",
+  "src": "/photos/o-supreme-court-notice-quo-warranto-gyanesh-kumar-election-commissioners-six-names-1280.jpg",
+  "src800": "/photos/o-supreme-court-notice-quo-warranto-gyanesh-kumar-election-commissioners-six-names-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 869,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Gyanesh Kumar (file photo)",
+  "alt_hi": "ज्ञानेश कुमार (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Chief_Election_Commissioner_of_India,_Sh._Gyanesh_Kumar.jpg",
+  "cut": false
+ },
+ "india-rejects-pakistan-raw-charge-reko-diq-mine-attack-mea": {
+  "id": "o-india-rejects-pakistan-raw-charge-reko-diq-mine-attack-mea",
+  "src": "/photos/o-india-rejects-pakistan-raw-charge-reko-diq-mine-attack-mea-1280.jpg",
+  "src800": "/photos/o-india-rejects-pakistan-raw-charge-reko-diq-mine-attack-mea-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1023,
+  "credit": "Photo: Consulate General of India in New York USA, Government of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Randhir Jaiswal (file photo)",
+  "alt_hi": "रणधीर जायसवाल (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Randhir_Jaiswal_Indian_Foreign_Service_Diplomat_(cropped).jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-india-rejects-pakistan-raw-charge-reko-diq-mine-attack-mea-1280.jpg",
+   "src800": "/photos/t-india-rejects-pakistan-raw-charge-reko-diq-mine-attack-mea-640.jpg",
+   "cutout": true,
+   "with": [],
+   "kind": "photo",
+   "subj": "e7c7cffefe811100",
+   "credit": "Photo: Consulate General of India in New York USA, Government of India / Wikimedia Commons"
+  }
+ },
+ "ugc-equity-regulations-review-committee-eight-weeks-supreme-court": {
+  "id": "o-ugc-equity-regulations-review-committee-eight-weeks-supreme-court",
+  "src": "/photos/o-ugc-equity-regulations-review-committee-eight-weeks-supreme-court-1280.jpg",
+  "src800": "/photos/o-ugc-equity-regulations-review-committee-eight-weeks-supreme-court-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1623,
+  "credit": "Photo: Inter-Pacific Bar Association (IPBA) / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Tushar Mehta (file photo)",
+  "alt_hi": "तुषार मेहता (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Tushar_Mehta.jpg",
+  "cut": {
+   "src": "/photos/cut-o-ugc-equity-regulations-review-committee-eight-weeks-supreme-court-1280.webp",
+   "src800": "/photos/cut-o-ugc-equity-regulations-review-committee-eight-weeks-supreme-court-640.webp",
+   "width": 695,
+   "height": 812
+  },
+  "treated": {
+   "src": "/photos/t-ugc-equity-regulations-review-committee-eight-weeks-supreme--1280.jpg",
+   "src800": "/photos/t-ugc-equity-regulations-review-committee-eight-weeks-supreme--640.jpg",
+   "cutout": true,
+   "with": [
+    "supreme-court-impleads-bilkis-bano-convicts-appeals-right-to-be-heard",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "e7c7c7c7c3c3c3c3",
+   "credit": "Photos: Inter-Pacific Bar Association (IPBA) / Wikimedia Commons; Pinakpani / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
+ },
+ "five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split": {
+  "id": "o-five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split",
+  "cut": false,
+  "src": "/photos/o-five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split-1280.jpg",
+  "src800": "/photos/o-five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1600,
+  "credit": "Photo: Information and public relations department Government of Bihar / Wikimedia Commons",
+  "licence": "Attribution",
+  "alt": "Bihar Chief Minister Samrat Choudhary (file photo)",
+  "alt_hi": "बिहार के मुख्यमंत्री सम्राट चौधरी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Samrat_Chaudhary_giving_speech_in_2026.jpg"
  }
 }

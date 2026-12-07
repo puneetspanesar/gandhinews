@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Big Supreme Court cases tracker",
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-07",
     "compiled_by": "Gandhi News editorial desk",
     "status_values": [
       "pending",
@@ -28,7 +28,7 @@
       "status_text": "Referred to a Constitution Bench",
       "last_date": "2026-09-23",
       "last_event": "The two judges split on whether a larger bench was needed, then unanimously sent the papers to the CJI so a Constitution Bench can be constituted. Decision had been reserved on 30 Jul 2026.",
-      "next_step": "A five-judge Constitution Bench of Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya has been constituted and will begin hearing the case on December 8, 2026 (LiveLaw, December 4, 2026). A plea to recall the September 23 reference is also pending. The Act has not been stayed.",
+      "next_step": "A five-judge Constitution Bench of Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya has been constituted and will begin hearing the case on December 8, 2026 (LiveLaw, December 4, 2026). A plea to recall the September 23 reference is also pending. The Act has not been stayed. On December 7, 2026 the court issued notice on a separate petition to unseat the CEC and both Election Commissioners.",
       "sources": [
         {
           "title": "SCO case page: Jaya Thakur v Union of India",
@@ -729,13 +729,13 @@
       "id": "ugc-equity-regulations",
       "case": "Challenges to the UGC (Promotion of Equity in Higher Education Institutions) Regulations, 2026",
       "issue": "Whether the UGC's 2026 anti-discrimination regulations, notified on 13 Jan 2026, are invalid because their grievance mechanism protects only SC, ST and OBC students and leaves out General Category students.",
-      "bench_size": 2,
-      "bench": "CJI Surya Kant and Justice Joymalya Bagchi",
+      "bench_size": 3,
+      "bench": "CJI Surya Kant and Justices Joymalya Bagchi and V. Mohana",
       "status": "pending",
-      "status_text": "Centre considering a review panel; rules in abeyance",
-      "last_date": "2026-11-05",
-      "last_event": "\"Why don't you revisit the UGC Regulations?\" the bench asked. Solicitor General Tushar Mehta said the government was considering a committee to review the rules so that no section feels dissatisfied, adding: \"The government has taken a decision that every student should be taken care of.\" The bench recorded his submission and deferred the hearing. The regulations have been kept in abeyance by the Court since earlier in 2026.",
-      "next_step": "Next hearing date not reported; Centre to say whether it sets up a review committee.",
+      "status_text": "Review committee formed; 2026 rules in abeyance",
+      "last_date": "2026-12-07",
+      "last_event": "Solicitor General Tushar Mehta told the court the UGC has set up a committee to revisit the rules. The court asked for a report within eight weeks and said its proposals stay open to judicial review. The 2012 rules apply meanwhile.",
+      "next_step": "Committee report expected around February 1, 2027.",
       "sources": [
         {
           "title": "Centre Mulls Panel To Revisit UGC Regulations On Caste Discrimination, Tells SC",
@@ -748,6 +748,12 @@
           "publisher": "Oneindia",
           "date": "2026-11-05",
           "url": "https://www.oneindia.com/india/supreme-court-flags-concerns-over-ugc-caste-rules-asks-centre-to-consider-expert-panel-8251757.html"
+        },
+        {
+          "title": "Committee constituted for reviewing UGC 2026 equity regulations: Centre tells SC",
+          "publisher": "PTI via ThePrint",
+          "date": "2026-12-07",
+          "url": "https://theprint.in/india/committee-constituted-for-reviewing-ugc-2026-equity-regulations-centre-tells-sc/3119775/"
         }
       ],
       "notes": "Lead case title not named in sources. Date of the abeyance order not given."

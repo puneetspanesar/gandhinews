@@ -9,7 +9,7 @@ topics: [supreme-court, election-commission, electoral-rolls-sir]
 title: "सुप्रीम कोर्ट के बड़े मामले: क्या तय हुआ और क्या लंबित है"
 standfirst: "चुनाव, संघवाद, धर्म और संसद की शक्तियों से जुड़े ग्यारह मामले, पीठ, आखिरी सुनवाई और आगे के कदम के साथ।"
 published: 2026-10-11T09:00:00+05:30
-updated: 2026-11-24T18:00:00+05:30
+updated: 2026-12-07T18:03:32+05:30
 data: /content/data/hi/sc-cases.json
 hero:
   need: "नई दिल्ली में सुप्रीम कोर्ट की इमारत"

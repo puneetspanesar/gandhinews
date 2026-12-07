@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Bills in Parliament tracker",
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-07",
     "compiled_by": "Gandhi News editorial desk",
     "default_source": "PRS Legislative Research bill pages (no publication date; accessed 11 Oct 2026)",
     "count": 38,
@@ -933,9 +933,13 @@
         {
           "title": "Gandhi News, 3 Dec 2026",
           "url": "/elections/rajya-sabha-passes-delimitation-amendment-177-65/"
+        },
+        {
+          "title": "Gandhi News, 7 Dec 2026",
+          "url": "/elections/five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split/"
         }
       ],
-      "notes": "Introduced by Law Minister Arjun Ram Meghwal on 30 Nov 2026 in the special sitting; Lok Sabha vote scheduled for 4 pm on 1 Dec 2026. Needs two-thirds of members present and voting in each House and ratification by at least half the state legislatures. PRS bill page not yet opened; source is the bill text on sansad.in. Lok Sabha vote on 1 Dec 2026: 363 ayes, 166 noes, one abstention (live reports; the House's division record not yet seen). Goes to the Rajya Sabha, then ratification by half the states. Rajya Sabha vote on 3 Dec 2026: 177 ayes, 65 noes, no abstentions (live reports; the House's division record not yet seen). Passed by both Houses; it now needs ratification by at least half the state legislatures before it goes for assent."
+      "notes": "Introduced by Law Minister Arjun Ram Meghwal on 30 Nov 2026 in the special sitting; Lok Sabha vote scheduled for 4 pm on 1 Dec 2026. Needs two-thirds of members present and voting in each House and ratification by at least half the state legislatures. PRS bill page not yet opened; source is the bill text on sansad.in. Lok Sabha vote on 1 Dec 2026: 363 ayes, 166 noes, one abstention (live reports; the House's division record not yet seen). Goes to the Rajya Sabha, then ratification by half the states. Rajya Sabha vote on 3 Dec 2026: 177 ayes, 65 noes, no abstentions (live reports; the House's division record not yet seen). Passed by both Houses; it now needs ratification by at least half the state legislatures before it goes for assent. Ratification resolutions passed on 7 Dec 2026 by the assemblies of Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh (reports; no Bihar Legislative Council vote reported)."
     },
     {
       "id": "delimitation-second-2026",

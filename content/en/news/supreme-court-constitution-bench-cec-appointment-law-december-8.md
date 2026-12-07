@@ -8,7 +8,7 @@ topics: [election-commission, supreme-court]
 title: "Supreme Court sets up a five-judge bench on the law that lets the government pick Election Commissioners; hearing on December 8"
 standfirst: "Justice M.M. Sundresh will head the Constitution Bench that decides whether Parliament could drop the Chief Justice from the panel that selects the Chief Election Commissioner. The case was sent up on September 23 by two judges who disagreed on whether it needed a larger bench at all."
 published: 2026-12-05T06:50:00+05:30
-updated: 2026-12-07T07:05:00+05:30
+updated: 2026-12-07T18:03:32+05:30
 location: New Delhi
 keyPoints:
   - "A **five-judge Constitution Bench** of Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya will hear the challenge from **December 8, 2026**."
@@ -60,6 +60,8 @@ verification:
     - "The composition of the bench and the December 8 date rest on LiveLaw and LawChakra, which agree; the Supreme Court's own notice constituting the bench could not be found online in this run."
     - "The recall application, the allegation about Justice Sharma's son, the November 20 mention before the Chief Justice and the quo warranto petition are as reported by LawChakra and are attributed; the court has not ruled on any of them."
 ---
+
+**Update, December 7, evening:** the court has [issued notice on the separate petition](/elections/supreme-court-notice-quo-warranto-gyanesh-kumar-election-commissioners-six-names/) that seeks to unseat the Chief Election Commissioner and both Election Commissioners.
 
 **Update, December 7:** Trinamool Congress leader and former West Bengal Chief Minister **Mamata Banerjee has asked to be heard in the case**. Her application says the selection committee gives the executive a decisive role, which "undermines the institutional independence of the Election Commission of India", and that this matters more with delimitation ahead. The court has yet to say whether it will let her in. An earlier version of this report gave the wrong weekday for the hearing: December 8 is a Tuesday.
 

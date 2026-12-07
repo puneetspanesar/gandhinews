@@ -8,7 +8,7 @@ topics: [supreme-court, election-commission, electoral-rolls-sir]
 title: "Big Supreme Court cases: what is decided and what is pending"
 standfirst: "Eleven cases that shape elections, federalism, religion and Parliament's powers, with the bench, the last hearing and what comes next."
 published: 2026-10-11T09:00:00+05:30
-updated: 2026-11-24T18:00:00+05:30
+updated: 2026-12-07T18:03:32+05:30
 data: /content/data/sc-cases.json
 hero:
   need: "Supreme Court of India building, New Delhi"
