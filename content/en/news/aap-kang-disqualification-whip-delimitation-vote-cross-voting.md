@@ -8,7 +8,7 @@ topics: [parliament, delimitation]
 title: "Delimitation fallout: Rahul Gandhi alleges a ₹1,000 crore deal, Stalin hits back, AAP suspends Kang"
 standfirst: "Rahul Gandhi said more than ₹1,000 crore was spent to win votes for the amendment; M.K. Stalin said the DMK backed it for a better deal for Tamil Nadu. AAP has suspended MP Malvinder Kang, and Rohit Pawar has quit his NCP (SP) posts. The Tenth Schedule gives parties till December 16 to act."
 published: 2026-12-02T12:55:00+05:30
-updated: 2026-12-04T07:00:00+05:30
+updated: 2026-12-07T07:05:00+05:30
 location: New Delhi
 follows: lok-sabha-delimitation-bill-two-thirds-363-166-vote
 development: "On December 2 AAP said it would ask the Speaker to end MP Malvinder Singh Kang's Lok Sabha membership for defying its whip on the delimitation amendment, the first party to start disqualification proceedings over the December 1 vote."
@@ -108,11 +108,13 @@ verification:
     - "The 15-day condonation window counted from the vote on December 1; the Constitution does not fix a date for the Speaker's decision."
 ---
 
-**Latest, December 6:** The RJD says it will [expel Misa Bharti and two other MPs](/politics/rjd-expel-misa-bharti-three-mps-delimitation-vote/) who voted for the bills.
+**Latest, December 7:** Trinamool has [asked the Speaker to disqualify Kirti Azad](/politics/trinamool-kirti-azad-disqualification-petition-speaker-supreme-court-december-14/). An earlier version of this report wrongly called M.K. Stalin the Chief Minister of Tamil Nadu; he is the DMK president and a former Chief Minister.
+
+**December 6:** The RJD says it will [expel Misa Bharti and two other MPs](/politics/rjd-expel-misa-bharti-three-mps-delimitation-vote/) who voted for the bills.
 
 **Update, December 4:** The fight over who backed the delimitation amendment has turned into a quarrel inside the opposition. At a press conference at the Congress headquarters in New Delhi on Thursday evening, Leader of the Opposition **Rahul Gandhi** said: "Our assessment is Rs 1,000-plus crore easily was spent on this exercise", alleging money and promises of Cabinet posts were used to win votes. He offered no evidence for the figure in the reports we read. He played clips of DMK and NCP (SP) leaders opposing the bill in April and said: "We also think what the DMK has done is fundamentally against the Tamil people." "We are very hurt and disappointed with what has happened," he said.
 
-Tamil Nadu Chief Minister **M.K. Stalin** replied on X late on Thursday: "Why should LoP Thiru @RahulGandhi be surprised that the DMK supported a Bill that secures a better deal for Tamil Nadu". The Congress, he wrote, insisted on delimitation based on the 2027 Census, "which could seriously undermine our political representation", and "We did not support this Bill for any personal or political gain, unlike the Congress."
+DMK president **M.K. Stalin** replied on X late on Thursday: "Why should LoP Thiru @RahulGandhi be surprised that the DMK supported a Bill that secures a better deal for Tamil Nadu". The Congress, he wrote, insisted on delimitation based on the 2027 Census, "which could seriously undermine our political representation", and "We did not support this Bill for any personal or political gain, unlike the Congress."
 
 In Maharashtra the cost is falling on the NCP (SP). **Rohit Pawar** resigned as the party's working president and state general secretary on Wednesday, writing to state president Shashikant Shinde that the party's stand was "inconsistent with democracy and the constitution". Several other office-bearers have also quit. We have checked [Kapil Sibal's claim](/elections/sibal-26-disputed-mps-delimitation-bill-defeated-claim/) that the bill would have failed without 26 disputed MPs; the count says it would still have passed.
 

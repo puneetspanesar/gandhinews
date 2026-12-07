@@ -68,6 +68,8 @@ verification:
     - "Spelling: the order spells the place both 'Thirupparankundram' and 'Thiruparankundram'; the copy keeps our earlier spelling."
 ---
 
+**Update, December 7:** Prime Minister Modi [visited Thiruparankundram on December 6](/politics/modi-madurai-thanks-dmk-permanent-solution-thiruparankundram-lamp/) and promised every effort for a permanent resolution.
+
 The Karthigai lamp was lit at the Deepathoon on Thiruparankundram hill in Madurai on Saturday evening, four days late and under the guard of the Central Reserve Police Force. It was lit because the Supreme Court, finding that its earlier order had been **"wilfully disobeyed"**, took the running of the temple away from its trustees on Friday and ordered it done.
 
 The order of November 27, by a bench of Justices Aravind Kumar and Vipul M. Pancholi, suspends the Board of Trustees of the Arulmigu Subramaniaswamy Temple, appoints two retired judges to run it, moves the security of the temple and the whole hill from the Tamil Nadu police to the CRPF, and calls the state's senior officers to the court in person.
@@ -102,4 +104,4 @@ The state's lawyers argued that there was no wilful disobedience. The Collector'
 
 ## What next
 
-The order says it creates no rights for either side, and the underlying questions of custom, title and access are still to be decided. The case returns on **December 15, 2026 at 2 pm**, when the court will decide whether to start contempt proceedings.
+The order says it creates no rights for either side, and the underlying questions of custom, title and access are still to be decided. The case returns on **December 15, 2026, at 2 pm**, when the court will decide whether to start contempt proceedings.

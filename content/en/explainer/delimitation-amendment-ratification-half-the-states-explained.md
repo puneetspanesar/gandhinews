@@ -5,11 +5,11 @@ type: explainer
 section: elections
 format_label: "Explained / Delimitation"
 topics: [delimitation, parliament]
-title: "Delimitation amendment: 13 states line up to ratify it from December 7. Why 14 assemblies must say yes before it is law"
-standfirst: "The Constitution (132nd Amendment) Bill changes how states are represented in Parliament and how the President is elected. Parliament finished with it on December 3, when the Rajya Sabha passed it by 177 votes to 65. Under Article 368, it now goes to the states: at least half of them must pass a resolution before it can go to the President. Bihar and Chhattisgarh have called their assemblies for December 7, and 11 other states are reported to be preparing sessions, most of them by December 11."
+title: "Delimitation amendment: states start voting on it today, December 7. Why 14 assemblies must say yes before it is law"
+standfirst: "The Constitution (132nd Amendment) Bill changes how states are represented in Parliament and how the President is elected. Parliament finished with it on December 3, when the Rajya Sabha passed it by 177 votes to 65. Under Article 368, it now goes to the states: at least half of them must pass a resolution before it can go to the President. Bihar, Assam, Andhra Pradesh and Manipur have called their assemblies for December 7, and at least ten more states are reported to be lined up, most of them by December 11."
 published: 2026-12-03T07:10:00+05:30
-updated: 2026-12-05T13:40:00+05:30
-shortAnswer: "Not yet. Ratification is under way: Bihar and Chhattisgarh meet on December 7, and 13 states in all are reported to be preparing. Because the bill changes Articles 54 and 55 on the President's election and the number of seats each state gets in the Lok Sabha, Article 368 requires it to be ratified by the legislatures of at least half the states, which today means 14 of 28, before it is sent to the President. The Constitution sets no deadline; when the GST amendment went through the same step in 2016, 17 states ratified it within a month."
+updated: 2026-12-07T07:05:00+05:30
+shortAnswer: "Not yet. Ratification is under way: Bihar, Assam, Andhra Pradesh and Manipur meet on December 7, and more than 14 states in all are reported to be preparing. Because the bill changes Articles 54 and 55 on the President's election and the number of seats each state gets in the Lok Sabha, Article 368 requires it to be ratified by the legislatures of at least half the states, which today means 14 of 28, before it is sent to the President. The Constitution sets no deadline; when the GST amendment went through the same step in 2016, 17 states ratified it within a month."
 hero:
   need: "A state legislative assembly chamber in session"
   suggested_source: "state legislative assembly India"
@@ -47,6 +47,21 @@ sources:
     date: 2026-12-04
     url: "https://hindi.theprint.in/india/chhattisgarh-special-assembly-session-on-december-7-8-to-approve-the-constitution-132nd-amendment-bill-2026/1068470/"
     primary: false
+  - title: "Chhattisgarh Assembly session advanced to Dec 8 for quota bill"
+    publisher: "NationPress"
+    date: 2026-12-06
+    url: "https://www.nationpress.com/national/chhattisgarh-house-to-ratify-quota-bill-on-dec-9"
+    primary: false
+  - title: "Delimitation bills: NDA states line up ratification sessions as Winter Session set for December 21"
+    publisher: "Deccan Herald"
+    date: 2026-12-05
+    url: "https://www.deccanherald.com/india/nda-states-hold-special-session-to-ratify-delimitation-bills-4243521"
+    primary: false
+  - title: "Women's reservation Bill: Bihar, Manipur among states to hold special Assembly sittings"
+    publisher: "The Federal"
+    date: 2026-12-06
+    url: "https://thefederal.com/category/news/womens-reservation-bill-bihar-manipur-among-states-to-hold-special-assembly-sittings-265169"
+    primary: false
   - title: "GST gets President's approval"
     publisher: "Business Standard"
     date: 2016-09-08
@@ -66,7 +81,8 @@ verification:
     - "GST precedent: Business Standard, September 8, 2016: 'as many as 17 states, BJP-ruled Assam being the first, ratified the bill' before assent on September 8, 2016."
     - "The 21 figure is a May 2026 report counting states and Union territories together; it gives no list, so the copy attributes it and does not give our own count of NDA-governed states."
     - "December 5 update: the state schedule rests on reports, attributed in the copy. Bihar, December 7: CM Samrat Choudhary's post of December 5 as reported by Awaz The Voice and Prabhat Khabar (this supersedes the IANS report of December 4, which gave no Bihar date). Chhattisgarh, December 7 and 8: CM Vishnu Deo Sai to reporters on December 4, quoted by Bhasha. All other states and dates from the IANS report of December 4; Odisha's December 10 also in an ANI headline of December 5. Gandhi News could not find the assemblies' own summons notices online in this run, so the copy says the dates are reported and that some are tentative."
-    - "13 states named in the reports; 14 needed. Gandhi News arithmetic."
+    - "December 7 update: Chhattisgarh's changed dates (session from December 8, resolution December 9) from its Assembly Secretariat's notification as reported by NationPress, and The Federal; one report still gives December 8 and an earlier one December 7. Manipur, Assam, Andhra Pradesh, Bihar, Rajasthan, Meghalaya, Odisha, Gujarat and Goa: Deccan Herald and The Federal agree. Sikkim's December 11 is from one report. Whether Madhya Pradesh takes up the resolution on the first day of its session is not confirmed. Maharashtra's winter session also opens on December 7; no report read says it will take up the resolution, so it is not counted."
+    - "16 states named: Bihar, Assam, Andhra Pradesh, Manipur, Madhya Pradesh, Chhattisgarh, Rajasthan, Meghalaya, Odisha, Gujarat, Goa, Sikkim, Uttar Pradesh (13 by December 11), Arunachal Pradesh, Tripura, Nagaland; 14 needed. Gandhi News count."
     - "The Constitution does not say what majority a ratifying resolution needs or set a time limit; the copy says only that."
 ---
 
@@ -74,15 +90,17 @@ The Rajya Sabha passed the Constitution (132nd Amendment) Bill on Thursday by 17
 
 ## Which states have called their assemblies?
 
-**Bihar and Chhattisgarh go first, on Monday, December 7.** Bihar's Chief Minister Samrat Choudhary announced on December 5 a one-day special sitting "to ratify the 132nd Constitutional Amendment Bill", calling it a "historic step towards empowering women". Chhattisgarh's Chief Minister Vishnu Deo Sai told reporters on December 4 that the assembly would meet on December 7 and 8 to approve it.
+**Bihar, Assam, Andhra Pradesh and Manipur go first, on Monday, December 7.** Bihar's Chief Minister Samrat Choudhary announced on December 5 a one-day special sitting "to ratify the 132nd Constitutional Amendment Bill", calling it a "historic step towards empowering women". He has said Bihar will be the first state to ratify. Assam brought its winter session forward from December 14, and Manipur's Governor Ajay Kumar Bhalla has summoned its assembly.
 
-Reports on December 4 listed more states preparing to take it up. Some dates are tentative, and the assemblies' own notices were not yet public when this was updated:
+Chhattisgarh, which had announced a special sitting for December 7 and 8, has changed its plan. Its Assembly Secretariat has moved the winter session up to December 8, and the resolution is listed for December 9.
+
+These are the sittings reported up to the morning of December 7. Some dates are tentative:
 
 ```facts
-{"title":"Reported ratification sittings","items":[{"value":"December 7","label":"Bihar, Chhattisgarh (to December 8), Madhya Pradesh, Andhra Pradesh, Assam; Arunachal Pradesh possibly","source":"Chief ministers; reports"},{"value":"December 9","label":"Rajasthan, Meghalaya; Manipur likely","source":"Reports"},{"value":"December 10","label":"Odisha, Gujarat","source":"Reports"},{"value":"December 11","label":"Uttar Pradesh, likely","source":"Reports"},{"value":"No date","label":"Tripura","source":"Reports"}]}
+{"title":"Reported ratification sittings","items":[{"value":"December 7","label":"Bihar, Assam, Andhra Pradesh, Manipur; Madhya Pradesh's winter session is also due to open","source":"Chief ministers; reports"},{"value":"December 9","label":"Chhattisgarh, Rajasthan, Meghalaya","source":"Reports"},{"value":"December 10","label":"Odisha, Gujarat","source":"Reports"},{"value":"December 11","label":"Goa, Sikkim; Uttar Pradesh's winter session is also due to open","source":"Reports"},{"value":"No firm date","label":"Arunachal Pradesh, Tripura, Nagaland","source":"Reports"}]}
 ```
 
-That is **13 states, one short of the 14** the Constitution asks for, so at least one more legislature has to follow before the bill can go to the President. Madhya Pradesh's Chief Minister Mohan Yadav said his state would try to be the first to ratify. Only the amendment needs the states: the two companion laws passed with it, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, are ordinary bills and do not need the states.
+That is **16 states, two more than the 14** the Constitution asks for, if all of them vote as planned, with 13 of them reported to be meeting by December 11. The bill could reach the President before Parliament's winter session opens on December 21. Madhya Pradesh's Chief Minister Mohan Yadav said his state would try to be the first to ratify. Only the amendment needs the states: the two companion laws passed with it, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, are ordinary bills and do not need the states.
 
 ## What does the Constitution say?
 

@@ -1,0 +1,29 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-07T06:43:17+05:30",
+ "end": "2026-12-07T07:02:57+05:30",
+ "summary": "1 lead news (Modi in Madurai), 1 fact check (41 to 39 seats), 1 news (Kirti Azad disqualification); ratification explainer and CEC law report updated; two corrections",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "modi-madurai-thanks-dmk-permanent-solution-thiruparankundram-lamp",
+   "why": "Two problems. (1) The direct quote 'I assure the people of Tamil Nadu that we will make every possible effort for a permanent resolution of the issue' was not found as a quote in any source the piece lists: one report has 'every possible effort for a permanent resolution of the issue' as its own paraphrase, another paraphrases too. The same words are in quote marks in a key point, in English and Hindi. (2) The lead cut-out has bits of the wall art left in it: a grey and blue branch beside Stalin's head and another behind Modi's ear, plainly visible on the desktop and mobile homepage.",
+   "done": "Promise now reported without quote marks (en, hi); cut-out switched off, full photograph used."
+  },
+  {
+   "id": "modi-congress-cut-tamil-nadu-lok-sabha-seats-41-to-39-claim",
+   "why": "The main picture is an extreme close-up of Modi with the top of his head cut off by the frame. The published 1280 file itself is cropped this way, not just the review sheet.",
+   "done": "Replaced with a portrait already checked, whole head in frame."
+  },
+  {
+   "id": "trinamool-kirti-azad-disqualification-petition-speaker-supreme-court-december-14",
+   "why": "The piece says the 20 petitions were filed on June 19 (key point and fact box, where the source given is 'Trinamool; Bar and Bench'). That listed report says June 18, and none of the other listed reports checked gives June 19. The June 19 date comes from reports listed only in the November 29 story.",
+   "done": "Copy now says \"in June\" (en, hi); conflict noted in verification."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

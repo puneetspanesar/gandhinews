@@ -8,6 +8,7 @@ topics: [election-commission, supreme-court]
 title: "Supreme Court sets up a five-judge bench on the law that lets the government pick Election Commissioners; hearing on December 8"
 standfirst: "Justice M.M. Sundresh will head the Constitution Bench that decides whether Parliament could drop the Chief Justice from the panel that selects the Chief Election Commissioner. The case was sent up on September 23 by two judges who disagreed on whether it needed a larger bench at all."
 published: 2026-12-05T06:50:00+05:30
+updated: 2026-12-07T07:05:00+05:30
 location: New Delhi
 keyPoints:
   - "A **five-judge Constitution Bench** of Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya will hear the challenge from **December 8, 2026**."
@@ -46,15 +47,23 @@ sources:
     date: 2026-12-04
     url: "https://lawchakra.in/supreme-court/cec-law-bias-plea-reference/"
     primary: false
+  - title: "Mamata Banerjee Moves Supreme Court To Intervene In Challenge To Election Commissioners Appointment Act"
+    publisher: "LiveLaw"
+    date: 2026-12-06
+    url: "https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385"
+    primary: false
 verification:
   status: approved
   notes:
-    - "The September 23, 2026 judgment was opened and read in this run on the Supreme Court's website: Justice Datta's paragraphs 86, 88D and 89, Justice Sharma's paragraphs 8, 19 and 20, and the joint order's paragraphs 3 and 5 are quoted from it."
+    - "December 7 update: Mamata Banerjee's application is as reported by LiveLaw and PTI; the application itself was not available. The weekday of the hearing was corrected from Monday to Tuesday."
+    - "The September 23, 2026, judgment was opened and read in this run on the Supreme Court's website: Justice Datta's paragraphs 86, 88D and 89, Justice Sharma's paragraphs 8, 19 and 20, and the joint order's paragraphs 3 and 5 are quoted from it."
     - "The composition of the bench and the December 8 date rest on LiveLaw and LawChakra, which agree; the Supreme Court's own notice constituting the bench could not be found online in this run."
     - "The recall application, the allegation about Justice Sharma's son, the November 20 mention before the Chief Justice and the quo warranto petition are as reported by LawChakra and are attributed; the court has not ruled on any of them."
 ---
 
-The Supreme Court has **set up a five-judge Constitution Bench** to decide whether the 2023 law on appointing the Chief Election Commissioner and the Election Commissioners is valid. The bench, headed by **Justice M.M. Sundresh** with Justices Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya, will begin hearing the case on **Monday, December 8, 2026**, according to reports of the listing on December 4.
+**Update, December 7:** Trinamool Congress leader and former West Bengal Chief Minister **Mamata Banerjee has asked to be heard in the case**. Her application says the selection committee gives the executive a decisive role, which "undermines the institutional independence of the Election Commission of India", and that this matters more with delimitation ahead. The court has yet to say whether it will let her in. An earlier version of this report gave the wrong weekday for the hearing: December 8 is a Tuesday.
+
+The Supreme Court has **set up a five-judge Constitution Bench** to decide whether the 2023 law on appointing the Chief Election Commissioner and the Election Commissioners is valid. The bench, headed by **Justice M.M. Sundresh** with Justices Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya, will begin hearing the case on **Tuesday, December 8, 2026**, according to reports of the listing on December 4.
 
 The lead case is Jaya Thakur v. Union of India, filed in January 2024, with five connected petitions. Chief Justice Surya Kant stepped away from it in March because the petitioners' main complaint is that the law removed the Chief Justice from the selection committee.
 

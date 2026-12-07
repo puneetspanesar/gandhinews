@@ -70,6 +70,8 @@ verification:
     - "Background (20 of the 29 Trinamool MPs elected in 2024; separate seating from July; replies due October 20) from our October explainers and their sources."
 ---
 
+**Update, December 7:** Trinamool has [asked the Speaker to disqualify Kirti Azad](/politics/trinamool-kirti-azad-disqualification-petition-speaker-supreme-court-december-14/) over his vote on December 1, the next step after the dispute described below.
+
 The Trinamool Congress has made a last attempt to take **20 votes out of the delimitation count** before the Lok Sabha takes up the bill on Monday. In a letter to Speaker Om Birla this weekend, Abhishek Banerjee, the party's leader in the Lok Sabha, asked that the 20 MPs who broke away in June "should not be permitted to participate in the voting during the Special Session".
 
 The 20 are the larger part of the 29 Trinamool MPs elected in 2024. In June they announced a merger with the Nationalist Citizens Party of India (NCPI) and moved towards the BJP-led alliance. Since July they have sat separately in the House. With the Constitution (132nd Amendment) Bill needing two-thirds of members present and voting, the government side is **counting on their support**.
