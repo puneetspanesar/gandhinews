@@ -9,6 +9,7 @@ topics: [supreme-court]
 title: "बिलकिस बानो ने सुप्रीम कोर्ट से कहा, ज़मानत पाए दो दोषियों की अपील में मुझे भी सुना जाए"
 standfirst: "28 अक्टूबर के जिस आदेश ने बिपिनचंद जोशी और प्रदीप मोढिया की उम्रकैद की सज़ा निलंबित की, उसमें उनके वकीलों और केंद्र के वकील को सुना गया, पर बिलकिस बानो को नहीं। अब वे पक्षकार बनना चाहती हैं और अपील के कागज़ात मांग रही हैं, जो उनके मुताबिक रजिस्ट्री ने देने से मना कर दिए।"
 published: 2026-12-05T06:55:00+05:30
+updated: 2026-12-07T13:25:00+05:30
 location: नई दिल्ली
 follows: supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts
 development: "On December 4 Bilkis Bano's applications to be impleaded in the two convicts' appeals and to be given the full case papers were reported filed in the Supreme Court, her first step towards seeking cancellation of their bail."
@@ -55,6 +56,8 @@ sources:
     url: "https://www.thenewsminute.com/news/bilkis-bano-moves-supreme-court-seeking-hearing-in-convicts-bail-appeals"
     primary: false
 ---
+
+**अपडेट, 7 दिसंबर:** सुप्रीम कोर्ट ने उनकी अर्ज़ी मंज़ूर करते हुए [उन्हें दोनों अपीलों में पक्षकार बना दिया](/hi/law/supreme-court-impleads-bilkis-bano-convicts-appeals-right-to-be-heard/) है। जस्टिस एम.एम. सुंदरेश ने कहा, "हर किसी को सुने जाने का हक़ है।"
 
 बिलकिस बानो फिर सुप्रीम कोर्ट पहुंची हैं। उन्होंने अदालत से कहा है कि 2002 में उन पर और उनके परिवार पर हुए हमले के जिन दो दोषियों की उम्रकैद अक्टूबर में निलंबित की गई, उनकी **अपीलों पर फ़ैसले से पहले उन्हें सुना जाए**। शुक्रवार, 4 दिसंबर को सामने आई उनकी अर्ज़ियों में मांग है कि उन्हें अपीलों में प्रतिवादी बनाया जाए और मामले के पूरे कागज़ात दिए जाएं।
 

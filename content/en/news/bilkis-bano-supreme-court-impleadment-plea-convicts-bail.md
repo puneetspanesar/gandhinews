@@ -8,12 +8,13 @@ topics: [supreme-court]
 title: "Bilkis Bano asks the Supreme Court to hear her in the appeals of two convicts it released on bail"
 standfirst: "The October 28 order that suspended the life sentences of Bipinchand Joshi and Pradip Modhiya heard their lawyers and the Centre's, but not her. She now wants to be made a party and to get the appeal papers, which she says the Registry has refused to give her."
 published: 2026-12-05T06:55:00+05:30
+updated: 2026-12-07T13:25:00+05:30
 location: New Delhi
 follows: supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts
 development: "On December 4 Bilkis Bano's applications to be impleaded in the two convicts' appeals and to be given the full case papers were reported filed in the Supreme Court, her first step towards seeking cancellation of their bail."
 keyPoints:
   - "Bilkis Bano has filed applications to be **made a respondent** in the appeals of Bipinchand Joshi and Pradip Modhiya, two of the 11 men convicted for the 2002 attack on her and her family."
-  - "The Supreme Court's **October 28, 2026 order** suspended their life sentences after hearing their senior counsel and the Additional Solicitor General; it does not record any notice to her."
+  - "The Supreme Court's **October 28, 2026, order** suspended their life sentences after hearing their senior counsel and the Additional Solicitor General; it does not record any notice to her."
   - "She says the Registry told her lawyers on November 25 and 26 that **the appeal papers would not be given** unless she first applied to be impleaded."
   - "Without the papers, she says, she **cannot ask the court to recall or cancel the bail**; no date has been reported for hearing her applications."
 hero:
@@ -61,13 +62,15 @@ verification:
     - "The order records the High Court as Bombay; the convictions were by a special court in Mumbai after the trial was moved out of Gujarat."
 ---
 
+**Update, December 7:** the Supreme Court has [allowed her application and made her a party](/law/supreme-court-impleads-bilkis-bano-convicts-appeals-right-to-be-heard/) to the two appeals. "Everyone has the right to be heard," Justice M.M. Sundresh said.
+
 Bilkis Bano has gone back to the Supreme Court, asking it to **hear her before deciding the appeals** of two of the men convicted for the 2002 attack on her and her family, whose life sentences the court suspended in October. Her applications, reported on Friday, December 4, ask that she be made a respondent in the appeals and that she be given the full set of case papers.
 
 The two convicts are **Bipinchand Kanaiyalal Joshi, known as Lala Doctor, and Pradip Ramanlal Modhiya**. Both are among the 11 men sentenced to life imprisonment by a special court in Mumbai in 2008, a verdict the Bombay High Court upheld on May 4, 2017.
 
 ## What the October order says
 
-A bench of **Justices M.M. Sundresh and Prasanna B. Varale** granted leave to appeal on October 28, 2026 and ordered: "we suspend the sentence and grant bail to the appellants on such terms and conditions as may be imposed by the concerned Trial Court." The appeals are to be listed "for hearing in its due course".
+A bench of **Justices M.M. Sundresh and Prasanna B. Varale** granted leave to appeal on October 28, 2026, and ordered: "we suspend the sentence and grant bail to the appellants on such terms and conditions as may be imposed by the concerned Trial Court." The appeals are to be listed "for hearing in its due course".
 
 The court gave its reasons: the two had been in prison for **more than seventeen years**, one of them was not named in the first information report and was implicated nearly three years after the crime, one is severely handicapped, and "there are issues to be decided in the appeal, both on fact and law". It heard the convicts' senior counsel and the Additional Solicitor General, who **opposed the plea**. Two weeks earlier, on October 14, the same bench had allowed the papers to be served on the CBI's standing counsel. Neither order records any notice to Bilkis Bano.
 

@@ -1,13 +1,11 @@
 {
   "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
-  "lead": "modi-madurai-thanks-dmk-permanent-solution-thiruparankundram-lamp",
+  "lead": "states-begin-ratifying-132nd-amendment-six-assemblies-december-7",
   "top": [
+    "supreme-court-impleads-bilkis-bano-convicts-appeals-right-to-be-heard",
+    "supreme-court-dayanidhi-maran-court-witnesses-bsnl-cbi-telephone-exchange",
+    "modi-madurai-thanks-dmk-permanent-solution-thiruparankundram-lamp",
     "ladakh-hill-council-results-congress-largest-party-eight-councils",
-    "modi-canada-visit-toronto-ottawa-december-11-12-cepa",
-    "supreme-court-constitution-bench-cec-appointment-law-december-8",
-    "delimitation-amendment-ratification-half-the-states-explained",
-    "trinamool-kirti-azad-disqualification-petition-speaker-supreme-court-december-14",
-    "modi-congress-cut-tamil-nadu-lok-sabha-seats-41-to-39-claim",
-    "rjd-expel-misa-bharti-three-mps-delimitation-vote"
+    "trinamool-kirti-azad-disqualification-petition-speaker-supreme-court-december-14"
   ]
 }
