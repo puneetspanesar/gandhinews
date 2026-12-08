@@ -8,7 +8,7 @@ topics: [delimitation, parliament]
 title: "Delimitation amendment: five assemblies have ratified it. Why 14 states must say yes before it is law"
 standfirst: "The Constitution (132nd Amendment) Bill changes how states are represented in Parliament and how the President is elected. Parliament finished with it on December 3, when the Rajya Sabha passed it by 177 votes to 65. Under Article 368, it now goes to the states: at least half of them must pass a resolution before it can go to the President. Bihar, Andhra Pradesh, Madhya Pradesh, Assam, Manipur and Maharashtra moved ratification resolutions on December 7, and more states are reported to be lined up, most of them by December 11."
 published: 2026-12-03T07:10:00+05:30
-updated: 2026-12-07T18:03:32+05:30
+updated: 2026-12-08T07:06:13+05:30
 shortAnswer: "Not yet. Ratification is under way: five state assemblies passed resolutions on December 7, and more than 14 states in all are reported to be preparing. Because the bill changes Articles 54 and 55 on the President's election and the number of seats each state gets in the Lok Sabha, Article 368 requires it to be ratified by the legislatures of at least half the states, which today means 14 of 28, before it is sent to the President. The Constitution sets no deadline; when the GST amendment went through the same step in 2016, 17 states ratified it within a month."
 hero:
   need: "A state legislative assembly chamber in session"
@@ -72,6 +72,11 @@ sources:
     date: 2026-05-05
     url: "https://newsable.asianetnews.com/india/bjps-big-leap-explained-how-nda-expanded-to-21-states-rewriting-indias-political-map-articleshow-sgi1h7u"
     primary: false
+  - title: "Assembly Sessions LIVE: Four States Ratify Constitution Amendment Bill; Delhi To Convene Session On Dec 11"
+    publisher: "ETV Bharat"
+    date: 2026-12-07
+    url: "https://www.etvbharat.com/en/bharat/live-blog--special-assembly-session-live-updates-december-7-bihar-assam-andhra-pradesh-chhattisgarh-constitution-amendment-bill-womens-reservation-nda-states-non-nda-states-enn26120702044"
+    primary: false
 verification:
   status: approved
   notes:
@@ -85,6 +90,8 @@ verification:
     - "16 states named: Bihar, Assam, Andhra Pradesh, Manipur, Madhya Pradesh, Chhattisgarh, Rajasthan, Meghalaya, Odisha, Gujarat, Goa, Sikkim, Uttar Pradesh (13 by December 11), Arunachal Pradesh, Tripura, Nagaland; 14 needed. Gandhi News count."
     - "The Constitution does not say what majority a ratifying resolution needs or set a time limit; the copy says only that."
 ---
+
+**Update, December 8, 7 am:** West Bengal may take up the resolution on **December 10**. It is not on the list below, and neither is Maharashtra, which has tabled its resolution; with both, 18 states are reported to be taking it up. Delhi's assembly has been called for December 11, but Delhi is a Union territory and is not one of the 28 states.
 
 **Update, December 7, 6 pm:** the assemblies of Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh have [passed the ratification resolution](/elections/five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split/). Maharashtra has tabled it. No vote had been reported in Bihar's second House, the Legislative Council.
 

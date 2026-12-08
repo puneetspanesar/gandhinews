@@ -9,6 +9,7 @@ topics: [delimitation, parliament, elections-2027]
 title: "एक दिन में पांच विधानसभाओं ने परिसीमन संशोधन का अनुसमर्थन किया; विधेयक पर बिहार में कांग्रेस ने राजद से नाता तोड़ा"
 standfirst: "सोमवार को बिहार, असम, मध्य प्रदेश, मणिपुर और आंध्र प्रदेश ने प्रस्ताव पारित किया। राष्ट्रपति के पास जाने से पहले संशोधन को 28 में से 14 राज्यों की मंज़ूरी चाहिए। कुछ घंटे बाद बिहार कांग्रेस अध्यक्ष ने कहा कि राजद से गठबंधन खत्म है, क्योंकि राजद के तीन सांसदों ने दिल्ली में विधेयक के पक्ष में वोट दिया था।"
 published: 2026-12-07T18:09:55+05:30
+updated: 2026-12-08T07:06:13+05:30
 location: नई दिल्ली
 follows: states-begin-ratifying-132nd-amendment-six-assemblies-december-7
 development: "7 दिसंबर को बिहार, असम, मध्य प्रदेश, मणिपुर और आंध्र प्रदेश की विधानसभाओं ने अनुसमर्थन का प्रस्ताव पारित किया, और बिहार कांग्रेस ने राजद से गठबंधन खत्म होने की घोषणा की।"
@@ -28,7 +29,7 @@ upcoming:
   date: 2026-12-09
   en: "Chhattisgarh, Rajasthan and Meghalaya are reported to take up the delimitation amendment's ratification"
   hi: "छत्तीसगढ़, राजस्थान और मेघालय में परिसीमन संशोधन के अनुसमर्थन का प्रस्ताव आने की खबर है"
-related: [delimitation-amendment-ratification-half-the-states-explained, states-begin-ratifying-132nd-amendment-six-assemblies-december-7, delimitation-bill-2026-seats-by-state-50-per-cent-explained, rjd-expel-misa-bharti-three-mps-delimitation-vote]
+related: [supreme-court-notice-quo-warranto-gyanesh-kumar-election-commissioners-six-names, delimitation-amendment-ratification-half-the-states-explained, states-begin-ratifying-132nd-amendment-six-assemblies-december-7, delimitation-bill-2026-seats-by-state-50-per-cent-explained, rjd-expel-misa-bharti-three-mps-delimitation-vote]
 seo:
   title: "परिसीमन संशोधन: 5 विधानसभाओं की मंज़ूरी, 14 राज्य चाहिए"
   description: "7 दिसंबर 2026 को बिहार, असम, मध्य प्रदेश, मणिपुर और आंध्र प्रदेश ने 132वें संशोधन का अनुसमर्थन किया। अब क्या बाकी है और कांग्रेस ने राजद का साथ क्यों छोड़ा।"
@@ -83,11 +84,23 @@ sources:
     date: 2026-12-07
     url: "https://www.theweek.in/news/india/2026/12/07/congress-severs-ties-with-rjd-in-bihar-after-delimitation-betrayal.html"
     primary: false
+  - title: "Assembly Sessions LIVE: Four States Ratify Constitution Amendment Bill; Delhi To Convene Session On Dec 11"
+    publisher: "ETV Bharat"
+    date: 2026-12-07
+    url: "https://www.etvbharat.com/en/bharat/live-blog--special-assembly-session-live-updates-december-7-bihar-assam-andhra-pradesh-chhattisgarh-constitution-amendment-bill-womens-reservation-nda-states-non-nda-states-enn26120702044"
+    primary: false
+  - title: "NCP (SP) supports resolution to ratify 132nd Constitutional Amendment in Maharashtra assembly"
+    publisher: "PTI via ThePrint"
+    date: 2026-12-07
+    url: "https://theprint.in/india/ncp-sp-supports-resolution-to-ratify-132nd-constitutional-amendment-in-maharashtra-assembly/3120081/"
+    primary: false
 verification:
   status: approved
   notes:
     - "Hindi version of the English piece; same sources and notes."
 ---
+
+**अपडेट, 8 दिसंबर, सुबह:** शरद पवार की एनसीपी (एसपी) ने, जिसके महाराष्ट्र में 10 विधायक हैं, सोमवार को विधानसभा में **प्रस्ताव का समर्थन किया**। विधायक जितेंद्र आव्हाड ने कहा कि यह समर्थन "राष्ट्रहित" में है। सुबह 7 बजे तक महाराष्ट्र में मतदान की कोई खबर नहीं थी। पश्चिम बंगाल 10 दिसंबर को अनुसमर्थन का प्रस्ताव ला सकता है। दिल्ली विधानसभा 11 दिसंबर को बुलाई गई है, लेकिन दिल्ली केंद्र शासित प्रदेश है और गिनती के 28 राज्यों में नहीं आती। पटना में राज्य सरकार ने लालू प्रसाद और राबड़ी देवी की [Z+ सुरक्षा बहाल](/hi/states/lalu-prasad-rabri-devi-z-plus-security-restored-bihar-order/) कर दी है।
 
 सोमवार को पांच राज्यों की विधानसभाओं ने **परिसीमन संशोधन के अनुसमर्थन के प्रस्ताव पारित किए**। संविधान ने जो चरण राज्यों पर छोड़ा है, उसमें ये पहले वोट हैं। बिहार, असम, मध्य प्रदेश, मणिपुर और आंध्र प्रदेश में भाजपा या उसके सहयोगियों की सरकार है। राष्ट्रपति के पास भेजे जाने से पहले संविधान (132वां संशोधन) विधेयक को 28 में से 14 राज्य विधानमंडलों की मंज़ूरी चाहिए।
 

@@ -4918,5 +4918,65 @@
   "alt": "Bihar Chief Minister Samrat Choudhary (file photo)",
   "alt_hi": "बिहार के मुख्यमंत्री सम्राट चौधरी (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Samrat_Chaudhary_giving_speech_in_2026.jpg"
+ },
+ "venugopal-shortest-winter-session-parliament-history-claim": {
+  "id": "o-venugopal-shortest-winter-session-parliament-history-claim",
+  "src": "/photos/o-venugopal-shortest-winter-session-parliament-history-claim-1280.jpg",
+  "src800": "/photos/o-venugopal-shortest-winter-session-parliament-history-claim-640.jpg",
+  "width": 1280,
+  "height": 995,
+  "srcWidth": 2200,
+  "credit": "Photo: Ministry of Power / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "K.C. Venugopal, now Congress general secretary, at a 2011 conference (file photo)",
+  "alt_hi": "के.सी. वेणुगोपाल, अब कांग्रेस महासचिव, 2011 के एक सम्मेलन में (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:K.C._Venugopal_addressing_at_the_Round_Table_Conference_on_%E2%80%9CPromoting_Investment_Opportunity_in_Power_Sector_in_South_Asia_Leveraging_Cross_Border_Power_Trading%E2%80%9D,_in_New_Delhi_on_April_27,_2011.jpg",
+  "cut": {
+   "src": "/photos/cut-o-venugopal-shortest-winter-session-parliament-history-claim-1280.webp",
+   "src800": "/photos/cut-o-venugopal-shortest-winter-session-parliament-history-claim-640.webp",
+   "width": 760,
+   "height": 927
+  }
+ },
+ "telangana-global-summit-1-35-lakh-crore-adani-2025-mous-progress": {
+  "id": "o-telangana-global-summit-1-35-lakh-crore-adani-2025-mous-progress",
+  "src": "/photos/o-telangana-global-summit-1-35-lakh-crore-adani-2025-mous-progress-1280.jpg",
+  "src800": "/photos/o-telangana-global-summit-1-35-lakh-crore-adani-2025-mous-progress-640.jpg",
+  "width": 1280,
+  "height": 852,
+  "srcWidth": 943,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Revanth Reddy (file photo)",
+  "alt_hi": "रेवंत रेड्डी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Telangana_CM_Revanth_Reddy.png",
+  "cut": false
+ },
+ "lalu-prasad-rabri-devi-z-plus-security-restored-bihar-order": {
+  "id": "o-lalu-prasad-rabri-devi-z-plus-security-restored-bihar-order",
+  "src": "/photos/o-lalu-prasad-rabri-devi-z-plus-security-restored-bihar-order-1280.jpg",
+  "src800": "/photos/o-lalu-prasad-rabri-devi-z-plus-security-restored-bihar-order-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 948,
+  "credit": "Photo: Smapk / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "RJD president Lalu Prasad (file photo)",
+  "alt_hi": "राजद अध्यक्ष लालू प्रसाद (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Lalu_P._Yadav.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-lalu-prasad-rabri-devi-z-plus-security-restored-bihar-order-1280.jpg",
+   "src800": "/photos/t-lalu-prasad-rabri-devi-z-plus-security-restored-bihar-order-640.jpg",
+   "cutout": true,
+   "with": [
+    "delimitation-amendment-ratification-half-the-states-explained",
+    "ladakh-hill-council-results-congress-largest-party-eight-councils",
+    "rajya-sabha-weight-joint-sitting-president-election-850-lok-sabha-explained"
+   ],
+   "kind": "photo",
+   "subj": "fbf1f0f0f0f1f0e0",
+   "credit": "Photos: Smapk / Wikimedia Commons; Itcell.bla / Wikimedia Commons; Election Commission of India / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons"
+  }
  }
 }

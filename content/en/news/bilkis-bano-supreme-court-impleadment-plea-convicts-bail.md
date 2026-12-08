@@ -29,6 +29,10 @@ infographic:
   headline: "Two sides heard, one chair empty"
   dek: "Who the Supreme Court heard before suspending two convicts' life sentences on October 28, 2026"
   source: "Supreme Court orders of October 14 and October 28, 2026, SLP (Crl) 5265-5266/2026"
+upcoming:
+  date: 2026-12-07
+  en: "Supreme Court hears Bilkis Bano's request to be made a party"
+  hi: "पक्षकार बनाने की बिलकिस बानो की मांग पर सुप्रीम कोर्ट में सुनवाई"
 related: [supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts, suspension-of-sentence-explained-tejpal-supreme-court]
 seo:
   title: "Bilkis Bano asks Supreme Court to hear her on convicts' bail"

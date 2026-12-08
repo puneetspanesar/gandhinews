@@ -30,6 +30,10 @@ infographic:
   headline: "दो पक्ष सुने गए, एक कुर्सी खाली"
   dek: "28 अक्टूबर 2026 को दो दोषियों की उम्रकैद निलंबित करने से पहले सुप्रीम कोर्ट ने किसे सुना"
   source: "सुप्रीम कोर्ट के 14 और 28 अक्टूबर 2026 के आदेश, एसएलपी (क्रि.) 5265-5266/2026"
+upcoming:
+  date: 2026-12-07
+  en: "Supreme Court hears Bilkis Bano's request to be made a party"
+  hi: "पक्षकार बनाने की बिलकिस बानो की मांग पर सुप्रीम कोर्ट में सुनवाई"
 related: [supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts, suspension-of-sentence-explained-tejpal-supreme-court]
 seo:
   title: "दोषियों की ज़मानत पर बिलकिस बानो सुप्रीम कोर्ट पहुंचीं"

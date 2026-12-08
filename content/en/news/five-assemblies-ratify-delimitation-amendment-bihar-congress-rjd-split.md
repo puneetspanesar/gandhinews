@@ -8,6 +8,7 @@ topics: [delimitation, parliament, elections-2027]
 title: "Five state assemblies ratify the delimitation amendment in a day; Congress breaks with the RJD in Bihar over the bill"
 standfirst: "Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh passed the resolution on Monday. The amendment needs 14 of the 28 states before it can go to the President. Hours later the Bihar Congress chief said the party's alliance with the RJD was over, because three RJD MPs had voted for the bill in Delhi."
 published: 2026-12-07T18:09:55+05:30
+updated: 2026-12-08T07:06:13+05:30
 location: New Delhi
 follows: states-begin-ratifying-132nd-amendment-six-assemblies-december-7
 development: "On December 7 the assemblies of Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh passed the ratification resolution, and the Bihar Congress announced the end of its alliance with the RJD."
@@ -27,7 +28,7 @@ upcoming:
   date: 2026-12-09
   en: "Chhattisgarh, Rajasthan and Meghalaya are reported to take up the delimitation amendment's ratification"
   hi: "छत्तीसगढ़, राजस्थान और मेघालय में परिसीमन संशोधन के अनुसमर्थन का प्रस्ताव आने की खबर है"
-related: [delimitation-amendment-ratification-half-the-states-explained, states-begin-ratifying-132nd-amendment-six-assemblies-december-7, delimitation-bill-2026-seats-by-state-50-per-cent-explained, rjd-expel-misa-bharti-three-mps-delimitation-vote]
+related: [supreme-court-notice-quo-warranto-gyanesh-kumar-election-commissioners-six-names, delimitation-amendment-ratification-half-the-states-explained, states-begin-ratifying-132nd-amendment-six-assemblies-december-7, delimitation-bill-2026-seats-by-state-50-per-cent-explained, rjd-expel-misa-bharti-three-mps-delimitation-vote]
 seo:
   title: "Five assemblies ratify delimitation amendment; 14 needed"
   description: "Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh assemblies ratified the 132nd Amendment on December 7, 2026. What is left, and why Congress left the RJD."
@@ -82,6 +83,16 @@ sources:
     date: 2026-12-07
     url: "https://www.theweek.in/news/india/2026/12/07/congress-severs-ties-with-rjd-in-bihar-after-delimitation-betrayal.html"
     primary: false
+  - title: "Assembly Sessions LIVE: Four States Ratify Constitution Amendment Bill; Delhi To Convene Session On Dec 11"
+    publisher: "ETV Bharat"
+    date: 2026-12-07
+    url: "https://www.etvbharat.com/en/bharat/live-blog--special-assembly-session-live-updates-december-7-bihar-assam-andhra-pradesh-chhattisgarh-constitution-amendment-bill-womens-reservation-nda-states-non-nda-states-enn26120702044"
+    primary: false
+  - title: "NCP (SP) supports resolution to ratify 132nd Constitutional Amendment in Maharashtra assembly"
+    publisher: "PTI via ThePrint"
+    date: 2026-12-07
+    url: "https://theprint.in/india/ncp-sp-supports-resolution-to-ratify-132nd-constitutional-amendment-in-maharashtra-assembly/3120081/"
+    primary: false
 verification:
   status: approved
   notes:
@@ -92,6 +103,8 @@ verification:
     - "Goa: one report of December 7 says the resolution has moved to a December 16 session; others still list December 11. Chhattisgarh's December 9 is from the Assembly Secretariat's notification as reported, noted in our explainer."
     - "The end of the Congress and RJD alliance in Bihar rests on state Congress president Rajesh Ram's statement on December 7. No report read said the national leadership had announced it; the copy attributes it to him."
 ---
+
+**Update, December 8, morning:** Sharad Pawar's **NCP (SP), which has 10 MLAs in Maharashtra, backed the resolution** in the assembly on Monday. Its MLA Jitendra Awhad said the support was in the "national interest". No report read by 7 am said Maharashtra had voted. West Bengal may take up ratification on December 10. Delhi's assembly has been called for December 11, but Delhi is a Union territory and is not one of the 28 states in the count. In Patna, the state government has [restored Z+ security](/states/lalu-prasad-rabri-devi-z-plus-security-restored-bihar-order/) to Lalu Prasad and Rabri Devi.
 
 Five state assemblies **passed resolutions ratifying the delimitation amendment** on Monday, the first votes in the stage the Constitution leaves to the states. Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh, all governed by the BJP or its allies, approved the Constitution (132nd Amendment) Bill. It needs 14 of the 28 state legislatures before it can be sent to the President.
 
