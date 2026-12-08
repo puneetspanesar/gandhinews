@@ -4991,7 +4991,16 @@
   "alt": "J.P. Nadda taking charge as Union Health Minister in New Delhi, June 2024 (file photo)",
   "alt_hi": "जून 2024 में नई दिल्ली में केंद्रीय स्वास्थ्य मंत्री का कार्यभार संभालते जेपी नड्डा (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:J_P_Nadda_assuming_charge_as_the_Union_Minister_of_Health_and_Family_Welfare.jpg",
-  "cut": false
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-telangana-nipah-jagtial-centre-outbreak-team-mobile-lab-todd-1280.jpg",
+   "src800": "/photos/t-telangana-nipah-jagtial-centre-outbreak-team-mobile-lab-todd-640.jpg",
+   "cutout": false,
+   "with": [],
+   "kind": "photo",
+   "subj": "3838301c36fefefc",
+   "credit": "Photo: Ministry of Health and Family Welfare / Wikimedia Commons"
+  }
  },
  "modi-four-nation-tour-prague-g20-miami-brussels-eu-trade-deal": {
   "id": "o-modi-four-nation-tour-prague-g20-miami-brussels-eu-trade-deal",
@@ -5005,7 +5014,16 @@
   "alt": "Narendra Modi (file photo)",
   "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi.jpg",
-  "cut": false
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-modi-four-nation-tour-prague-g20-miami-brussels-eu-trade-dea-1280.jpg",
+   "src800": "/photos/t-modi-four-nation-tour-prague-g20-miami-brussels-eu-trade-dea-640.jpg",
+   "cutout": true,
+   "with": [],
+   "kind": "portrait",
+   "subj": "ffe7c3c3e7e7d181",
+   "credit": "Photo: Government of India / Wikimedia Commons"
+  }
  },
  "thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission": {
   "id": "o-thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission",
@@ -5033,6 +5051,15 @@
   "alt": "The Farakka Barrage in West Bengal, seen from the road that crosses it (file photo)",
   "alt_hi": "पश्चिम बंगाल का फरक्का बैराज, उस पर से गुज़रने वाली सड़क से (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Highway_on_Farakka_Barrage,_a_barrage_in_Farakka,_West_Bengal_08.jpg",
-  "cut": false
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-ganga-water-treaty-expires-december-12-india-bangladesh-expl-1280.jpg",
+   "src800": "/photos/t-ganga-water-treaty-expires-december-12-india-bangladesh-expl-640.jpg",
+   "cutout": false,
+   "with": [],
+   "kind": "photo",
+   "subj": "fffc3efd00180000",
+   "credit": "Photo: Pinakpani / Wikimedia Commons"
+  }
  }
 }
