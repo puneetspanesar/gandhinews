@@ -1,0 +1,19 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-08T12:43:02+05:30",
+ "end": "2026-12-08T13:27:56+05:30",
+ "summary": "midday edition: Nipah in Telangana leads, Modi's four-nation tour, Thiruparankundram dargah Urs plea, Ganga treaty explainer",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "telangana-nipah-jagtial-centre-outbreak-team-mobile-lab-toddy-halted",
+   "why": "The death toll is out of date and the headline is now wrong. A Jagtial District Medical and Health Department bulletin dated December 8, carried by Deccan Chronicle at 11:55 am, before our 12:55 pm publish time, gives four deaths: two confirmed as Nipah and two not confirmed. It also gives 428 contacts traced, 427 people in home isolation (the report also calls these 427 'suspected cases'), 43 under observation in isolation centres and 13 tests done as of December 7. The piece still says 'Collector reports two deaths, lab confirmation awaited' (December 7) in the headline, key point 4, second paragraph and facts box, and its notes say The South First's two confirmed deaths are unsupported. It also leaves out Deccan Chronicle's 12:16 am report that two of the dead, one each from Karimnagar and Jagtial, tested positive and their samples were sent again for reconfirmation.",
+   "done": "Toll rebuilt on the December 8 district bulletin in both languages with the editor's headline; conflict with Reuters and the Collector kept; both reports opened by the run. Homepage lead headline corrected by the same change. Not re-read by an editor."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

@@ -68,6 +68,8 @@ verification:
     - "Spelling: the order spells the place both 'Thirupparankundram' and 'Thiruparankundram'; the copy keeps our earlier spelling."
 ---
 
+**Update, December 8:** the dargah on the hill has [asked the Supreme Court to let it hold its Urs](/law/thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission/) from December 10, saying the CRPF is blocking its preparations.
+
 **Update, December 7:** Prime Minister Modi [visited Thiruparankundram on December 6](/politics/modi-madurai-thanks-dmk-permanent-solution-thiruparankundram-lamp/) and promised every effort for a permanent resolution.
 
 The Karthigai lamp was lit at the Deepathoon on Thiruparankundram hill in Madurai on Saturday evening, four days late and under the guard of the Central Reserve Police Force. It was lit because the Supreme Court, finding that its earlier order had been **"wilfully disobeyed"**, took the running of the temple away from its trustees on Friday and ordered it done.

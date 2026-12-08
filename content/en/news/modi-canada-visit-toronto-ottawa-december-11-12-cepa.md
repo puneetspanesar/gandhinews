@@ -68,6 +68,8 @@ verification:
     - "The three closed services chapters and the potash language are from ThePrint (November 13, government sources), attributed as reported."
 ---
 
+**Update, December 8:** India has now published [the full programme of the tour](/world/modi-four-nation-tour-prague-g20-miami-brussels-eu-trade-deal/), which also takes in Prague, the G20 summit in Miami and Brussels.
+
 Prime Minister Narendra Modi will spend **December 11 in Toronto and December 12 in Ottawa**, Canada's Prime Minister's Office said in a release on Friday, setting out the itinerary of the first bilateral visit by an Indian Prime Minister to Canada since 2015. The release says Mr Modi and Prime Minister Mark Carney will **work to finalise the Comprehensive Economic Partnership Agreement (CEPA)** that the two governments began negotiating in March.
 
 ## What Canada's release says
