@@ -8,6 +8,7 @@ topics: [elections-2027]
 title: "Akali Dal and BJP: why a reunion could reshape Punjab's 2027 election"
 standfirst: "Allies for nearly 24 years, the two parties split over the farm laws in 2020 and were routed separately in 2022. In the 2024 Lok Sabha vote they polled more together than any other party. Where the talks stand, and what the numbers say."
 published: 2026-11-10T12:18:00+05:30
+updated: 2026-12-08T18:12:00+05:30
 shortAnswer: "The Shiromani Akali Dal and the BJP fought Punjab elections together from 1997 to 2017 and left each other in September 2020 over the Centre's three farm laws. Separately, they won 3 and 2 of Punjab's 117 seats in 2022. In the 2024 Lok Sabha election, though, the BJP's 18.56% and the Akali Dal's 13.41% added up to 31.97%, more than the Congress (26.31%) or AAP (26.03%). As of November 10, 2026, neither party has announced an alliance, but reports in late October said talks were in their final stages, with the BJP seeking far more than the 23 seats it used to contest."
 hero:
   need: "Akali Dal president Sukhbir Singh Badal and Union Home Minister Amit Shah, the two sides of the alliance talks"
@@ -76,6 +77,9 @@ verification:
     - "2024 combined votes about 43.25 lakh against Congress about 35.60 lakh and AAP about 35.22 lakh from Outlook (October 29, 2026)."
     - "No alliance had been announced at the time of writing."
 ---
+
+**Update, December 8:** the two parties revived their alliance on November 24 and held their [first joint rally, with Modi, in Moga](/politics/modi-moga-rally-akali-dal-bjp-drug-free-punjab-guarantee/) on December 8. The explainer below was written on November 10, before the announcement.
+
 
 **The biggest unanswered question in Punjab's 2027 election is whether the Akali Dal and the BJP will fight it together.** For nearly 24 years they were partners, with the Akali Dal as the senior ally. They split in September 2020, and by the 2022 assembly election both had been reduced to a handful of seats. Now, with the vote due by March 2027, both parties are signalling that a reunion is possible, and neither has ruled it out.
 

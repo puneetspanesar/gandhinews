@@ -5,28 +5,38 @@ type: news
 section: elections
 format_label: "Elections / Election Commission"
 topics: [election-commission, supreme-court]
-title: "Five-judge Supreme Court bench begins hearing the challenge to the law that lets the government pick Election Commissioners"
+title: "Five-judge Supreme Court bench will hear the challenge to the Election Commissioners law from January 19, and closes the plea to undo the reference"
 standfirst: "Justice M.M. Sundresh heads the Constitution Bench that decides whether Parliament could drop the Chief Justice from the panel that selects the Chief Election Commissioner. The case was sent up on September 23 by two judges who disagreed on whether it needed a larger bench at all."
 published: 2026-12-05T06:50:00+05:30
-updated: 2026-12-08T13:10:09+05:30
+updated: 2026-12-08T18:12:00+05:30
 location: New Delhi
 keyPoints:
-  - "A **five-judge Constitution Bench** of Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya began hearing the challenge on **December 8, 2026**."
+  - "A **five-judge Constitution Bench** of Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya took up the challenge on December 8, 2026, and fixed the main hearing for **January 19 to 21, 2027**."
   - "The petitions, led by Jaya Thakur v. Union of India, question the 2023 law that **replaced the Chief Justice with a Union minister** on the selection committee, giving the government two of its three seats."
   - "On September 23, Justice Dipankar Datta **rejected the Centre's request for a larger bench**, while Justice Satish Chandra Sharma held that Article 145(3) required one; together they sent the papers to the Chief Justice."
-  - "The law has not been stayed. The bench may first have to deal with a **plea to recall the September 23 reference**, which alleges bias over Justice Sharma's son's work for the Election Commission."
+  - "The law has not been stayed. The bench **closed the plea to recall the September 23 reference**, which alleged bias over Justice Sharma's son's work for the Election Commission."
 hero:
   need: "The Supreme Court of India, which has set up the bench"
   suggested_source: "Supreme Court of India"
   subjects: ["Supreme Court of India"]
   alt: "The Supreme Court of India, New Delhi (file photo)"
   overlay:
-    value: "5 judges, December 8"
+    value: "5 judges, January 19"
 related: [how-chief-election-commissioner-is-appointed-removed, special-session-of-parliament-explained-shah-offer-cec-removal, election-commission-should-publish-its-dissent]
 seo:
-  title: "Supreme Court forms 5-judge bench on CEC appointment law"
-  description: "A Constitution Bench led by Justice M.M. Sundresh began hearing the challenge to the 2023 Election Commissioners appointment law on December 8, 2026. What is at stake."
+  title: "CEC appointment law: 5-judge bench to hear it January 19"
+  description: "A Constitution Bench led by Justice M.M. Sundresh will hear the challenge to the 2023 Election Commissioners appointment law from January 19, 2027. What is at stake."
 sources:
+  - title: "Supreme Court 5-Judge Bench To Hear CEC Act Challenge In January, Closes Application Seeking Recall Of Reference Order"
+    publisher: "LiveLaw"
+    date: 2026-12-08
+    url: "https://www.livelaw.in/top-stories/supreme-court-5-judge-bench-to-hear-cec-act-challenge-in-january-closes-application-seeking-recall-of-reference-order-561626"
+    primary: false
+  - title: "Supreme Court 5-Judge Bench To Hear CEC Act Challenge In January, Rejects Applications Seeking Recall Of Split Verdict"
+    publisher: "Verdictum"
+    date: 2026-12-08
+    url: "https://www.verdictum.in/supreme-court/5-judge-bench-hear-cec-act-challenge-january-rejects-applications-seeking-recall-split-verdict-1627310"
+    primary: false
   - title: "Dr. Jaya Thakur & Ors. v. Union of India & Anr., W.P.(C) No. 14 of 2024 and connected matters, judgment dated September 23, 2026 (2026 INSC 1040)"
     publisher: "Supreme Court of India"
     date: 2026-09-23
@@ -66,7 +76,7 @@ verification:
     - "The recall application, the allegation about Justice Sharma's son, the November 20 mention before the Chief Justice and the quo warranto petition are as reported by LawChakra and are attributed; the court has not ruled on any of them."
 ---
 
-**Update, December 8:** the Constitution Bench headed by Justice M.M. Sundresh **began hearing the case on Tuesday**. The report below was first published on December 5, before the hearing.
+**Update, December 8, evening:** the Constitution Bench headed by Justice M.M. Sundresh will hear the main case **from January 19 to 21, 2027**. On Tuesday it closed the application to recall the September 23 reference. "Justice Sharma's order has worked itself out. It's not a question about Justice Sharma," Justice Sundresh said. The Chief Justice had already set up the bench on the administrative side, and the judges made no finding on the allegation itself. Both sides have two weeks to file their compilations, with Pawan Reley and Sansriti Pathak as nodal counsel. The order was not on the court's website when we checked; this is from reports of the hearing. The law stays in force until the court rules. The report below was first published on December 5, before the hearing.
 
 **Update, December 7, evening:** the court has [issued notice on the separate petition](/elections/supreme-court-notice-quo-warranto-gyanesh-kumar-election-commissioners-six-names/) that seeks to unseat the Chief Election Commissioner and both Election Commissioners.
 

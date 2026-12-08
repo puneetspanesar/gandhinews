@@ -8,6 +8,7 @@ topics: [delimitation]
 title: "Bihar gives Lalu Prasad and Rabri Devi their Z+ security back on the day the Congress left the RJD; the order gives no reason"
 standfirst: "The Home Department's order of December 7 moves both former chief ministers from Z to Z+, on the advice of a committee that met the same day. The state had withdrawn the cover on June 4. Their daughter Rohini Acharya has asked why it was taken away at all."
 published: 2026-12-08T07:06:13+05:30
+updated: 2026-12-08T18:30:00+05:30
 location: Patna
 keyPoints:
   - "The Bihar Home Department **raised the security of Lalu Prasad and Rabri Devi from Z to Z+** in an order dated December 7, 2026."
@@ -26,6 +27,11 @@ seo:
   title: "Lalu Prasad, Rabri Devi get Z+ security back in Bihar"
   description: "Bihar's Home Department order of December 7, 2026, raises Lalu Prasad and Rabri Devi from Z to Z+ security, six months after it was withdrawn. What the order says."
 sources:
+  - title: "Amid RJD turmoil, why Lalu Prasad and Rabri Devi rejected Z-plus security cover"
+    publisher: "The Week"
+    date: 2026-12-08
+    url: "https://www.theweek.in/news/india/2026/12/08/lalu-prasad-rabri-devi-security-upgrade.html"
+    primary: false
   - title: "Order on categorised security for protected persons, letter no. G/VIP-01-01/2024-14638, December 7, 2026 (in Hindi; copy of the signed order)"
     publisher: "Home Department (Special Branch), Government of Bihar"
     date: 2026-12-07
@@ -64,6 +70,8 @@ verification:
     - "Reports differ on the size of Z+ cover: about 36 personnel in one, up to 55 in another. Both are given and attributed to reports."
     - "The state Congress's break with the RJD is as announced by its president Rajesh Ram on December 7, covered in our evening report."
 ---
+
+**Update, December 8, evening:** the RJD says Lalu Prasad and Rabri Devi **have turned down the upgrade**. "This has been rejected by them," the party said in a social media post. No reply from the state government was found.
 
 The Bihar government has **restored Z+ security to RJD president Lalu Prasad and his wife Rabri Devi**, both former chief ministers, six months after taking it away. The Home Department's order is dated Monday, December 7, the day the state assembly ratified the delimitation amendment and the Bihar Congress said its alliance with the RJD was over.
 

@@ -22,13 +22,13 @@
       "id": "ec-appointments-law",
       "case": "Jaya Thakur v. Union of India (challenge to the Chief Election Commissioner and Other Election Commissioners Act, 2023)",
       "issue": "Whether Sections 6 and 7 of the 2023 Act, which removed the Chief Justice of India from the panel that selects the CEC and Election Commissioners, compromise the Election Commission's independence.",
-      "bench_size": 2,
-      "bench": "Justices Dipankar Datta and S.C. Sharma (CJI Surya Kant recused on 20 Mar 2026)",
+      "bench_size": 5,
+      "bench": "Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya",
       "status": "referred_to_larger_bench",
       "status_text": "Referred to a Constitution Bench",
-      "last_date": "2026-09-23",
-      "last_event": "The two judges split on whether a larger bench was needed, then unanimously sent the papers to the CJI so a Constitution Bench can be constituted. Decision had been reserved on 30 Jul 2026.",
-      "next_step": "A five-judge Constitution Bench of Justices M.M. Sundresh, Manoj Misra, Prasanna B. Varale, Vijay Bishnoi and Devendra Kumar Upadhyaya has been constituted and will begin hearing the case on December 8, 2026 (LiveLaw, December 4, 2026). A plea to recall the September 23 reference is also pending. The Act has not been stayed. On December 7, 2026 the court issued notice on a separate petition to unseat the CEC and both Election Commissioners.",
+      "last_date": "2026-12-08",
+      "last_event": "The Constitution Bench closed the application to recall the September 23 reference and fixed the main hearing.",
+      "next_step": "Main hearing from January 19 to 21, 2027. Compilations are due within two weeks. The Act has not been stayed. The court issued notice on December 7, 2026 on a separate petition to unseat the CEC and both Election Commissioners.",
       "sources": [
         {
           "title": "SCO case page: Jaya Thakur v Union of India",
@@ -59,6 +59,12 @@
           "publisher": "LiveLaw",
           "date": "2026-12-04",
           "url": "https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278"
+        },
+        {
+          "title": "Supreme Court 5-Judge Bench To Hear CEC Act Challenge In January, Closes Application Seeking Recall Of Reference Order",
+          "publisher": "LiveLaw",
+          "date": "2026-12-08",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-5-judge-bench-to-hear-cec-act-challenge-in-january-closes-application-seeking-recall-of-reference-order-561626"
         }
       ],
       "notes": "27 Oct hearing rests on a single source (LawChakra); the 17 Nov listing should be checked on the Supreme Court cause list."

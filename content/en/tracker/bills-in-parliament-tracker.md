@@ -8,7 +8,7 @@ topics: [parliament]
 title: "Bills in Parliament: where 38 key Bills stand"
 standfirst: "From the FCRA amendment in committee to Keralam on the statute book, every major Bill of the 18th Lok Sabha we follow, stage by stage."
 published: 2026-10-11T09:00:00+05:30
-updated: 2026-12-07T18:03:32+05:30
+updated: 2026-12-08T18:12:00+05:30
 data: /content/data/bills.json
 hero:
   need: "Parliament House exterior, New Delhi"
@@ -46,7 +46,7 @@ Parliament passed 11 Bills in the Monsoon Session of 2026, most of them in minut
 
 It covers Bills introduced between December 2024 and August 2026: the 32 in our research base, plus the Union Territories Laws (Amendment) Bill, 2026 and the two One Nation One Election Bills, and since November 30 the Constitution (132nd Amendment) Bill, the revised delimitation and women's reservation amendment, which the Lok Sabha passed by 363 votes to 166 on December 1 and the Rajya Sabha passed by 177 to 65 on December 3, with the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill passed alongside it. They include the FCRA amendment and the Bill on removing ministers held in custody, both with joint committees; the Constitution amendment on delimitation, defeated in April; and laws passed this year, from the mines amendment to the renaming of Kerala as Keralam.
 
-Eight Bills are with committees, two have committee reports awaiting a vote, three have failed or been dropped, and 25 have passed both Houses. The three newest are the delimitation package passed on December 1 and 3. The Constitution (132nd Amendment) Bill also needs ratification by at least half the state legislatures, and [five assemblies ratified it](/elections/five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split/) on December 7.
+Eight Bills are with committees, two have committee reports awaiting a vote, three have failed or been dropped, and 25 have passed both Houses. The three newest are the delimitation package passed on December 1 and 3. The Constitution (132nd Amendment) Bill also needs ratification by at least half the state legislatures, and [five assemblies ratified it](/elections/five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split/) on December 7. [Maharashtra followed](/elections/maharashtra-assembly-sixth-state-ratify-132nd-amendment-nagpur/) on December 8.
 
 ## How to read it
 

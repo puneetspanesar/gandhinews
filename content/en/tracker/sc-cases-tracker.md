@@ -8,7 +8,7 @@ topics: [supreme-court, election-commission, electoral-rolls-sir]
 title: "Big Supreme Court cases: what is decided and what is pending"
 standfirst: "Eleven cases that shape elections, federalism, religion and Parliament's powers, with the bench, the last hearing and what comes next."
 published: 2026-10-11T09:00:00+05:30
-updated: 2026-12-07T18:03:32+05:30
+updated: 2026-12-08T18:12:00+05:30
 data: /content/data/sc-cases.json
 hero:
   need: "Supreme Court of India building, New Delhi"
@@ -50,7 +50,7 @@ verification:
 
 The Supreme Court under Chief Justice Surya Kant has a full docket of cases that bear on how India is governed. This tracker follows 11 of them.
 
-Some are settled. A nine-judge bench split 4-4-1 on what counts as an "industry" in August, a seven-judge bench closed the legislative privilege reference on October 6 without answering it, and the Court quashed FIRs against NEET protesters across the country. Others are waiting. The Sabarimala reference has been reserved since May 14. The challenge to the 2023 law on appointing Election Commissioners is headed to a Constitution Bench. And states have said they will challenge the new mines law that limits their power to tax minerals.
+Some are settled. A nine-judge bench split 4-4-1 on what counts as an "industry" in August, a seven-judge bench closed the legislative privilege reference on October 6 without answering it, and the Court quashed FIRs against NEET protesters across the country. Others are waiting. The Sabarimala reference has been reserved since May 14. A Constitution Bench will hear the challenge to the 2023 law on appointing Election Commissioners [from January 19, 2027](/elections/supreme-court-constitution-bench-cec-appointment-law-december-8/). And states have said they will challenge the new mines law that limits their power to tax minerals.
 
 ## How to read it
 

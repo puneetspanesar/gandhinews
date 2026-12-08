@@ -31,13 +31,13 @@
       "id": "ec-appointments-law",
       "case": "Jaya Thakur v. Union of India (challenge to the Chief Election Commissioner and Other Election Commissioners Act, 2023)",
       "issue": "क्या 2023 के अधिनियम की धारा 6 और 7, जिन्होंने सीईसी और चुनाव आयुक्तों को चुनने वाली समिति से भारत के मुख्य न्यायाधीश को हटा दिया, चुनाव आयोग की स्वतंत्रता से समझौता करती हैं।",
-      "bench_size": 2,
-      "bench": "जस्टिस दीपांकर दत्ता और एस.सी. शर्मा (मुख्य न्यायाधीश सूर्यकांत 20 मार्च 2026 को सुनवाई से अलग हुए)",
+      "bench_size": 5,
+      "bench": "जस्टिस एम.एम. सुंदरेश, मनोज मिश्रा, प्रसन्ना बी. वराले, विजय बिश्नोई और देवेंद्र कुमार उपाध्याय",
       "status": "referred_to_larger_bench",
       "status_text": "संविधान पीठ को भेजा गया",
-      "last_date": "2026-09-23",
-      "last_event": "दोनों जज इस पर बंट गए कि बड़ी पीठ की ज़रूरत है या नहीं, फिर सर्वसम्मति से कागज़ात मुख्य न्यायाधीश को भेजे ताकि संविधान पीठ गठित की जा सके। फैसला 30 जुलाई 2026 को सुरक्षित रखा गया था।",
-      "next_step": "जस्टिस एम.एम. सुंदरेश, मनोज मिश्रा, प्रसन्ना बी. वराले, विजय बिश्नोई और देवेंद्र कुमार उपाध्याय की पांच जजों की संविधान पीठ बन गई है, जो 8 दिसंबर 2026 से सुनवाई शुरू करेगी (लाइवलॉ, 4 दिसंबर 2026)। 23 सितंबर के रेफ़रेंस को वापस लेने की अर्ज़ी भी लंबित है। कानून पर रोक नहीं है। 7 दिसंबर 2026 को अदालत ने मुख्य चुनाव आयुक्त और दोनों चुनाव आयुक्तों को हटाने की अलग याचिका पर नोटिस जारी किया।",
+      "last_date": "2026-12-08",
+      "last_event": "संविधान पीठ ने 23 सितंबर का रेफ़रेंस वापस लेने की अर्ज़ी बंद की और मुख्य सुनवाई की तारीख तय की।",
+      "next_step": "मुख्य सुनवाई 19 से 21 जनवरी 2027। दो हफ़्ते में संकलन दाखिल होंगे। कानून पर रोक नहीं है। मुख्य चुनाव आयुक्त और दोनों चुनाव आयुक्तों को हटाने की अलग याचिका पर 7 दिसंबर 2026 को नोटिस जारी हुआ।",
       "sources": [
         {
           "title": "SCO case page: Jaya Thakur v Union of India",
@@ -68,6 +68,12 @@
           "publisher": "LiveLaw",
           "date": "2026-12-04",
           "url": "https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278"
+        },
+        {
+          "title": "Supreme Court 5-Judge Bench To Hear CEC Act Challenge In January, Closes Application Seeking Recall Of Reference Order",
+          "publisher": "LiveLaw",
+          "date": "2026-12-08",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-5-judge-bench-to-hear-cec-act-challenge-in-january-closes-application-seeking-recall-of-reference-order-561626"
         }
       ],
       "case_hi": "जया ठाकुर बनाम भारत संघ (मुख्य चुनाव आयुक्त और अन्य चुनाव आयुक्त अधिनियम, 2023 को चुनौती)",

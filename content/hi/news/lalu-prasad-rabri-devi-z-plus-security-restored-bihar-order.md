@@ -9,6 +9,7 @@ topics: [delimitation]
 title: "जिस दिन कांग्रेस ने राजद का साथ छोड़ा, उसी दिन बिहार सरकार ने लालू प्रसाद और राबड़ी देवी की Z+ सुरक्षा लौटाई; आदेश में वजह नहीं"
 standfirst: "गृह विभाग के 7 दिसंबर के आदेश में दोनों पूर्व मुख्यमंत्रियों की सुरक्षा Z से Z+ की गई है। सिफ़ारिश करने वाली समिति की बैठक भी उसी दिन हुई। सरकार ने यह सुरक्षा 4 जून को वापस ली थी। बेटी रोहिणी आचार्य ने पूछा है कि इसे हटाया ही क्यों गया था।"
 published: 2026-12-08T07:06:13+05:30
+updated: 2026-12-08T18:30:00+05:30
 location: पटना
 keyPoints:
   - "बिहार के गृह विभाग ने 7 दिसंबर 2026 के आदेश में **लालू प्रसाद और राबड़ी देवी की सुरक्षा Z से बढ़ाकर Z+** कर दी।"
@@ -27,6 +28,11 @@ seo:
   title: "लालू प्रसाद और राबड़ी देवी को फिर Z+ सुरक्षा"
   description: "बिहार गृह विभाग के 7 दिसंबर 2026 के आदेश से लालू प्रसाद और राबड़ी देवी की सुरक्षा Z से Z+ हुई। छह महीने पहले यह वापस ली गई थी। आदेश में क्या लिखा है।"
 sources:
+  - title: "Amid RJD turmoil, why Lalu Prasad and Rabri Devi rejected Z-plus security cover"
+    publisher: "The Week"
+    date: 2026-12-08
+    url: "https://www.theweek.in/news/india/2026/12/08/lalu-prasad-rabri-devi-security-upgrade.html"
+    primary: false
   - title: "Order on categorised security for protected persons, letter no. G/VIP-01-01/2024-14638, December 7, 2026 (in Hindi; copy of the signed order)"
     publisher: "Home Department (Special Branch), Government of Bihar"
     date: 2026-12-07
@@ -62,6 +68,8 @@ verification:
   notes:
     - "Hindi version of the English piece; same sources and notes. The order's own Hindi words are quoted from the letter."
 ---
+
+**अपडेट, 8 दिसंबर, शाम:** राजद का कहना है कि लालू प्रसाद और राबड़ी देवी ने **बढ़ी हुई सुरक्षा लेने से इनकार कर दिया है**। पार्टी ने सोशल मीडिया पर लिखा कि दोनों ने इसे अस्वीकार कर दिया है। राज्य सरकार का जवाब नहीं मिला।
 
 बिहार सरकार ने राजद अध्यक्ष लालू प्रसाद और उनकी पत्नी राबड़ी देवी की **Z+ सुरक्षा बहाल कर दी है**। दोनों पूर्व मुख्यमंत्री हैं और यह सुरक्षा छह महीने पहले वापस ली गई थी। गृह विभाग के आदेश पर सोमवार, 7 दिसंबर की तारीख है। उसी दिन विधानसभा ने परिसीमन संशोधन का अनुसमर्थन किया और बिहार कांग्रेस ने कहा कि राजद से उसका गठबंधन खत्म है।
 

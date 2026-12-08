@@ -1,0 +1,24 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-08T17:43:10+05:30",
+ "end": "2026-12-08T18:25:33+05:30",
+ "summary": "evening edition, December 8, 2026: Maharashtra ratifies (lead), Modi in Moga, stray dogs notices, SC and ST seats fact check",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "maharashtra-assembly-sixth-state-ratify-132nd-amendment-nagpur",
+   "why": "Two quotations do not match the listed sources. (1) The text puts \"a cover to redraw constituencies\" in quotation marks as Vijay Wadettiwar's words. The listed report (Free Press Journal) only paraphrases him; the phrase is the reporter's. (2) It quotes Fadnavis as saying the two parties had \"missed a historic opportunity\". 'Missed' is IANS's paraphrase; the direct quote in PTI is 'lost a historic opportunity'.",
+   "done": "Both quotations corrected in English; Wadettiwar line reworded in Hindi as the editor wrote it."
+  },
+  {
+   "id": "fadnavis-maharashtra-sc-st-seats-29-to-51-delimitation-2011-census-claim",
+   "why": "The headline starts 'Fadnavis says', but the main picture is now an empty view of the Vidhan Bhavan building in Nagpur. Rule 1: the person who spoke comes first. A usable photo of him exists in the library, so a calm building is a stand-in.",
+   "done": "Not given the portrait: it is the lead photo and the 48-hour rule bars reuse. Headline reworded in both languages so it is about the assembly seats, which the Vidhan Bhavan picture shows. Not re-read by an editor."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

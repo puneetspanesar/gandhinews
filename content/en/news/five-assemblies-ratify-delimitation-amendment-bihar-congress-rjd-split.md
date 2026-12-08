@@ -8,7 +8,7 @@ topics: [delimitation, parliament, elections-2027]
 title: "Five state assemblies ratify the delimitation amendment in a day; Congress breaks with the RJD in Bihar over the bill"
 standfirst: "Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh passed the resolution on Monday. The amendment needs 14 of the 28 states before it can go to the President. Hours later the Bihar Congress chief said the party's alliance with the RJD was over, because three RJD MPs had voted for the bill in Delhi."
 published: 2026-12-07T18:09:55+05:30
-updated: 2026-12-08T07:06:13+05:30
+updated: 2026-12-08T18:12:00+05:30
 location: New Delhi
 follows: states-begin-ratifying-132nd-amendment-six-assemblies-december-7
 development: "On December 7 the assemblies of Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh passed the ratification resolution, and the Bihar Congress announced the end of its alliance with the RJD."
@@ -103,6 +103,9 @@ verification:
     - "Goa: one report of December 7 says the resolution has moved to a December 16 session; others still list December 11. Chhattisgarh's December 9 is from the Assembly Secretariat's notification as reported, noted in our explainer."
     - "The end of the Congress and RJD alliance in Bihar rests on state Congress president Rajesh Ram's statement on December 7. No report read said the national leadership had announced it; the copy attributes it to him."
 ---
+
+**Update, December 8, 6 pm:** Maharashtra's assembly has [become the sixth to ratify](/elections/maharashtra-assembly-sixth-state-ratify-132nd-amendment-nagpur/). One report says Bihar's Legislative Council also approved the resolution on December 7.
+
 
 **Update, December 8, morning:** Sharad Pawar's **NCP (SP), which has 10 MLAs in Maharashtra, backed the resolution** in the assembly on Monday. Its MLA Jitendra Awhad said the support was in the "national interest". No report read by 7 am said Maharashtra had voted. West Bengal may take up ratification on December 10. Delhi's assembly has been called for December 11, but Delhi is a Union territory and is not one of the 28 states in the count. In Patna, the state government has [restored Z+ security](/states/lalu-prasad-rabri-devi-z-plus-security-restored-bihar-order/) to Lalu Prasad and Rabri Devi.
 
