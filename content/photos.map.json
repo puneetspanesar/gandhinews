@@ -5116,5 +5116,87 @@
   "alt_hi": "पुणे की एक सड़क पर आवारा कुत्ता (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Stray_dog_in_the_streets_of_Pune.jpg",
   "cut": false
+ },
+ "riyadh-kingdom-tower-houthi-attack-indian-embassy-27-lakh-indians": {
+  "id": "o-riyadh-kingdom-tower-houthi-attack-indian-embassy-27-lakh-indians",
+  "src": "/photos/o-riyadh-kingdom-tower-houthi-attack-indian-embassy-27-lakh-indians-1280.jpg",
+  "src800": "/photos/o-riyadh-kingdom-tower-houthi-attack-indian-embassy-27-lakh-indians-640.jpg",
+  "width": 1280,
+  "height": 850,
+  "srcWidth": 1600,
+  "credit": "Photo: Wajahat Mahmood from Perth, Australia / Wikimedia Commons",
+  "licence": "CC BY-SA 2.0",
+  "alt": "The Kingdom Centre tower in Riyadh before the attack (file photo)",
+  "alt_hi": "रियाद का किंगडम सेंटर टावर, हमले से पहले (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre,_Riyadh_(6129688934).jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-riyadh-kingdom-tower-houthi-attack-indian-embassy-27-lakh-in-1280.jpg",
+   "src800": "/photos/t-riyadh-kingdom-tower-houthi-attack-indian-embassy-27-lakh-in-640.jpg",
+   "cutout": false,
+   "with": [],
+   "kind": "photo",
+   "subj": "f8f8f8f0f0e42000",
+   "credit": "Photo: Wajahat Mahmood from Perth, Australia / Wikimedia Commons"
+  }
+ },
+ "supreme-court-banner-culture-up-caa-hoardings-2020-act-photographs": {
+  "id": "o-supreme-court-banner-culture-up-caa-hoardings-2020-act-photographs",
+  "src": "/photos/o-supreme-court-banner-culture-up-caa-hoardings-2020-act-photographs-1280.jpg",
+  "src800": "/photos/o-supreme-court-banner-culture-up-caa-hoardings-2020-act-photographs-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1280,
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Justice B.V. Nagarathna of the Supreme Court (file photo)",
+  "alt_hi": "सुप्रीम कोर्ट की जज जस्टिस बी.वी. नागरत्ना (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Justice_BV_Nagarathna.jpg",
+  "cut": {
+   "src": "/photos/cut-o-supreme-court-banner-culture-up-caa-hoardings-2020-act-photographs-1280.webp",
+   "src800": "/photos/cut-o-supreme-court-banner-culture-up-caa-hoardings-2020-act-photographs-640.webp",
+   "width": 911,
+   "height": 800
+  },
+  "treated": {
+   "src": "/photos/t-supreme-court-banner-culture-up-caa-hoardings-2020-act-photo-1280.jpg",
+   "src800": "/photos/t-supreme-court-banner-culture-up-caa-hoardings-2020-act-photo-640.jpg",
+   "cutout": true,
+   "with": [
+    "supreme-court-stray-dogs-indore-surat-show-cause-retired-judge-paralysed",
+    "allahabad-high-court-91-per-cent-reservation-up-medical-colleges-void",
+    "foreign-divorce-explained-bigamy-section-13-cpc-supreme-court"
+   ],
+   "kind": "photo",
+   "subj": "1f3f3e1c18080818",
+   "credit": "Photos: Supreme Court of India / Wikimedia Commons; AVasanth (WMF) / Wikimedia Commons; Vroomtrapit / Wikimedia Commons; Pinakpani / Wikimedia Commons"
+  }
+ },
+ "national-herald-trial-stay-lifted-swamy-withdraws-plea-sonia-rahul": {
+  "id": "o-national-herald-trial-stay-lifted-swamy-withdraws-plea-sonia-rahul",
+  "src": "/photos/o-national-herald-trial-stay-lifted-swamy-withdraws-plea-sonia-rahul-1280.jpg",
+  "src800": "/photos/o-national-herald-trial-stay-lifted-swamy-withdraws-plea-sonia-rahul-640.jpg",
+  "width": 1280,
+  "height": 852,
+  "srcWidth": 844,
+  "credit": "Photo: Ricardo Stuckert/PR / Wikimedia Commons",
+  "licence": "CC BY 3.0 br",
+  "alt": "Sonia Gandhi, one of the accused in the National Herald case (2007 file photo)",
+  "alt_hi": "नेशनल हेराल्ड मामले के आरोपियों में शामिल सोनिया गांधी (2007 की फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Gandhisonia05052007.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-national-herald-trial-stay-lifted-swamy-withdraws-plea-sonia-1280.jpg",
+   "src800": "/photos/t-national-herald-trial-stay-lifted-swamy-withdraws-plea-sonia-640.jpg",
+   "cutout": true,
+   "with": [
+    "ladakh-hill-council-results-congress-largest-party-eight-councils",
+    "special-session-of-parliament-explained-shah-offer-cec-removal",
+    "allahabad-high-court-91-per-cent-reservation-up-medical-colleges-void"
+   ],
+   "kind": "photo",
+   "subj": "64c4f4f0f8f0f0c8",
+   "credit": "Photos: Ricardo Stuckert/PR / Wikimedia Commons; Election Commission of India / Wikimedia Commons; Nikhilb239 / Wikimedia Commons; Vroomtrapit / Wikimedia Commons"
+  }
  }
 }
