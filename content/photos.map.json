@@ -5238,5 +5238,95 @@
    "subj": "f0c0003fff00c0ff",
    "credit": "Photos: Sumita Roy Dutta / Wikimedia Commons; AVasanth (WMF) / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Vroomtrapit / Wikimedia Commons"
   }
+ },
+ "cabinet-heritage-ppp-policy-500-ticketed-monuments-10000-crore": {
+  "id": "o-cabinet-heritage-ppp-policy-500-ticketed-monuments-10000-crore",
+  "src": "/photos/o-cabinet-heritage-ppp-policy-500-ticketed-monuments-10000-crore-1280.jpg",
+  "src800": "/photos/o-cabinet-heritage-ppp-policy-500-ticketed-monuments-10000-crore-640.jpg",
+  "width": 1280,
+  "height": 960,
+  "srcWidth": 4529,
+  "credit": "Photo: P. Madhusudan / Wikimedia Commons",
+  "licence": "CC0",
+  "alt": "The 12th-century Naganatha temple at Lakkundi, Karnataka (file photo)",
+  "alt_hi": "कर्नाटक के लक्कुंडी में 12वीं सदी का नागनाथ मंदिर (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:12th_century_Naganatha_temple,_Lakkundi,_Karnataka_India_-_2.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-cabinet-heritage-ppp-policy-500-ticketed-monuments-10000-cro-1280.jpg",
+   "src800": "/photos/t-cabinet-heritage-ppp-policy-500-ticketed-monuments-10000-cro-640.jpg",
+   "cutout": false,
+   "with": [],
+   "kind": "photo",
+   "subj": "ffff8300000001ff",
+   "credit": "Photo: P. Madhusudan / Wikimedia Commons"
+  }
+ },
+ "cabinet-sagarmala-2-8872-crore-ports-islands-reform-linked": {
+  "id": "o-cabinet-sagarmala-2-8872-crore-ports-islands-reform-linked",
+  "src": "/photos/o-cabinet-sagarmala-2-8872-crore-ports-islands-reform-linked-1280.jpg",
+  "src800": "/photos/o-cabinet-sagarmala-2-8872-crore-ports-islands-reform-linked-640.jpg",
+  "width": 1280,
+  "height": 572,
+  "srcWidth": 2080,
+  "credit": "Photo: Paradip Port Authority / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "A bulk carrier berthed at a coal terminal in Paradip Port, Odisha (file photo)",
+  "alt_hi": "ओडिशा के पारादीप बंदरगाह के कोयला टर्मिनल पर लगा एक बल्क कैरियर (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Cape_vessel_MV_Sealeader_II_berthed_at_Kalinga_International_Coal_Terminal_Paradip_(KICTP)_of_Paradip_Port_-_29_Feb_2024.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-cabinet-sagarmala-2-8872-crore-ports-islands-reform-linked-1280.jpg",
+   "src800": "/photos/t-cabinet-sagarmala-2-8872-crore-ports-islands-reform-linked-640.jpg",
+   "cutout": false,
+   "with": [],
+   "kind": "photo",
+   "subj": "9fff9f0703310303",
+   "credit": "Photo: Paradip Port Authority / Wikimedia Commons"
+  }
+ },
+ "supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26": {
+  "id": "s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26",
+  "src": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-en-3x2-1280.jpg",
+  "src800": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Vijaypur's seat goes to the runner-up",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: विजयपुर की सीट दूसरे नंबर वाले को",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-hi-3x2-1280.jpg",
+    "src800": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-en-t-1280.jpg",
+    "src800": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-hi-t-1280.jpg",
+    "src800": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-en-1280.jpg",
+    "src800": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-hi-1280.jpg",
+    "src800": "/photos/s-supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26-hi-640.jpg"
+   }
+  },
+  "ihash": "98a32e412526",
+  "nophoto": "no free photo of Ramniwas Rawat or Mukesh Malhotra; people library, quick_photo, finder e18 and e18b"
  }
 }

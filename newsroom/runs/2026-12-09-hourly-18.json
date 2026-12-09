@@ -1,0 +1,21 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-09T17:43:18+05:30",
+ "end": "2026-12-09T18:09:41+05:30",
+ "summary": "Evening edition: Vijaypur ruling, heritage PPP, Sagarmala 2.0",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26",
+   "kind": "facts",
+   "done": "Changed 'nondisclosure' to 'non-disclosure' inside the quote in the English file, as the editor quoted; Hindi unchanged.",
+   "why": "One word inside the closing quote of the Supreme Court judgment is altered. The story quotes 'also on the additional ground of nondisclosure of a convicted case'; para 47 of the judgment (gn-work/sci/malhotra.pdf, page 44 to 45) reads 'non-disclosure' (the hyphen falls at a line break in the PDF). Everything else checked against the judgment is exact: 'irrespective of the period of imprisonment or punishment', 'the vexing question', 'overarching influence on the voters enmasse', 'with all the respect at our command', 'has to be upheld', the Rs 7,000 fine, Karahal, 1968 Viswanatha Reddy, 1994 and 2020 benches, bench and author. Vote figures (1,00,469 minus 93,105 = 7,364) add up. Hindi matches the English in every figure and name.",
+   "fix": "EN body, second paragraph: change 'nondisclosure' to 'non-disclosure' inside the quote. Hindi needs no change. A one-word fix: make it and move this entry to 'fixed'."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
