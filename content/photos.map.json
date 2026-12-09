@@ -5037,7 +5037,20 @@
   "alt": "Thiruparankundram hill, Madurai (file photo)",
   "alt_hi": "मदुरै की थिरुपरनकुंद्रम पहाड़ी (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Thiruparankundram_Hill.jpg",
-  "cut": false
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-thiruparankundram-dargah-urs-plea-supreme-court-crpf-permiss-1280.jpg",
+   "src800": "/photos/t-thiruparankundram-dargah-urs-plea-supreme-court-crpf-permiss-640.jpg",
+   "cutout": false,
+   "with": [
+    "thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers",
+    "supreme-court-impleads-bilkis-bano-convicts-appeals-right-to-be-heard",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "ffffffff00000000",
+   "credit": "Photos: Prime Minister's Office / Wikimedia Commons; Mani chiral / Wikimedia Commons; Pinakpani / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
  },
  "ganga-water-treaty-expires-december-12-india-bangladesh-explained": {
   "id": "o-ganga-water-treaty-expires-december-12-india-bangladesh-explained",
