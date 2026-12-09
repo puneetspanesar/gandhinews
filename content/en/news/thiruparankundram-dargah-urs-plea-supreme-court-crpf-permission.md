@@ -5,35 +5,47 @@ type: news
 section: law
 format_label: "Law / Supreme Court"
 topics: [supreme-court]
-title: "Thiruparankundram dargah tells the Supreme Court it is being stopped from preparing for its Urs; the court's own order says its rites must not be obstructed"
-standfirst: "The festival starts on December 10 with a flag-hoisting that a Hindu organisation opposes. The dargah says the CRPF, put in charge of the hill by the court, sent it to the Archaeological Survey for permission to paint its own premises."
+title: "Supreme Court says the Thiruparankundram dargah can hold its Urs; where its flag goes up is the question it will decide on December 10"
+standfirst: "After hearing the dargah's plea on December 9, the judges asked the Archaeological Survey for the distances between the dargah, its flagpost and the Deepathoon. The Hindu petitioners said they do not oppose the Urs, only a flag hoisted outside the dargah."
 published: 2026-12-08T12:55:16+05:30
+updated: 2026-12-09T12:55:00+05:30
 location: New Delhi
 follows: thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers
 development: "On December 8 the Sikandar Badusha Dargah asked the Supreme Court to let it prepare for and hold its Urs from December 10, saying the CRPF is blocking the work; the court agreed to hear the plea this week."
 upcoming: {date: 2026-12-10, en: "Urs at the Thiruparankundram dargah due to begin with flag-hoisting", hi: "थिरुपरनकुंद्रम दरगाह का उर्स झंडा चढ़ाने के साथ शुरू होना है"}
 keyPoints:
-  - "The committee of the Sikandar Badusha Dargah asked the Supreme Court on December 8 to let it **hold its Urs from December 10 without hindrance**."
+  - "The judges told the dargah it **can conduct the Urs**; the dispute is over where the flag is hoisted, inside the dargah or at a tree about 100 feet away."
+  - "The committee of the Sikandar Badusha Dargah had asked the Supreme Court on December 8 to let it **hold its Urs from December 10 without hindrance**."
   - "It says the **CRPF stopped its workers from climbing the hill** and told it to get the Archaeological Survey of India's permission for painting and whitewashing."
   - "The court's November 27 order tells the CRPF to see that devotees of both shrines perform their rituals **\"without any obstruction whatsoever\"**."
-  - "Justices Aravind Kumar and Vipul M. Pancholi agreed to hear the plea this week. **Reports differ on the day**, December 9 or 10."
+  - "On December 9 Justices Aravind Kumar and Vipul M. Pancholi heard the plea, asked the ASI for **the distances between the dargah, the flagpost and the Deepathoon**, and said they would pass orders at 10:30 am on December 10."
 hero:
   need: "Thiruparankundram hill, Madurai, which holds the temple and the dargah"
   suggested_source: "Thiruparankundram"
   subjects: ["Thiruparankundram hill"]
   alt: "Thiruparankundram hill, Madurai (file photo)"
   overlay:
-    value: "Dargah's Urs plea"
+    value: "Orders on December 10"
 related: [thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers, modi-madurai-thanks-dmk-permanent-solution-thiruparankundram-lamp, supreme-court-stays-madras-hc-thiruparankundram-deepam-lamp]
 seo:
-  title: "Thiruparankundram dargah moves Supreme Court over Urs"
-  description: "The Sikandar Badusha Dargah says the CRPF is blocking preparations for its Urs from December 10, 2026. What the Supreme Court's November 27 order says about its rites."
+  title: "Thiruparankundram Urs: Supreme Court orders on December 10"
+  description: "The Supreme Court heard the Thiruparankundram dargah's Urs plea on December 9, 2026, and will rule on December 10 on where its flag may be hoisted. What its orders say."
 sources:
   - title: "Hindu Dharma Parishad v. Union of India and connected matters, W.P.(C) No. 1280/2025, record of proceedings, November 27, 2026"
     publisher: "Supreme Court of India (copy hosted by LiveLaw)"
     date: 2026-11-27
     url: "https://www.livelaw.in/pdf_upload/2026/11/27/705542025116076494order27-nov-2026-714740.pdf"
     primary: true
+  - title: "Thiruparankundram : Supreme Court To Pass Orders Tomorrow On Sikandar Dargah's Plea To Conduct Urs & Flag Hoisting"
+    publisher: "LiveLaw"
+    date: 2026-12-09
+    url: "https://www.livelaw.in/top-stories/thiruparankundram-supreme-court-to-pass-orders-tomorrow-on-sikandar-dargahs-plea-to-conduct-urs-flag-hoisting-561760"
+    primary: false
+  - title: "Supreme Court seeks info on distance between Thiruparankundram dargah flagpole and deepathoon: Here's why"
+    publisher: "Bar and Bench"
+    date: 2026-12-09
+    url: "https://www.barandbench.com/news/litigation/supreme-court-seeks-info-on-distance-between-thiruparankundram-dargah-flagpole-and-deepathoon-heres-why"
+    primary: false
   - title: "Thiruparankundram Sikandar Dargah Moves Supreme Court Seeking Directions To Hold 'Urs'"
     publisher: "LiveLaw"
     date: 2026-12-08
@@ -64,15 +76,24 @@ verification:
   notes:
     - "Primary: the November 27 order, opened again this run; paragraph 14(vi) of the November 20 order as reproduced in it, and paragraphs 20, 22, 23, 24 and 25, are quoted from it. LiveLaw's copy; the Supreme Court website's copy was not opened."
     - "The dargah's application is not public; its contents are from LiveLaw and Bar and Bench, which quotes it."
-    - "Hearing date conflict: LiveLaw, Bar and Bench and Verdictum say the plea is listed for December 9; PTI says the bench will hear it on Thursday, December 10. Both given in the copy."
+    - "Update December 9: the plea was heard on December 9 (the earlier date conflict is settled). The December 9 proceedings are from LiveLaw and Bar and Bench; the court's record of proceedings was not yet online."
+    - "Attribution conflict December 9: LiveLaw gives 'The attempt seems to be to have the flag hoisted outside the dargah and over the deepathoon' to Justice Kumar; Bar and Bench gives almost the same words to Guru Krishnakumar for a devotee. Not quoted. Bar and Bench quotes the bench as saying 'We will not permit any renovation or whitewashing'; LiveLaw says only renovation was refused and that Ahmadi sought whitewashing. Copy says renovation only."
     - "No public response from the CRPF, the ASI or the Tamil Nadu government to the allegations was found in this run."
 ---
 
-The dargah on Thiruparankundram hill in Madurai went to the Supreme Court on Tuesday, saying it is being **stopped from preparing for its annual Urs**, which begins on December 10. The bench that has been running the hill's affairs since last month agreed to hear the plea this week.
+The Supreme Court told the dargah on Thiruparankundram hill on Wednesday, December 9, that **it can hold its annual Urs**, and said the open question is where the festival's flag goes up. Justices Aravind Kumar and Vipul M. Pancholi will pass orders at **10:30 am on December 10**, the day the flag is due to be hoisted.
 
-Senior advocate Huzefa Ahmadi, for the managing committee of the Sikandar Badusha Dargah, told Justices Aravind Kumar and Vipul M. Pancholi: "Despite my lords' directions, they are not allowing the Urs that starts from December 10th. **We don't want any last-minute problem**."
+"One thing we make it clear: we will permit you to conduct Urs, but where is the flag hoisting is the issue," Justice Kumar said in court. The bench asked the Archaeological Survey of India, through the Solicitor General, for **three distances**: between the dargah and the flagpost, between the flagpost and the Deepathoon, and between the Deepathoon and the dargah. It declined requests to adjourn, and said there would be no renovation of the dargah this year.
 
-## What the dargah says
+## What each side said on December 9
+
+Huzefa Ahmadi, for the dargah, said the Urs has always begun with the flag-hoisting, that an earlier decree identifies the flagstaff, and that **the land belongs to the dargah**. Guru Krishna Kumar, for the Hindu Dharma Parishad, said his side has **no objection to the Urs itself**, only to a flag hoisted outside the dargah rather than on the flagstaff inside it, and pointed out that the dargah wrote to the CRPF and the ASI only on December 5. P. Valliappan, for another devotee, objected to the flag going up on a tree he called the temple's sacred tree. Justice Kumar remarked that a dargah's flag is normally in front of it or beside it, not some 100 feet away.
+
+## The plea, as filed on December 8
+
+The dargah went to the court on Tuesday, saying it was being **stopped from preparing for the Urs**. Senior advocate Huzefa Ahmadi told the bench: "Despite my lords' directions, they are not allowing the Urs that starts from December 10th. **We don't want any last-minute problem**."
+
+## What the dargah's application says
 
 The complaint is against the force the court itself put on the hill. On November 27 the judges took security away from the Tamil Nadu police, who had failed to carry out an order on lighting the Karthigai lamp, and gave it to the Central Reserve Police Force (CRPF).
 
@@ -101,11 +122,11 @@ The dargah says the hoisting has gone on for generations and that **a civil cour
 ## How it got here
 
 ```timeline
-{"title":"Thiruparankundram since November","items":[{"date":"Nov 20, 2026","text":"Supreme Court allows the Karthigai lamp at the Deepathoon as a one-time measure and protects the dargah's activities"},{"date":"Nov 24, 2026","text":"The lamp is lit at its customary place instead"},{"date":"Nov 27, 2026","text":"Court suspends the temple's trustees, appoints two receivers and gives the hill's security to the CRPF"},{"date":"Nov 28, 2026","text":"The lamp is lit at the Deepathoon"},{"date":"Dec 6, 2026","text":"Prime Minister Modi visits and promises efforts for a permanent solution"},{"date":"Dec 8, 2026","text":"The dargah goes to the court over its Urs"}]}
+{"title":"Thiruparankundram since November","items":[{"date":"Nov 20, 2026","text":"Supreme Court allows the Karthigai lamp at the Deepathoon as a one-time measure and protects the dargah's activities"},{"date":"Nov 24, 2026","text":"The lamp is lit at its customary place instead"},{"date":"Nov 27, 2026","text":"Court suspends the temple's trustees, appoints two receivers and gives the hill's security to the CRPF"},{"date":"Nov 28, 2026","text":"The lamp is lit at the Deepathoon"},{"date":"Dec 6, 2026","text":"Prime Minister Modi visits and promises efforts for a permanent solution"},{"date":"Dec 8, 2026","text":"The dargah goes to the court over its Urs"},{"date":"Dec 9, 2026","text":"Court hears the plea, says the Urs can go ahead and reserves orders on the flag for December 10"}]}
 ```
 
 The full account of the November orders is in [our earlier report](/law/thiruparankundram-deepathoon-lamp-lit-supreme-court-contempt-receivers/). The dargah's plea reminds the judges that its devotees complied when the lamp was lit on November 28, although it claims the land on which the pillar stands.
 
 ## What happens next
 
-Most reports of Tuesday's proceedings say the plea is listed for **Wednesday, December 9**; one says the judges will take it up on Thursday, December 10, the day the flag is due to go up. The main case returns on December 15, when Tamil Nadu officials and the suspended trustees must appear in person to answer the contempt notices.
+The bench rules on the flag at **10:30 am on Thursday, December 10**, once the ASI gives it the three distances. The main festival ceremony, Sandhanakoodu, is due on December 26. The main case returns on December 15, when Tamil Nadu officials and the suspended trustees must appear in person to answer the contempt notices.

@@ -5198,5 +5198,32 @@
    "subj": "64c4f4f0f8f0f0c8",
    "credit": "Photos: Ricardo Stuckert/PR / Wikimedia Commons; Election Commission of India / Wikimedia Commons; Nikhilb239 / Wikimedia Commons; Vroomtrapit / Wikimedia Commons"
   }
+ },
+ "supreme-court-rinku-dhugga-ias-reinstated-chargesheet-revived-thyagaraj-stadium": {
+  "id": "o-supreme-court-rinku-dhugga-ias-reinstated-chargesheet-revived-thyagaraj-stadium",
+  "src": "/photos/o-supreme-court-rinku-dhugga-ias-reinstated-chargesheet-revived-thyagaraj-stadium-1280.jpg",
+  "src800": "/photos/o-supreme-court-rinku-dhugga-ias-reinstated-chargesheet-revived-thyagaraj-stadium-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 5184,
+  "credit": "Photo: Sumita Roy Dutta / Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "alt": "Thyagaraj Sports Complex, New Delhi, with its running track (file photo)",
+  "alt_hi": "नई दिल्ली का त्यागराज स्पोर्ट्स कॉम्प्लेक्स और उसका रनिंग ट्रैक (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Thyagaraj_Sports_Complex_image_by_Sumita_Roy_Dutta_02.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-supreme-court-rinku-dhugga-ias-reinstated-chargesheet-revive-1280.jpg",
+   "src800": "/photos/t-supreme-court-rinku-dhugga-ias-reinstated-chargesheet-revive-640.jpg",
+   "cutout": false,
+   "with": [
+    "supreme-court-stray-dogs-indore-surat-show-cause-retired-judge-paralysed",
+    "supreme-court-contempt-notice-nedumpara-uploading-court-videos",
+    "allahabad-high-court-91-per-cent-reservation-up-medical-colleges-void"
+   ],
+   "kind": "photo",
+   "subj": "f0c0003fff00c0ff",
+   "credit": "Photos: Sumita Roy Dutta / Wikimedia Commons; AVasanth (WMF) / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Vroomtrapit / Wikimedia Commons"
+  }
  }
 }
