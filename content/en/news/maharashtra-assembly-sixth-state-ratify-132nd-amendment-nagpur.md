@@ -74,6 +74,8 @@ verification:
     - "288 plus 50 per cent is 432 and 48 plus 50 per cent is 72: Gandhi News arithmetic on the bill's formula."
 ---
 
+**Update, December 10:** Four more assemblies ratified on December 9, taking the count to 10. [Our latest report](/elections/ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout/).
+
 Maharashtra's assembly **ratified the delimitation amendment** by voice vote in Nagpur on Tuesday. It is the sixth assembly to back the Constitution (132nd Amendment) Bill, after [five passed it on Monday](/elections/five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split/). The bill needs the legislatures of 14 of the 28 states before it can go to the President.
 
 The official record has some catching up to do. The Rajya Sabha Secretariat has opened a page titled "Ratification of the Constitution (One Hundred and Thirty-second Amendment) Bill, 2026 by State Legislatures". On Tuesday evening it carried one line: "**There are no notifications yet**." The page does not say how long a state's resolution takes to appear, so the count of six rests on what happened in the assemblies, not on Parliament's list.

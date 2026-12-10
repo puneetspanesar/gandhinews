@@ -5341,5 +5341,24 @@
   "alt_hi": "नई दिल्ली में भारत का सुप्रीम कोर्ट (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
   "cut": false
+ },
+ "ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout": {
+  "id": "o-ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout",
+  "src": "/photos/o-ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout-1280.jpg",
+  "src800": "/photos/o-ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1599,
+  "credit": "Photo: Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Mizoram Chief Minister Lalduhoma (file photo)",
+  "alt_hi": "मिज़ोरम के मुख्यमंत्री लालदुहोमा (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Lalduhoma_at_Andhra_Pradesh.jpg",
+  "cut": {
+   "src": "/photos/cut-o-ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout-1280.webp",
+   "src800": "/photos/cut-o-ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout-640.webp",
+   "width": 644,
+   "height": 790
+  }
  }
 }

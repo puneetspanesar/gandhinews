@@ -1,0 +1,19 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-10T12:43:42+05:30",
+ "end": "2026-12-10T13:05:40+05:30",
+ "summary": "Midday edition: ten assemblies have ratified the delimitation amendment",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout",
+   "why": "The piece contradicts itself: the facts box labels Chhattisgarh's 51 to 36 as 'the only state so far to record a count' (Hindi: 'अब तक गिनती दर्ज करने वाला अकेला राज्य'), while the body says Mizoram's resolution 'passed with 23 votes, 21 from his Zoram People's Movement and two from the BJP', which is a recorded count. Everything else checks out: the Rajya Sabha Secretariat letter of December 3 (opened by the editor) matches every quote, the article list 54, 55, 81, 82, 170, 330, 332 and 334A, and the footnote on the 107th Amendment Act; follows/development is a real new development; picture of Lalduhoma is correct and the cut-out is clean.",
+   "done": "Facts-box label changed in both languages to 'the closest vote so far'."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
