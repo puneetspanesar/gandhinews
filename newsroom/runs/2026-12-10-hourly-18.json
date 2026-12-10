@@ -1,0 +1,24 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-10T17:43:08+05:30",
+ "end": "2026-12-10T18:06:18+05:30",
+ "summary": "Evening edition: Bengal Assembly backs Paschim Banga; Thiruparankundram flag order; Odisha makes 11",
+ "new": [],
+ "held": [],
+ "editor": "PASS",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout",
+   "why": "The headline (and the lead slot) is now about Odisha becoming the 11th state, but the main picture is still Mizoram Chief Minister Lalduhoma from the midday version. The picture does not show who the headline is about.",
+   "done": "Main picture swapped to Mohan Charan Majhi (people library), alt and hero fields and development updated in both languages."
+  },
+  {
+   "id": "thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission",
+   "why": "Spelling: the Hindi file spells the tree two ways (कल्लाती in the second paragraph, कल्लाथी under 'झंडे पर विवाद'); the English body spells the festival two ways (Santhanakoodu in key point 2 and 'The festivals go ahead', Sandhanakoodu in 'The dispute over the flag' and 'What happens next'). The `development:` field in both languages still describes the December 8 plea although the piece now leads with the December 10 order.",
+   "done": "One spelling per file (Sandhanakoodu; कल्लाती), development updated to the December 10 order in both languages."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

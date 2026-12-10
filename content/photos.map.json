@@ -5348,17 +5348,37 @@
   "src800": "/photos/o-ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout-640.jpg",
   "width": 1280,
   "height": 853,
-  "srcWidth": 1599,
-  "credit": "Photo: Wikimedia Commons",
+  "srcWidth": 1080,
+  "credit": "Photo: Odisha State Legislative Assembly / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "Mohan Charan Majhi (file photo)",
+  "alt_hi": "मोहन चरण माझी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Mohan_Charan_Majhi_(new_image).jpg",
+  "cut": false
+ },
+ "bengal-assembly-passes-paschim-banga-rename-resolution": {
+  "id": "o-bengal-assembly-passes-paschim-banga-rename-resolution",
+  "src": "/photos/o-bengal-assembly-passes-paschim-banga-rename-resolution-1280.jpg",
+  "src800": "/photos/o-bengal-assembly-passes-paschim-banga-rename-resolution-640.jpg",
+  "width": 1280,
+  "height": 852,
+  "srcWidth": 655,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
   "licence": "GODL-India",
-  "alt": "Mizoram Chief Minister Lalduhoma (file photo)",
-  "alt_hi": "मिज़ोरम के मुख्यमंत्री लालदुहोमा (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Lalduhoma_at_Andhra_Pradesh.jpg",
-  "cut": {
-   "src": "/photos/cut-o-ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout-1280.webp",
-   "src800": "/photos/cut-o-ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout-640.webp",
-   "width": 644,
-   "height": 790
+  "alt": "Suvendu Adhikari (file photo)",
+  "alt_hi": "सुवेंदु अधिकारी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Chief_Minister_of_West_Bengal,_Shri_Suvendu_Adhikari_(cropped).jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-bengal-assembly-passes-paschim-banga-rename-resolution-1280.jpg",
+   "src800": "/photos/t-bengal-assembly-passes-paschim-banga-rename-resolution-640.jpg",
+   "cutout": true,
+   "with": [
+    "gst-explained-slabs-council-revenue-sharing"
+   ],
+   "kind": "photo",
+   "subj": "f7e3e3e3e3e3e7e3",
+   "credit": "Photos: Prime Minister's Office / Wikimedia Commons; P.K.Niyogi / Wikimedia Commons"
   }
  }
 }

@@ -115,3 +115,5 @@ Bengal's Assembly vote on December 9 is therefore only the first step of a longe
 The proposal is due in the Assembly on **December 9**, within a session that closes on December 14. If it passes, the state government will forward it to the Centre. For the new name to take legal effect, Parliament must then pass a law under Article 3, as it did for Kerala.
 
 The government has already made one language decision this autumn: in October it made Bengali compulsory for all government work, as we reported.
+
+**Update, December 10, 2026:** the Assembly passed the resolution unanimously on December 10. [Read what it asks for and what comes next](/states/bengal-assembly-passes-paschim-banga-rename-resolution/).

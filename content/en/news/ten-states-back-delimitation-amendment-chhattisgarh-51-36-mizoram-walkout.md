@@ -5,28 +5,29 @@ type: news
 section: elections
 format_label: "Elections / Delimitation"
 topics: [delimitation, parliament, elections-2027]
-title: "Ten assemblies have now ratified the delimitation amendment; Gujarat, Odisha and West Bengal take it up today"
-standfirst: "Four more assemblies backed the Constitution (132nd Amendment) Bill on December 9, Chhattisgarh's only after a division of 51 votes to 36 and Mizoram's after the opposition walked out. The bill needs 14 states. Parliament's letter to the states shows it will become law as the 107th Amendment, not the 132nd."
+title: "Odisha makes it 11 assemblies for the delimitation amendment as Gujarat and Bengal take it up; 14 states are needed"
+standfirst: "Odisha ratified the Constitution (132nd Amendment) Bill on December 10 by voice vote, with the BJD and the Congress out of the House. Four assemblies backed it on December 9, Chhattisgarh's only after a division of 51 votes to 36 and Mizoram's after the opposition walked out. The bill needs 14 states. Parliament's letter to the states shows it will become law as the 107th Amendment, not the 132nd."
 published: 2026-12-10T13:05:00+05:30
+updated: 2026-12-10T18:01:00+05:30
 location: New Delhi
 follows: maharashtra-assembly-sixth-state-ratify-132nd-amendment-nagpur
-development: "On December 9 the assemblies of Chhattisgarh, Meghalaya, Arunachal Pradesh and Mizoram ratified the 132nd Amendment, taking the count to 10 of the 14 needed."
+development: "On December 10 Odisha ratified the 132nd Amendment by voice vote, taking the count to 11 of the 14 states needed."
 keyPoints:
   - "**Four assemblies ratified** the delimitation amendment on December 9: Chhattisgarh, Meghalaya, Arunachal Pradesh and Mizoram. The count is now **10 of the 14 states** needed."
   - "Chhattisgarh's resolution passed by **51 votes to 36** after the Congress forced a division; in Mizoram, nine of the 10 MNF members walked out and it passed with 23 votes."
-  - "Gujarat, Odisha and West Bengal sit on **December 10**; Tripura, Goa and Nagaland are reported to follow on December 11. Four yes votes would take it past the line."
+  - "On December 10 **Odisha became the 11th**, by voice vote while the opposition boycotted the sitting. Gujarat's Chief Minister moved the resolution the same day, and West Bengal listed it; Haryana, Tripura, Goa and Nagaland are reported for December 11."
   - "The Rajya Sabha Secretariat's letter to the states says the bill will be enacted as the **Constitution (One Hundred and Seventh Amendment) Act, 2026**."
 hero:
-  need: "Lalduhoma, Chief Minister of Mizoram, who moved the resolution in the Mizoram assembly"
-  suggested_source: "Lalduhoma"
-  subjects: ["Lalduhoma"]
-  alt: "Mizoram Chief Minister Lalduhoma (file photo)"
+  need: "Mohan Charan Majhi, Chief Minister of Odisha, who moved the resolution in the Odisha assembly"
+  suggested_source: "Mohan Charan Majhi"
+  subjects: ["Mohan Charan Majhi"]
+  alt: "Odisha Chief Minister Mohan Charan Majhi (file photo)"
   overlay:
-    value: "10 assemblies, 14 states needed"
+    value: "11 assemblies, 14 states needed"
 related: [maharashtra-assembly-sixth-state-ratify-132nd-amendment-nagpur, five-assemblies-ratify-delimitation-amendment-bihar-congress-rjd-split, delimitation-amendment-ratification-half-the-states-explained, rajya-sabha-passes-delimitation-amendment-177-65]
 seo:
-  title: "Ten assemblies ratify delimitation amendment; 14 needed"
-  description: "Chhattisgarh, Meghalaya, Arunachal Pradesh and Mizoram ratified the 132nd Amendment on December 9, 2026, taking the count to 10 of 14. Who votes next."
+  title: "Odisha makes 11 states for delimitation amendment"
+  description: "Odisha ratified the 132nd Amendment on December 10, 2026, after four states on December 9, taking the count to 11 of 14. Gujarat, Bengal and who votes next."
 sources:
   - title: "Letter No. LAFEAS-BO11/25/2026-Bill Office-RSS to the Secretaries of State Legislatures on the Constitution (One Hundred and Thirty-second Amendment) Bill, 2026"
     publisher: "Rajya Sabha Secretariat, Parliament of India"
@@ -63,6 +64,26 @@ sources:
     date: 2026-12-09
     url: "https://udayavani.com/national/meghalaya-assembly-ratifies-132nd-constitutional-amendment-on-delimitation-and-womens-reservation-543801?lang=en"
     primary: false
+  - title: "Odisha Assembly Ratifies 132nd Constitution Amendment Bill Amid Opposition Boycott"
+    publisher: "Ommcom News"
+    date: 2026-12-10
+    url: "https://ommcomnews.com/odisha-news/odisha-assembly-ratifies-132nd-constitution-amendment-bill-amid-opposition-boycott/"
+    primary: false
+  - title: "Gujarat CM moves resolution on women's quota, urges parties to rise above politics"
+    publisher: "The Hawk"
+    date: 2026-12-10
+    url: "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-cm-moves-resolution-on-womens-quota-urges-parties-to-rise-above-politics"
+    primary: false
+  - title: "Gujarat Assembly to hold special session on Constitution Amendment Bill today; over 5,000 women to witness proceedings"
+    publisher: "The Hawk"
+    date: 2026-12-10
+    url: "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-assembly-to-hold-special-session-on-constitution-amendment-bill-today-over-5000-women-to-witness-proceedings"
+    primary: false
+  - title: "CM Saini: Haryana to pass women's reservation bill Dec 11"
+    publisher: "Nation Press"
+    date: 2026-12-10
+    url: "https://www.nationpress.com/national/cm-saini-haryana-quota-bill-on-dec-11"
+    primary: false
   - title: "Special Odisha Assembly Session Today To Ratify Delimitation Women's Quota Bill; BJP, Congress Issue Whips"
     publisher: "OdishaBytes"
     date: 2026-12-10
@@ -81,12 +102,17 @@ verification:
     - "The count of 10 rests on reports of the assembly votes, not on any official list. An Odisha outlet said on the morning of December 10 that nine states had ratified; it appears not to count Chhattisgarh, whose vote came late on December 9. The copy says 10 and names them."
     - "Chhattisgarh 51 to 36: PTI (via Udayavani) and Siasat agree. Mizoram 23 votes (21 ZPM, 2 BJP), nine of 10 MNF members walked out, lone Congress member abstained: The Sentinel. Arunachal 'unanimously': Chief Minister Pema Khandu's post on X as reported; the lone Congress MLA objected in debate. Meghalaya by voice vote: Udayavani."
     - "Rajasthan: the message was laid on December 9; no vote had been reported by 1 pm December 10. Gujarat and Odisha were sitting when this was written; no result was out. West Bengal: DD India says the assembly will 'discuss' the bill; it does not say a vote is fixed. The copy says so."
+    - "Update December 10 evening: Odisha's ratification by voice vote, Majhi's quote, the BJD boycott, the Congress walkout, the sine die adjournment and the 21 to 32 seats figure are from Ommcom News (11:15 UTC copy). Gujarat: The Hawk (5:24 pm IST) reports Patel moving the resolution and his quote but no vote; the 5,000 women from 15 districts invited to the Assembly complex is from The Hawk's morning preview. West Bengal: no report read in this run says whether the ratification was voted; the renaming resolution passed the same day. Haryana on December 11: Nation Press, quoting Chief Minister Saini on December 9 ('will be passed in the Haryana Vidhan Sabha on December 11'); Tripura, Goa and Nagaland as in the midday version. The count of 11 is ours, from the reports."
     - "Gujarat, Odisha and West Bengal three plus Tripura, Goa and Nagaland three: six possible votes by December 11. 'Four yes votes' is the gap between 10 and 14: Gandhi News arithmetic."
 ---
 
 Four more state assemblies **ratified the delimitation amendment** on Wednesday, December 9, taking the count to 10 of the 14 states it needs before it can go to the President. Chhattisgarh, Meghalaya, Arunachal Pradesh and Mizoram passed the resolution, a day after [Maharashtra became the sixth](/elections/maharashtra-assembly-sixth-state-ratify-132nd-amendment-nagpur/).
 
-Three more assemblies sit on Thursday. **Gujarat and Odisha** called one-day special sessions for the purpose, and West Bengal's assembly is to discuss the bill in its winter session. Tripura, Goa and Nagaland are reported to follow on Friday. Four yes votes from those six would take the Constitution (132nd Amendment) Bill past the line set by Article 368.
+## Thursday: Odisha makes 11
+
+**Odisha** became the 11th state on Thursday, December 10. Chief Minister Mohan Charan Majhi moved the resolution at a one-day special sitting, telling the House that "ratification by at least half of the state legislatures was constitutionally necessary". It was adopted **by voice vote with the opposition absent**: the BJD stayed out and sat in protest at the gate, demanding the removal of Excise Minister Prithviraj Harichandan over the Baleshwar spurious liquor deaths, and Congress members disrupted the House and walked out. Speaker Surama Padhy then adjourned the House sine die. Odisha's Lok Sabha seats could rise from 21 to as many as 32 under the new delimitation.
+
+In **Gujarat**, Chief Minister Bhupendra Patel moved the resolution at a special sitting to which more than 5,000 women from 15 districts had been invited to watch from the Assembly complex. "Women's empowerment is not an issue of any one political party," he said. **West Bengal**'s Assembly had the ratification on its agenda on the same day it unanimously passed a resolution to rename the state Paschim Banga. Neither vote had been reported when this was updated. Haryana, Tripura, Goa and Nagaland are reported to sit on Friday, December 11. Three yes votes after Odisha would take the Constitution (132nd Amendment) Bill past the line set by Article 368.
 
 ## Two close calls and two easy ones
 
@@ -99,7 +125,7 @@ In **Mizoram**, Chief Minister Lalduhoma moved the resolution himself. Nine of t
 Arunachal Pradesh and Meghalaya had no such trouble. Chief Minister **Pema Khandu** said the Arunachal assembly "unanimously adopted the resolution", though its one Congress member objected to the delimitation part in debate. Arunachal's assembly would grow from 60 seats to 90. Meghalaya's assembly passed it by voice vote after a short discussion.
 
 ```facts
-{"title":"The count on December 10","items":[{"value":"10","label":"assemblies that have passed the resolution: Bihar, Assam, Madhya Pradesh, Manipur, Andhra Pradesh, Maharashtra, Chhattisgarh, Meghalaya, Arunachal Pradesh, Mizoram","source":"Reports of the assembly votes"},{"value":"14 of 28","label":"state legislatures needed","source":"Article 368(2), proviso"},{"value":"51 to 36","label":"Chhattisgarh's division, the closest vote so far","source":"Reports, December 9"}]}
+{"title":"The count on the evening of December 10","items":[{"value":"11","label":"assemblies that have passed the resolution: Bihar, Assam, Madhya Pradesh, Manipur, Andhra Pradesh, Maharashtra, Chhattisgarh, Meghalaya, Arunachal Pradesh, Mizoram, Odisha","source":"Reports of the assembly votes"},{"value":"14 of 28","label":"state legislatures needed","source":"Article 368(2), proviso"},{"value":"51 to 36","label":"Chhattisgarh's division, the closest vote so far","source":"Reports, December 9"}]}
 ```
 
 ## What Parliament asked the states to do
@@ -114,6 +140,6 @@ A footnote in the letter settles what the law will be called. Amendment bills ca
 
 ## What the record does not show yet
 
-The Secretariat's ratification page lists the bills, the debates and the letter, but **no state's ratification**. On December 8 it said "There are no notifications yet"; on Thursday that line was gone and nothing had taken its place. So the count of 10 comes from what happened in the assemblies, not from Parliament's own list. Rajasthan laid the message before its assembly on Wednesday but had not voted by Thursday afternoon.
+The Secretariat's ratification page lists the bills, the debates and the letter, but **no state's ratification**. On December 8 it said "There are no notifications yet"; on Thursday that line was gone and nothing had taken its place. So the count of 11 comes from what happened in the assemblies, not from Parliament's own list. Rajasthan laid the message before its assembly on Wednesday but had not voted by Thursday afternoon.
 
 Our [explainer on ratification](/elections/delimitation-amendment-ratification-half-the-states-explained/) has the other states in line and what happens after the fourteenth.
