@@ -1,0 +1,19 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-10T06:43:21+05:30",
+ "end": "2026-12-10T07:00:04+05:30",
+ "summary": "Morning edition: Supreme Court reads EWS quota as from the 50% general category; Bihar case remanded",
+ "new": [],
+ "held": [],
+ "editor": "PASS",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "supreme-court-ews-quota-from-general-category-bihar-case-remanded",
+   "why": "The first key point and the first paragraph (English and Hindi) say the order was 'released on December 9'. Nothing in the primary record supports that date: the signed order carries a digital signatu",
+   "done": "Both languages now say the order was passed December 3, signed December 7 and made public this week; updated: set to now."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

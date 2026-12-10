@@ -1,11 +1,11 @@
 {
   "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
-  "lead": "national-herald-trial-stay-lifted-swamy-withdraws-plea-sonia-rahul",
+  "lead": "supreme-court-ews-quota-from-general-category-bihar-case-remanded",
   "top": [
-    "thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission",
+    "supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26",
     "cabinet-heritage-ppp-policy-500-ticketed-monuments-10000-crore",
+    "national-herald-trial-stay-lifted-swamy-withdraws-plea-sonia-rahul",
     "riyadh-kingdom-tower-houthi-attack-indian-embassy-27-lakh-indians",
-    "supreme-court-rinku-dhugga-ias-reinstated-chargesheet-revived-thyagaraj-stadium",
     "cabinet-sagarmala-2-8872-crore-ports-islands-reform-linked"
   ]
 }
