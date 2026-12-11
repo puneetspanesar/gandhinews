@@ -5452,5 +5452,76 @@
   "alt_hi": "केजी-डी6 के साझेदार रिलायंस के चेयरमैन मुकेश अंबानी और बीपी के तत्कालीन सीईओ रॉबर्ट डडली, 2011 में नई दिल्ली में तत्कालीन वाणिज्य मंत्री आनंद शर्मा के साथ (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:The_CEO,_British_Petroleum,_Mr._Robert_Dudley_and_Shri_Mukesh_Ambani,_meeting_the_Union_Minister_for_Commerce_%26_Industry_and_Textiles,_Shri_Anand_Sharma,_in_New_Delhi_on_September_28,_2011.jpg",
   "cut": false
+ },
+ "supreme-court-bank-pensioners-rbi-pension-updation-1993-settlement": {
+  "id": "o-supreme-court-bank-pensioners-rbi-pension-updation-1993-settlement",
+  "src": "/photos/o-supreme-court-bank-pensioners-rbi-pension-updation-1993-settlement-1280.jpg",
+  "src800": "/photos/o-supreme-court-bank-pensioners-rbi-pension-updation-1993-settlement-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 654,
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Vikram Nath (file photo)",
+  "alt_hi": "विक्रम नाथ (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Hon%27ble_Justice_Vikram_Nath.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-supreme-court-bank-pensioners-rbi-pension-updation-1993-sett-1280.jpg",
+   "src800": "/photos/t-supreme-court-bank-pensioners-rbi-pension-updation-1993-sett-640.jpg",
+   "cutout": true,
+   "with": [
+    "allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn",
+    "supreme-court-ews-quota-from-general-category-bihar-case-remanded",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "e7ffe3e3c3c38191",
+   "credit": "Photos: Supreme Court of India / Wikimedia Commons; Vroomtrapit / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
+ },
+ "supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless": {
+  "id": "s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless",
+  "src": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-en-3x2-1280.jpg",
+  "src800": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Three rivers, one clean-up the court says has stalled",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: तीन नदियां, एक सफ़ाई जो कोर्ट के मुताबिक़ ठप है",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-hi-3x2-1280.jpg",
+    "src800": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-en-t-1280.jpg",
+    "src800": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-hi-t-1280.jpg",
+    "src800": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-en-1280.jpg",
+    "src800": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-hi-1280.jpg",
+    "src800": "/photos/s-supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless-hi-640.jpg"
+   }
+  },
+  "ihash": "657b56508c73",
+  "nophoto": "no free photo of the Jojari, Bandi or Luni rivers; quick_photo and finder e18 returned only ISS images of India"
  }
 }
