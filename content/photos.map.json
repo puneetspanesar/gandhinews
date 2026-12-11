@@ -5380,5 +5380,37 @@
    "subj": "f7e3e3e3e3e3e7e3",
    "credit": "Photos: Prime Minister's Office / Wikimedia Commons; P.K.Niyogi / Wikimedia Commons"
   }
+ },
+ "all-india-judicial-service-explained-cji-surya-kant-district-judges": {
+  "id": "o-all-india-judicial-service-explained-cji-surya-kant-district-judges",
+  "src": "/photos/o-all-india-judicial-service-explained-cji-surya-kant-district-judges-1280.jpg",
+  "src800": "/photos/o-all-india-judicial-service-explained-cji-surya-kant-district-judges-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 4160,
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Surya Kant (file photo)",
+  "alt_hi": "सूर्यकांत (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Justice_Surya_Kant.jpg",
+  "cut": {
+   "src": "/photos/cut-o-all-india-judicial-service-explained-cji-surya-kant-district-judges-1280.webp",
+   "src800": "/photos/cut-o-all-india-judicial-service-explained-cji-surya-kant-district-judges-640.webp",
+   "width": 1213,
+   "height": 850
+  }
+ },
+ "allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn": {
+  "id": "r-allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn",
+  "src": "/photos/r-allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn-1280.jpg",
+  "src800": "/photos/r-allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn-640.jpg",
+  "width": 1280,
+  "height": 960,
+  "credit": "Photo: Vroomtrapit / Wikimedia Commons",
+  "licence": "CC0",
+  "alt": "The Allahabad High Court at Prayagraj (file photo)",
+  "alt_hi": "प्रयागराज स्थित इलाहाबाद हाईकोर्ट (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
+  "cut": false
  }
 }
