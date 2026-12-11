@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Big Supreme Court cases tracker",
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-11",
     "compiled_by": "Gandhi News editorial desk",
     "status_values": [
       "pending",
@@ -1092,6 +1092,48 @@
         }
       ],
       "notes": "Filing date is as shown on the Court's website per our November 19 story; the petitions' text is not public. The October 15 judgment itself was not opened by the desk."
+    },
+    {
+      "id": "bank-pension-updation-rbi-formula",
+      "case": "M.C. Singla v. Union of India (pension updation for retired bank employees on the RBI formula)",
+      "issue": "Whether the Bipartite Settlement of October 29, 1993 binds banks to update retirees' pensions on the lines of the RBI pension scheme.",
+      "bench_size": 2,
+      "bench": "Justices Vikram Nath and Sandeep Mehta",
+      "status": "decided",
+      "status_text": "Decided: banks to update pensions within three months",
+      "last_date": "2026-12-11",
+      "last_event": "Appeals allowed. Banks that were IBA members in 1993 must update eligible retirees' pensions on the RBI formula, with revised pension and arrears from March 1, 2019.",
+      "next_step": "Banks to complete the exercise under Section 19 of the 1980 Act by March 11, 2027.",
+      "sources": [
+        {
+          "title": "M.C. Singla and Others v. Union of India and Others, Civil Appeal No. 7993 of 2023, judgment of December 11, 2026",
+          "publisher": "Supreme Court of India",
+          "date": "2026-12-11",
+          "url": "https://www.sci.gov.in/view-pdf/?diary_no=42952016&type=j&order_date=2026-12-11&from=latest_judgements_order"
+        }
+      ],
+      "notes": "Judgment opened and read by the desk on December 11, 2026."
+    },
+    {
+      "id": "jojari-river-pollution-suo-motu",
+      "case": "In Re: 2 Million Lives at Risk, Contamination in Jojari River, Rajasthan (suo motu)",
+      "issue": "Pollution of the Jojari-Bandi-Luni river system by industrial effluent, and Rajasthan's compliance with the court's clean-up directions.",
+      "bench_size": 2,
+      "bench": "Justices Vikram Nath and Sandeep Mehta",
+      "status": "pending",
+      "status_text": "Ten priorities set; part-heard, listed January 20, 2027",
+      "last_date": "2026-12-10",
+      "last_event": "The court said the state's machinery is in 'complete paralysis', called the pollution board a rudderless ship and warned of environmental compensation.",
+      "next_step": "State to convene all departments within seven days; next hearing January 20, 2027.",
+      "sources": [
+        {
+          "title": "In Re: 2 Million Lives at Risk, Contamination in Jojari River, Rajasthan, SMW(C) No. 8 of 2025, order of December 10, 2026",
+          "publisher": "Supreme Court of India",
+          "date": "2026-12-10",
+          "url": "https://www.sci.gov.in/view-pdf/?diary_no=539672025&type=j&order_date=2026-12-10&from=latest_judgements_order"
+        }
+      ],
+      "notes": "Order opened and read by the desk on December 11, 2026."
     }
   ]
 }
