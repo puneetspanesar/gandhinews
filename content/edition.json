@@ -2,12 +2,11 @@
   "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
   "lead": "allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn",
   "top": [
+    "us-h1b-wage-rule-final-level-one-34th-percentile-february-2027",
     "ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout",
     "all-india-judicial-service-explained-cji-surya-kant-district-judges",
     "thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission",
     "bengal-assembly-passes-paschim-banga-rename-resolution",
-    "ganga-water-treaty-expires-december-12-india-bangladesh-explained",
-    "supreme-court-ews-quota-from-general-category-bihar-case-remanded",
-    "supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26"
+    "ganga-water-treaty-expires-december-12-india-bangladesh-explained"
   ]
 }

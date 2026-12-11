@@ -1,0 +1,20 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-11T12:43:08+05:30",
+ "end": "2026-12-11T13:11:31+05:30",
+ "summary": "Midday: US H-1B wage rule final; Reliance KG-D6 settlement held",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "reliance-centre-settle-kg-d6-gas-migration-16371-crore-supreme-court",
+   "kind": "picture",
+   "why": "Main picture is a generic file shot of the Supreme Court building, but the headline is about Reliance paying the Centre Rs 16,371 crore; Reliance is the actor and is not shown (the brief's own hero.need asked for Reliance or the KG-D6 facilities). It is also the homepage lead, so the site's top picture is a courthouse stand-in. Secondary: the settlement itself rests only on legal-outlet and business-press reports; the two primary links are 2025 background disclosures, and Reliance's December 11 exchange filing that carries the Rs 16,371 crore figure is not linked.",
+   "fix": "Replace the main picture with a photo of Reliance (Mukesh Ambani, Reliance Corporate Park, or the KG-D6 deepwater platform/FPSO off Andhra Pradesh) via the library, quick_photo.py and the finder. Retry fetching Reliance's December 11, 2026 BSE/NSE settlement disclosure (ril.com investor page or BSE announcements) and link it as primary; update from the Supreme Court order when it is uploaded on December 12."
+  }
+ ],
+ "fixed_by_run": null,
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

@@ -5412,5 +5412,45 @@
   "alt_hi": "प्रयागराज स्थित इलाहाबाद हाईकोर्ट (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Allahabad_high_court.jpg",
   "cut": false
+ },
+ "us-h1b-wage-rule-final-level-one-34th-percentile-february-2027": {
+  "id": "o-us-h1b-wage-rule-final-level-one-34th-percentile-february-2027",
+  "src": "/photos/o-us-h1b-wage-rule-final-level-one-34th-percentile-february-2027-1280.jpg",
+  "src800": "/photos/o-us-h1b-wage-rule-final-level-one-34th-percentile-february-2027-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 3450,
+  "credit": "Photo: US Department of Labor / Wikimedia Commons",
+  "licence": "CC BY 2.0",
+  "alt": "The US Department of Labor's Frances Perkins Building in Washington (file photo)",
+  "alt_hi": "वॉशिंगटन में अमेरिकी श्रम विभाग की फ़्रांसिस पर्किन्स बिल्डिंग (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_8.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-us-h1b-wage-rule-final-level-one-34th-percentile-february-20-1280.jpg",
+   "src800": "/photos/t-us-h1b-wage-rule-final-level-one-34th-percentile-february-20-640.jpg",
+   "cutout": false,
+   "with": [
+    "supreme-court-ews-quota-from-general-category-bihar-case-remanded",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "3f3fff3c00183cff",
+   "credit": "Photos: US Department of Labor / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
+ },
+ "reliance-centre-settle-kg-d6-gas-migration-16371-crore-supreme-court": {
+  "id": "o-reliance-centre-settle-kg-d6-gas-migration-16371-crore-supreme-court",
+  "src": "/photos/o-reliance-centre-settle-kg-d6-gas-migration-16371-crore-supreme-court-1280.jpg",
+  "src800": "/photos/o-reliance-centre-settle-kg-d6-gas-migration-16371-crore-supreme-court-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 2200,
+  "credit": "Photo: Ministry of Commerce and Industry (India) / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Reliance chairman Mukesh Ambani and BP's then chief executive Robert Dudley, the KG-D6 partners, with then Commerce Minister Anand Sharma in New Delhi in 2011 (file photo)",
+  "alt_hi": "केजी-डी6 के साझेदार रिलायंस के चेयरमैन मुकेश अंबानी और बीपी के तत्कालीन सीईओ रॉबर्ट डडली, 2011 में नई दिल्ली में तत्कालीन वाणिज्य मंत्री आनंद शर्मा के साथ (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_CEO,_British_Petroleum,_Mr._Robert_Dudley_and_Shri_Mukesh_Ambani,_meeting_the_Union_Minister_for_Commerce_%26_Industry_and_Textiles,_Shri_Anand_Sharma,_in_New_Delhi_on_September_28,_2011.jpg",
+  "cut": false
  }
 }
