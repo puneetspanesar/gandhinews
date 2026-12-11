@@ -1,0 +1,135 @@
+{
+  "kg": {
+    "query": "KG-D6 Reliance gas platform",
+    "candidates": []
+  },
+  "ril": {
+    "query": "Reliance Industries Mumbai headquarters",
+    "candidates": []
+  },
+  "dol": {
+    "query": "Frances Perkins Building Department of Labor",
+    "candidates": [
+      {
+        "n": 0,
+        "title": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 5.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_5.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 4896,
+        "height": 3264,
+        "licence": "CC BY 2.0",
+        "author": "US Department of Labor",
+        "credit": "https://www.flickr.com/photos/52862363@N07/32089644572/",
+        "date": "2011-05-03 22:04:59",
+        "description": "Washington, DC – Frances Perkins Building Official Department of Labor Photograph*** Photographs taken by the federal government are generally part of the public domain and may be used, copied and dis",
+        "thumb": "dol-0.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg/1600px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_5.jpg"
+      },
+      {
+        "n": 1,
+        "title": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 9.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_9.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 2336,
+        "height": 3504,
+        "licence": "CC BY 2.0",
+        "author": "US Department of Labor",
+        "credit": "https://www.flickr.com/photos/52862363@N07/30602083642/",
+        "date": "2007-06-06 14:42:56",
+        "description": "Washington, DC – Frances Perkins Building Official Department of Labor Photograph*** Photographs taken by the federal government are generally part of the public domain and may be used, copied and dis",
+        "thumb": "dol-1.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_9.jpg/1600px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_9.jpg"
+      },
+      {
+        "n": 2,
+        "title": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 8.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_8.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 3450,
+        "height": 2300,
+        "licence": "CC BY 2.0",
+        "author": "US Department of Labor",
+        "credit": "https://www.flickr.com/photos/52862363@N07/30086643034/",
+        "date": "2007-06-06 14:43:37",
+        "description": "Washington, DC – Frances Perkins Building Official Department of Labor Photograph*** Photographs taken by the federal government are generally part of the public domain and may be used, copied and dis",
+        "thumb": "dol-2.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_8.jpg/1600px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_8.jpg"
+      },
+      {
+        "n": 3,
+        "title": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 7.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_7.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 2336,
+        "height": 3504,
+        "licence": "CC BY 2.0",
+        "author": "US Department of Labor",
+        "credit": "https://www.flickr.com/photos/52862363@N07/30086642924/",
+        "date": "2007-06-06 14:44:14",
+        "description": "Washington, DC – Frances Perkins Building Official Department of Labor Photograph*** Photographs taken by the federal government are generally part of the public domain and may be used, copied and dis",
+        "thumb": "dol-3.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg/1600px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_7.jpg"
+      },
+      {
+        "n": 4,
+        "title": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 6720,
+        "height": 4480,
+        "licence": "CC BY 2.0",
+        "author": "US Department of Labor",
+        "credit": "https://www.flickr.com/photos/52862363@N07/38649190162/",
+        "date": "2017-11-14 16:09:23",
+        "description": "Washington, DC – frances perkins Building Official Department of Labor Photograph*** Photographs taken by the federal government are generally part of the public domain and may be used, copied and dis",
+        "thumb": "dol-4.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_2.jpg/1600px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_2.jpg"
+      },
+      {
+        "n": 5,
+        "title": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 6720,
+        "height": 4480,
+        "licence": "CC BY 2.0",
+        "author": "US Department of Labor",
+        "credit": "https://www.flickr.com/photos/52862363@N07/38649189512/",
+        "date": "2017-11-14 16:30:22",
+        "description": "Washington, DC – frances perkins Building Official Department of Labor Photograph*** Photographs taken by the federal government are generally part of the public domain and may be used, copied and dis",
+        "thumb": "dol-5.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg/1600px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_1.jpg"
+      },
+      {
+        "n": 6,
+        "title": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 4.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_4.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 6147,
+        "height": 4465,
+        "licence": "CC BY 2.0",
+        "author": "US Department of Labor",
+        "credit": "https://www.flickr.com/photos/52862363@N07/33459946675/",
+        "date": "2017-03-07 16:09:07",
+        "description": "Washington, DC – Official Department of Labor Photograph*** Photographs taken by the federal government are generally part of the public domain and may be used, copied and distributed without permissi",
+        "thumb": "dol-6.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_4.jpg/1600px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_4.jpg"
+      },
+      {
+        "n": 7,
+        "title": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 6.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington,_D.C._-_6.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 5760,
+        "height": 3840,
+        "licence": "CC BY 2.0",
+        "author": "US Department of Labor",
+        "credit": "https://www.flickr.com/photos/52862363@N07/32089589232/",
+        "date": "2014-03-11 17:23:18",
+        "description": "Washington, DC – Frances Perkins Building Official Department of Labor Photograph*** Photographs taken by the federal government are generally part of the public domain and may be used, copied and dis",
+        "thumb": "dol-7.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_6.jpg/1600px-Frances_Perkins_Building_of_the_United_States_Department_of_Labor_in_Washington%2C_D.C._-_6.jpg"
+      }
+    ]
+  }
+}
