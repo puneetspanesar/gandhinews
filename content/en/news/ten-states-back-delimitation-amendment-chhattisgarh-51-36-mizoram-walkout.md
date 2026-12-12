@@ -143,3 +143,5 @@ A footnote in the letter settles what the law will be called. Amendment bills ca
 The Secretariat's ratification page lists the bills, the debates and the letter, but **no state's ratification**. On December 8 it said "There are no notifications yet"; on Thursday that line was gone and nothing had taken its place. So the count of 11 comes from what happened in the assemblies, not from Parliament's own list. Rajasthan laid the message before its assembly on Wednesday but had not voted by Thursday afternoon.
 
 Our [explainer on ratification](/elections/delimitation-amendment-ratification-half-the-states-explained/) has the other states in line and what happens after the fourteenth.
+
+**Later:** On December 10 and 11 the count passed 14. [The amendment has now been ratified by 18 states and goes to the President](/elections/delimitation-amendment-clears-14-states-18-ratify-kerala-rejects/); Kerala became the first state to reject it.

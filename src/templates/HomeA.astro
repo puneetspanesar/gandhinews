@@ -54,7 +54,11 @@ shown.add(photoKey(L.id) ?? '');
 // Under the lead: the pieces it names as related first, then the newest.
 const LC = cutOf(L.id, lang);
 const relOfLead = (L.d.related ?? []).map((id: string) => byId.get(id)).filter(Boolean);
-const leadLinks = takeTop([...relOfLead, ...front], 3);
+// The "Just in" piece is not repeated among the lead's links.
+const jiPre = all.find((e: any) => e.data.type === 'news' && e.data.id !== L.id);
+const jiId = jiPre && NOW - +new Date(jiPre.data.published) < 12 * 36e5 ? jiPre.data.id : '';
+if (jiId) used.add(jiId);
+const leadLinks = takeTop([...relOfLead, ...front].filter((e: any) => e.data.id !== jiId), 3);
 // Top of the page, option 3 (owner, November 29, 2026): the lead on a black panel with its picture beside it, then three
 // themed columns, each one pictured piece and two headlines. Brand colours only: black, white and the red.
 const COLS = [['law'], ['policy', 'economy'], ['states', 'world', 'politics']].map((secs) => {
@@ -66,14 +70,16 @@ const COLT = hi ? ['अदालत', 'नीति और अर्थव्य
 const rests = (L.d.sources ?? []).find((s: any) => s.primary);
 const latest = take(all, hi ? 7 : 6);
 const explained = take(all.filter((e: any) => e.data.type === 'explainer'), 3);
-const four = takePic(all.filter(pic), 4);
+// A piece that a newer piece follows is superseded (its count or status has moved on): it never fills the four pictured cards.
+const followed = new Set(all.map((e: any) => e.data.follows).filter(Boolean));
+const four = takePic(all.filter((e: any) => pic(e) && !followed.has(e.data.id)), 4);
 // "Just in": the newest news piece that is not the lead, shown only while it is under 12 hours old.
 const newest = all.find((e: any) => e.data.type === 'news' && e.data.id !== L.id);
 const justIn = newest && NOW - +new Date(newest.data.published) < 12 * 36e5 ? card(newest) : null;
 const elPool = all.filter((e: any) => e.data.section === 'elections');
-const elPic = takePic(elPool.filter(isPhoto), 1);
+const elPic = takePic(elPool.filter((e: any) => isPhoto(e) && !followed.has(e.data.id)), 1);
 const elTracker = c.trackers.find((e: any) => e.data.section === 'elections');
-const elList = take(elPool, 4);
+const elList = take(elPool.filter((e: any) => !followed.has(e.data.id)), 4);
 // A section block: one pictured piece, then four more.
 // A short section tops its block up with pieces already shown higher on the page, so no column is left half empty.
 const block = (pool: any[]) => {

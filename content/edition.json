@@ -1,12 +1,12 @@
 {
   "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
-  "lead": "supreme-court-reserves-order-sohrabuddin-acquittal-appeal-92-hostile-witnesses",
+  "lead": "delimitation-amendment-clears-14-states-18-ratify-kerala-rejects",
   "top": [
+    "supreme-court-reserves-order-sohrabuddin-acquittal-appeal-92-hostile-witnesses",
     "supreme-court-moves-twisha-sharma-trial-delhi-bail-giribala-singh",
     "supreme-court-bank-pensioners-rbi-pension-updation-1993-settlement",
     "allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn",
     "us-h1b-wage-rule-final-level-one-34th-percentile-february-2027",
-    "ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout",
     "all-india-judicial-service-explained-cji-surya-kant-district-judges",
     "thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission"
   ]

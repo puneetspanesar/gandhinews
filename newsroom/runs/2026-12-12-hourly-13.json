@@ -1,0 +1,19 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-12T12:43:07+05:30",
+ "end": "2026-12-12T13:10:35+05:30",
+ "summary": "Midday edition: delimitation amendment clears 14 states, 18 ratify, Kerala rejects (lead)",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "homepage",
+   "why": "Editor 1: superseded Maharashtra sixth-state card contradicted the lead; Twisha Sharma shown twice on the first screen. Editor 2: same-subject explainer directly under the lead; second row and column lists carry pieces older than 36 hours.",
+   "done": "HomeA.astro: a piece that a newer piece `follows` is superseded and no longer fills the four pictured cards or the Elections band (content schema now keeps `follows`/`development`); the Just-in piece is reserved so it is not repeated in the lead links or columns. The new lead's related list no longer puts the explainer first under it. Not changed: the second row and section columns showing pieces up to six days old, which the relaunch rules allow (36 hours applies to the lead package and top eight); the site has only 3 news pieces from the last 36 hours, so those slots cannot be filled with fresher pieces."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

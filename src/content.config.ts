@@ -58,6 +58,9 @@ const base = z.object({
     .loose()
     .optional(),
   translation_of: optStr,
+  // a running story's new development links the piece it follows (owner, November 28, 2026)
+  follows: optStr,
+  development: optStr,
   data: optStr,
   // the story's own infographic data (stats, timeline) and optional key numbers, used by the story page (design C)
   infographic: z.any().optional(),
