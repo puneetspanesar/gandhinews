@@ -5568,5 +5568,30 @@
    "width": 988,
    "height": 848
   }
+ },
+ "rbi-draft-nbfc-trusts-trustees-prior-approval-explained": {
+  "id": "r-rbi-draft-nbfc-trusts-trustees-prior-approval-explained",
+  "src": "/photos/r-rbi-draft-nbfc-trusts-trustees-prior-approval-explained-1280.jpg",
+  "src800": "/photos/r-rbi-draft-nbfc-trusts-trustees-prior-approval-explained-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Photo: सुबोध कुलकर्णी / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "The Reserve Bank of India building in Kolkata (file photo)",
+  "alt_hi": "कोलकाता में भारतीय रिज़र्व बैंक का भवन (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India_building_in_Kolkata.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-rbi-draft-nbfc-trusts-trustees-prior-approval-explained-1280.jpg",
+   "src800": "/photos/t-rbi-draft-nbfc-trusts-trustees-prior-approval-explained-640.jpg",
+   "cutout": false,
+   "with": [
+    "fadnavis-maharashtra-sc-st-seats-29-to-51-delimitation-2011-census-claim",
+    "8th-pay-commission-explained-salary-pension-fitment-factor"
+   ],
+   "kind": "photo",
+   "subj": "3838387e7f7c6464",
+   "credit": "Photos: सुबोध कुलकर्णी / Wikimedia Commons; Ganesh Dhamodkar / Wikimedia Commons; Pinakpani / Wikimedia Commons"
+  }
  }
 }
