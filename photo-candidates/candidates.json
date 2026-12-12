@@ -1,0 +1,22 @@
+{
+  "k1": {
+    "query": "Surya Kant judge",
+    "candidates": [
+      {
+        "n": 0,
+        "title": "File:Justice Surya Kant.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Justice_Surya_Kant.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Justice_Surya_Kant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 4160,
+        "height": 6240,
+        "licence": "GODL-India",
+        "author": "Supreme Court of India",
+        "credit": "https://main.sci.gov.in/chief-justice-judges",
+        "date": "2019-06-14 10:13:02",
+        "description": "Justice Surya Kant is a Judge of Supreme Court of India",
+        "thumb": "k1-0.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Justice_Surya_Kant.jpg/1600px-Justice_Surya_Kant.jpg"
+      }
+    ]
+  }
+}
