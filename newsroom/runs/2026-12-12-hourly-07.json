@@ -1,0 +1,19 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-12T06:43:15+05:30",
+ "end": "2026-12-12T07:19:36+05:30",
+ "summary": "Morning edition: Sohrabuddin order reserved (lead), Twisha Sharma trial moved to Delhi, Ganga treaty explainer updated",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "supreme-court-reserves-order-sohrabuddin-acquittal-appeal-92-hostile-witnesses",
+   "why": "The main picture is the Bombay High Court gate with a 'BOMBAY HIGH COURT' sign, on a headline about the Supreme Court reserving its order and questioning the CBI. The court that acted (the bench led by Chief Justice Surya Kant) is not shown, and on the lead the sign reads as a mismatch with the 'Supreme Court' headline (rules 1 and 13). The caption is accurate, but the High Court is the object of the challenge, not who acted.",
+   "done": "Took the editor's own fallback: no other free photo of Chief Justice Surya Kant exists (finder e07b returned only the blocked Justice_Surya_Kant.jpg; no free photo of Rubabuddin or Sohrabuddin Shaikh found). The lead now shows the Supreme Court building (photo last used December 5), and the Twisha Sharma card now shows the inside of the Supreme Court complex instead of the dome; no Rouse Avenue or Delhi High Court photo was found (finder e07c)."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

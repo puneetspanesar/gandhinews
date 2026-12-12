@@ -8,8 +8,9 @@ topics: []
 title: "The Ganga water treaty with Bangladesh runs out on December 12: what it says, and what happens if it lapses"
 standfirst: "For 30 years a seven-page treaty has decided how the dry-season Ganga is divided at Farakka. It has no automatic extension, formal renewal talks have not begun, and relations have worsened in the same week."
 published: 2026-12-08T12:55:16+05:30
+updated: 2026-12-12T06:57:00+05:30
 upcoming: {date: 2026-12-12, en: "The 1996 Ganga water treaty between India and Bangladesh expires", hi: "भारत और बांग्लादेश की 1996 की गंगा जल संधि की मियाद खत्म"}
-shortAnswer: "The 1996 treaty expires on December 12, 2026, and can be renewed only if India and Bangladesh both agree. If it lapses, India is no longer bound by the treaty's formula for sharing the river at Farakka, but the effect would first be felt from January 1, when the yearly sharing season begins."
+shortAnswer: "The 1996 treaty expires on December 12, 2026, with no renewal agreed, and it can be renewed only if India and Bangladesh both agree. If it lapses, India is no longer bound by the treaty's formula for sharing the river at Farakka, but the effect would first be felt from January 1, when the yearly sharing season begins."
 hero:
   need: "Farakka Barrage, West Bengal, where the water is shared"
   suggested_source: "Farakka Barrage"
@@ -52,6 +53,11 @@ sources:
     date: 2026-12-07
     url: "https://bdnews24.com/bangladesh/59dctnyfvf"
     primary: false
+  - title: "How will the Ganges water flow now that a 30-year Bangladesh-India treaty has expired?"
+    publisher: "bdnews24.com"
+    date: 2026-12-12
+    url: "https://bdnews24.com/bangladesh/omm89snjp5"
+    primary: false
 verification:
   status: approved
   notes:
@@ -93,6 +99,12 @@ If the flow drops below 50,000 cusecs, the two governments must start consultati
 There is a safety net, but only inside the treaty's life. Under Article XI, if the two sides cannot agree on changes after a review, India must still release at least **90% of Bangladesh's share**. That clause opens with the words "For the period of this Treaty".
 
 Nothing changes at the barrage on December 13, because the sharing season starts on January 1. That leaves **less than three weeks** after expiry to find a stopgap. Neither government has said what it will do if there is none.
+
+## Where things stand on December 12
+
+**The treaty runs out today with no renewal and no stopgap agreed.** Bangladesh's Minister of State for Water Resources, Forhad Hossain Azad, has played down the date. "Although we say that [the deadline] is Dec 12, in reality, such agreements start on Jan 1 and end on Dec 31," he said, adding that contacts were going on and that Dhaka hoped to reach an agreement by then. He said Bangladesh wants a new agreement rather than a plain renewal, with the 1977 guarantee clause at its centre, and that it "will monitor what India does and take action accordingly".
+
+India's public position has not moved. External Affairs Ministry spokesperson Randhir Jaiswal said on December 8 that it "remains the same as before". The Joint Rivers Commission met in Dhaka on November 22, but a Bangladeshi member said only the running of the existing treaty was discussed, and no draft of a new one has been exchanged.
 
 ## What does Bangladesh want?
 
