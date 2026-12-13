@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Bills in Parliament tracker",
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-13",
     "compiled_by": "Gandhi News editorial desk",
     "default_source": "PRS Legislative Research bill pages (no publication date; accessed 11 Oct 2026)",
     "count": 38,
@@ -914,10 +914,10 @@
         "committee": null,
         "passed_ls": "2026-12-01",
         "passed_rs": "2026-12-03",
-        "assent": null,
-        "act_name": null
+        "assent": "2026-12-12",
+        "act_name": "Constitution (One Hundred and Seventh Amendment) Act, 2026"
       },
-      "current_stage": "passed_both",
+      "current_stage": "assent",
       "status": "confirmed",
       "summary": "Bill No. 158 of 2026. Gives every state 50% more Lok Sabha and Assembly seats at the next delimitation to bring in women's reservation at once, caps the Lok Sabha at 815 members from the states and 35 from the Union territories, and keeps the new seat shares until 2051.",
       "source_url": "https://sansad.in/getFile/dms/fetch/9b7e1bac-fcc7-41ea-851d-3d369a0d0ee1?source=dsp2",
@@ -941,9 +941,13 @@
         {
           "title": "Gandhi News, 8 Dec 2026",
           "url": "/elections/maharashtra-assembly-sixth-state-ratify-132nd-amendment-nagpur/"
+        },
+        {
+          "title": "Gandhi News, 13 Dec 2026 (assent)",
+          "url": "/elections/president-assent-107th-amendment-delimitation-womens-reservation-law/"
         }
       ],
-      "notes": "Introduced by Law Minister Arjun Ram Meghwal on 30 Nov 2026 in the special sitting; Lok Sabha vote scheduled for 4 pm on 1 Dec 2026. Needs two-thirds of members present and voting in each House and ratification by at least half the state legislatures. PRS bill page not yet opened; source is the bill text on sansad.in. Lok Sabha vote on 1 Dec 2026: 363 ayes, 166 noes, one abstention (live reports; the House's division record not yet seen). Goes to the Rajya Sabha, then ratification by half the states. Rajya Sabha vote on 3 Dec 2026: 177 ayes, 65 noes, no abstentions (live reports; the House's division record not yet seen). Passed by both Houses; it now needs ratification by at least half the state legislatures before it goes for assent. Ratification resolutions passed on 7 Dec 2026 by the assemblies of Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh (reports; no Bihar Legislative Council vote reported). Maharashtra's assembly passed the resolution on 8 Dec 2026, the sixth; the Rajya Sabha Secretariat's ratification page listed none that evening. One report says Bihar's Legislative Council approved it on 7 Dec. On 9 Dec 2026 the Meghalaya assembly passed the resolution by voice vote (moved by Law Minister Lahkmen Rymbui) and the Arunachal Pradesh assembly adopted it in a one-day special session (Chief Minister Pema Khandu said unanimously), making eight assemblies of the 14 states needed (reports); the Rajya Sabha Secretariat's ratification page still read 'There are no notifications yet' at 6 pm on 9 Dec."
+      "notes": "Introduced by Law Minister Arjun Ram Meghwal on 30 Nov 2026 in the special sitting; Lok Sabha vote scheduled for 4 pm on 1 Dec 2026. Needs two-thirds of members present and voting in each House and ratification by at least half the state legislatures. PRS bill page not yet opened; source is the bill text on sansad.in. Lok Sabha vote on 1 Dec 2026: 363 ayes, 166 noes, one abstention (live reports; the House's division record not yet seen). Goes to the Rajya Sabha, then ratification by half the states. Rajya Sabha vote on 3 Dec 2026: 177 ayes, 65 noes, no abstentions (live reports; the House's division record not yet seen). Passed by both Houses; it now needs ratification by at least half the state legislatures before it goes for assent. Ratification resolutions passed on 7 Dec 2026 by the assemblies of Bihar, Assam, Madhya Pradesh, Manipur and Andhra Pradesh (reports; no Bihar Legislative Council vote reported). Maharashtra's assembly passed the resolution on 8 Dec 2026, the sixth; the Rajya Sabha Secretariat's ratification page listed none that evening. One report says Bihar's Legislative Council approved it on 7 Dec. On 9 Dec 2026 the Meghalaya assembly passed the resolution by voice vote (moved by Law Minister Lahkmen Rymbui) and the Arunachal Pradesh assembly adopted it in a one-day special session (Chief Minister Pema Khandu said unanimously), making eight assemblies of the 14 states needed (reports); the Rajya Sabha Secretariat's ratification page still read 'There are no notifications yet' at 6 pm on 9 Dec. President Droupadi Murmu gave assent on 12 Dec 2026; the amendment is now the Constitution (One Hundred and Seventh Amendment) Act, 2026 (PIB note of 12 Dec 2026, as read in our 13 Dec piece). It takes effect on a date the Centre notifies."
     },
     {
       "id": "delimitation-second-2026",
@@ -956,10 +960,10 @@
         "committee": null,
         "passed_ls": "2026-12-01",
         "passed_rs": "2026-12-03",
-        "assent": null,
+        "assent": "2026-12-12",
         "act_name": null
       },
-      "current_stage": "passed_both",
+      "current_stage": "assent",
       "status": "confirmed",
       "summary": "Sets up the Delimitation Commission to redraw Lok Sabha and Assembly constituencies under the Constitution (132nd Amendment) Bill. Replaces the April 2026 Delimitation Bill, which was withdrawn.",
       "source_url": "/elections/delimitation-bills-introduced-lok-sabha-vote-december-1/",
@@ -971,9 +975,13 @@
         {
           "title": "Gandhi News, 3 Dec 2026",
           "url": "/elections/rajya-sabha-passes-delimitation-amendment-177-65/"
+        },
+        {
+          "title": "Gandhi News, 13 Dec 2026 (assent)",
+          "url": "/elections/president-assent-107th-amendment-delimitation-womens-reservation-law/"
         }
       ],
-      "notes": "Added 4 Dec 2026. Introduced in the special sitting of 30 Nov 2026 with the 132nd Amendment Bill and passed with it by the Lok Sabha (1 Dec) and the Rajya Sabha (3 Dec), as reported live; separate vote counts for this Bill not seen. PRS bill page not yet opened."
+      "notes": "Added 4 Dec 2026. Introduced in the special sitting of 30 Nov 2026 with the 132nd Amendment Bill and passed with it by the Lok Sabha (1 Dec) and the Rajya Sabha (3 Dec), as reported live; separate vote counts for this Bill not seen. PRS bill page not yet opened. Assent given on 12 Dec 2026 with the 107th Amendment (PIB note of 12 Dec 2026, as read in our 13 Dec piece). PIB calls it the Delimitation (Second) Act, 2026; one report gives the gazetted short title as the Delimitation Act, 2026, so act_name is left blank until the gazette is opened."
     },
     {
       "id": "ut-laws-amendment-second-2026",
@@ -986,10 +994,10 @@
         "committee": null,
         "passed_ls": "2026-12-01",
         "passed_rs": "2026-12-03",
-        "assent": null,
+        "assent": "2026-12-12",
         "act_name": null
       },
-      "current_stage": "passed_both",
+      "current_stage": "assent",
       "status": "confirmed",
       "summary": "Applies the seat and delimitation changes of the 132nd Amendment Bill to the Union territories with legislatures. Replaces the April 2026 Bill, which was withdrawn.",
       "source_url": "/elections/delimitation-bills-introduced-lok-sabha-vote-december-1/",
@@ -997,9 +1005,13 @@
         {
           "title": "Gandhi News, 3 Dec 2026",
           "url": "/elections/rajya-sabha-passes-delimitation-amendment-177-65/"
+        },
+        {
+          "title": "Gandhi News, 13 Dec 2026 (assent)",
+          "url": "/elections/president-assent-107th-amendment-delimitation-womens-reservation-law/"
         }
       ],
-      "notes": "Added 4 Dec 2026. Listed for introduction on 30 Nov 2026 and passed with the 132nd Amendment Bill by both Houses (1 Dec and 3 Dec), as reported live; separate vote counts not seen. Introduction date taken from the sitting's list of business as reported in our 30 Nov piece."
+      "notes": "Added 4 Dec 2026. Listed for introduction on 30 Nov 2026 and passed with the 132nd Amendment Bill by both Houses (1 Dec and 3 Dec), as reported live; separate vote counts not seen. Introduction date taken from the sitting's list of business as reported in our 30 Nov piece. Assent given on 12 Dec 2026 with the 107th Amendment (PIB note of 12 Dec 2026, as read in our 13 Dec piece). Short title of the Act not yet confirmed from the gazette."
     }
   ]
 }

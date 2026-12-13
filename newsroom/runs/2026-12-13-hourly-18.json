@@ -1,0 +1,36 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-13T17:43:02+05:30",
+ "end": "2026-12-13T18:16:54+05:30",
+ "summary": "evening edition: churches council v Madras HC remarks; bills tracker assent; lead to delimitation assent",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "sbi-data-breach-arrest-375000-records-customers-not-told",
+   "kind": "facts",
+   "why": "(1) Rule 15(b): the news is the arrest, and it comes entirely from other outlets' reports. The verification note says the Maharashtra Cyber release was not obtained. The only primary document is SBI's filing of October 21, which is nearly two months old, so the new development is a rewrite. (2) The English and Hindi headlines say SBI found '3,897 customers' details'. The filing says 3,897 customer RECORDS, and the piece itself says nobody has said how many customers are affected. (3) The fourth key point says flatly that the notification duty 'only takes effect in May 2027'. The body attributes this to the Internet Freedom Foundation's reading, and the gazette notification was not checked.",
+   "fix": "Get the Maharashtra Cyber press release (or the FIR or remand record), link it as primary and use it. If that is not possible, hold the piece. In both headlines change '3,897 customers' details' to '3,897 customer records with personal details'. Either check the DPDP Rules commencement notification and link it, or attribute the May 2027 date in the key point as the body does."
+  }
+ ],
+ "fixed_by_run": [
+  {
+   "id": "churches-council-supreme-court-madras-high-court-christianity-remarks",
+   "why": "Main picture is a generic file photo of the Supreme Court building. The headline is about the National Council of Churches in India, which acted, and the Madras High Court remarks it challenges. The forum's building shows neither of them and works as a stand-in (rules 1 and 3).",
+   "done": "Main picture replaced with the Madras High Court building (file photo, finder e18 k1-1), whose remarks the petition challenges; alt and hero fields updated in both languages."
+  },
+  {
+   "id": "riyadh-kingdom-tower-houthi-attack-indian-embassy-27-lakh-indians",
+   "why": "This is an attack story ('Kingdom Tower damaged in Houthi attack'), but the main picture is the intact tower on a calm day. That breaks rule 2: an event story must show the damage.",
+   "done": "NOT FIXED, left live: an earlier run's published piece outside this run's review list; the finder (e18b) found no correct photo of the damage, Ramniwas Rawat or Mukesh Malhotra, and a picture hold would delete it after 48 hours. Reported to the owner to decide."
+  },
+  {
+   "id": "supreme-court-vijaypur-bypoll-malhotra-void-rawat-elected-form-26",
+   "why": "The story is about named politicians, Ramniwas Rawat (a former Madhya Pradesh minister) and Mukesh Malhotra, but it carries an infographic of the Madhya Pradesh map and the affidavit instead of a photo. list.txt does not mark it NOPHOTO (rule 8).",
+   "done": "NOT FIXED, left live: an earlier run's published piece outside this run's review list; the finder (e18b) found no correct photo of the damage, Ramniwas Rawat or Mukesh Malhotra, and a picture hold would delete it after 48 hours. Reported to the owner to decide."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

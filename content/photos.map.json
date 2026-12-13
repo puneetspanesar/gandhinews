@@ -5684,5 +5684,45 @@
    "subj": "7f7e766701072f7f",
    "credit": "Photos: Ministry of Home Affairs / Wikimedia Commons; Shoonyea / Wikimedia Commons; Election Commission of India / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons"
   }
+ },
+ "sbi-data-breach-arrest-375000-records-customers-not-told": {
+  "id": "r-sbi-data-breach-arrest-375000-records-customers-not-told",
+  "src": "/photos/r-sbi-data-breach-arrest-375000-records-customers-not-told-1280.jpg",
+  "src800": "/photos/r-sbi-data-breach-arrest-375000-records-customers-not-told-640.jpg",
+  "width": 1280,
+  "height": 824,
+  "credit": "Photo: Kuldeepburjbhalaike / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "A State Bank of India branch in Mansa district, Punjab (file photo)",
+  "alt_hi": "पंजाब के मानसा ज़िले में भारतीय स्टेट बैंक की एक शाखा (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:State_Bank_of_India,_Jhunir_branch.jpg",
+  "cut": false
+ },
+ "churches-council-supreme-court-madras-high-court-christianity-remarks": {
+  "id": "o-churches-council-supreme-court-madras-high-court-christianity-remarks",
+  "src": "/photos/o-churches-council-supreme-court-madras-high-court-christianity-remarks-1280.jpg",
+  "src800": "/photos/o-churches-council-supreme-court-madras-high-court-christianity-remarks-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1800,
+  "credit": "Photo: Yercaud-elango / Wikimedia Commons",
+  "licence": "CC BY 4.0",
+  "alt": "The Madras High Court building in Chennai (file photo)",
+  "alt_hi": "चेन्नई में मद्रास हाईकोर्ट की इमारत (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Madras_High_Court-2-North_fort_road-chennai-India.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-churches-council-supreme-court-madras-high-court-christianit-1280.jpg",
+   "src800": "/photos/t-churches-council-supreme-court-madras-high-court-christianit-640.jpg",
+   "cutout": false,
+   "with": [
+    "sc-cases-tracker",
+    "supreme-court-reserves-order-sohrabuddin-acquittal-appeal-92-hostile-witnesses",
+    "allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn"
+   ],
+   "kind": "photo",
+   "subj": "838303030363003f",
+   "credit": "Photos: Yercaud-elango / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Vroomtrapit / Wikimedia Commons"
+  }
  }
 }
