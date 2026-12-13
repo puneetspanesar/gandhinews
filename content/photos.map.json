@@ -5621,5 +5621,68 @@
   "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi.jpg",
   "cut": false
+ },
+ "umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16": {
+  "id": "o-umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16",
+  "src": "/photos/o-umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16-1280.jpg",
+  "src800": "/photos/o-umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16-640.jpg",
+  "width": 920,
+  "height": 620,
+  "srcWidth": 1280,
+  "credit": "Photo: Opia Films / Wikimedia Commons",
+  "licence": "CC BY 3.0",
+  "alt": "Umar Khalid speaking at a protest at Azad Maidan, Mumbai, in December 2019 (file photo)",
+  "alt_hi": "दिसंबर 2019 में मुंबई के आज़ाद मैदान में एक विरोध सभा में बोलते उमर ख़ालिद (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Umar_Khalid.jpg",
+  "cut": {
+   "src": "/photos/cut-o-umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16-1280.webp",
+   "src800": "/photos/cut-o-umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16-640.webp",
+   "width": 659,
+   "height": 596
+  },
+  "treated": {
+   "src": "/photos/t-umar-khalid-sharjeel-imam-bail-pleas-special-bench-december--1280.jpg",
+   "src800": "/photos/t-umar-khalid-sharjeel-imam-bail-pleas-special-bench-december--640.jpg",
+   "cutout": true,
+   "with": [
+    "supreme-court-moves-twisha-sharma-trial-delhi-bail-giribala-singh",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "fc00000f1f1f07",
+   "credit": "Photos: Opia Films / Wikimedia Commons; Pinakpani / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
+ },
+ "amit-shah-jinnah-remark-congress-mathura-rally-rajendra-pal-gautam": {
+  "id": "o-amit-shah-jinnah-remark-congress-mathura-rally-rajendra-pal-gautam",
+  "src": "/photos/o-amit-shah-jinnah-remark-congress-mathura-rally-rajendra-pal-gautam-1280.jpg",
+  "src800": "/photos/o-amit-shah-jinnah-remark-congress-mathura-rally-rajendra-pal-gautam-640.jpg",
+  "width": 1280,
+  "height": 852,
+  "srcWidth": 955,
+  "credit": "Photo: Ministry of Home Affairs / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Amit Shah (file photo)",
+  "alt_hi": "अमित शाह (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Union_Home_Minister,_Shri_Amit_Shah,_in_New_Delhi_on_August_19,_2019_(cropped).jpg",
+  "cut": {
+   "src": "/photos/cut-o-amit-shah-jinnah-remark-congress-mathura-rally-rajendra-pal-gautam-1280.webp",
+   "src800": "/photos/cut-o-amit-shah-jinnah-remark-congress-mathura-rally-rajendra-pal-gautam-640.webp",
+   "width": 832,
+   "height": 618
+  },
+  "treated": {
+   "src": "/photos/t-amit-shah-jinnah-remark-congress-mathura-rally-rajendra-pal--1280.jpg",
+   "src800": "/photos/t-amit-shah-jinnah-remark-congress-mathura-rally-rajendra-pal--640.jpg",
+   "cutout": true,
+   "with": [
+    "how-uttar-pradesh-voted-2022-what-it-takes-to-win",
+    "ladakh-hill-council-results-congress-largest-party-eight-councils",
+    "delimitation-bill-2026-seats-by-state-50-per-cent-explained"
+   ],
+   "kind": "photo",
+   "subj": "7f7e766701072f7f",
+   "credit": "Photos: Ministry of Home Affairs / Wikimedia Commons; Shoonyea / Wikimedia Commons; Election Commission of India / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons"
+  }
  }
 }

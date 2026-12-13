@@ -1,11 +1,9 @@
 {
   "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
-  "lead": "president-assent-107th-amendment-delimitation-womens-reservation-law",
+  "lead": "india-canada-cepa-negotiations-concluded-ottawa-modi-carney",
   "top": [
-    "india-canada-cepa-negotiations-concluded-ottawa-modi-carney",
-    "supreme-court-bank-pensioners-rbi-pension-updation-1993-settlement",
-    "supreme-court-reserves-order-sohrabuddin-acquittal-appeal-92-hostile-witnesses",
-    "supreme-court-moves-twisha-sharma-trial-delhi-bail-giribala-singh",
-    "rbi-draft-nbfc-trusts-trustees-prior-approval-explained"
+    "president-assent-107th-amendment-delimitation-womens-reservation-law",
+    "umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16",
+    "supreme-court-moves-twisha-sharma-trial-delhi-bail-giribala-singh"
   ]
 }
