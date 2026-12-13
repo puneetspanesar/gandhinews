@@ -8,6 +8,7 @@ topics: [delimitation, parliament, elections-2027]
 title: "Delimitation amendment clears the 14-state bar: 18 assemblies have ratified it, Kerala has said no, and it now goes to the President"
 standfirst: "Gujarat, West Bengal and Uttarakhand took the Constitution (132nd Amendment) Bill to 14 states on December 10, the half of India's 28 states that Article 368 requires. Sikkim, Tripura, Haryana and Rajasthan followed on December 11. Kerala became the first assembly to vote it down, and Nagaland sent it to a committee to press for a third Lok Sabha seat. Only the President's assent is left."
 published: 2026-12-12T12:57:00+05:30
+updated: 2026-12-13T06:55:00+05:30
 location: New Delhi
 follows: ten-states-back-delimitation-amendment-chhattisgarh-51-36-mizoram-walkout
 development: "On December 10 Gujarat, West Bengal and Uttarakhand took the ratification count to 14, the number Article 368 requires; four more states followed on December 11, and Kerala became the first to reject it."
@@ -96,6 +97,8 @@ verification:
     - "Uttar Pradesh: UNI reports the resolution was listed for December 12. No result had been reported when this was written."
     - "Assent: no report read says the President has signed. Reports quoting unnamed sources say within about a week; the copy attributes that and gives no date."
 ---
+
+**Update, December 13, morning:** President Droupadi Murmu [gave assent on December 12](/elections/president-assent-107th-amendment-delimitation-womens-reservation-law/) to the amendment and its two companion bills. The amendment is now the Constitution (One Hundred and Seventh Amendment) Act, 2026. It takes effect on a date the Centre notifies, and new seats apply only to general elections held after a Delimitation Commission publishes its final orders.
 
 The amendment that ties women's reservation to a new delimitation has **cleared the last hurdle before the President**. At least 18 of India's 28 state assemblies have now ratified the Constitution (132nd Amendment) Bill, four more than the half that Article 368 of the Constitution requires.
 

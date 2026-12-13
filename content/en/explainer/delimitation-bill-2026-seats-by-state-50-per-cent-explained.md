@@ -8,6 +8,7 @@ topics: [delimitation, parliament, elections-2027]
 title: "How many Lok Sabha seats would your state get under the new delimitation bill?"
 standfirst: "The Constitution (132nd Amendment) Bill raises every state's seats by exactly half, so Uttar Pradesh would go from 80 to 120 and Kerala from 20 to 30. What the bill fixes, what it leaves open, and why the Lok Sabha would not actually reach 850."
 published: 2026-11-28T22:08:00+05:30
+updated: 2026-12-13T06:55:00+05:30
 shortAnswer: "Every state and Union territory would get 50 per cent more Lok Sabha seats than it has now, so its share of the House would not change: Uttar Pradesh 80 to 120, Maharashtra 48 to 72, Tamil Nadu 39 to about 59, Kerala 20 to 30. On today's 543 seats that makes a House of about 815, not 850, which is only the new ceiling. The bill does not say how half seats are rounded, and the allocation would then stay frozen until 2051."
 hero:
   need: "The Lok Sabha chamber in the new Parliament building"
@@ -66,6 +67,8 @@ verification:
     - "Women's reservation: one-third of about 815 is about 272; arithmetic only. The bill keeps the 15-year life counted from the commencement of the 2023 amendment."
     - "Assembly figures (Uttar Pradesh 403 to 604.5, Tamil Nadu 234 to 351) are our arithmetic on present Assembly sizes; the new ceiling of 650 is in clause 6 of the bill."
 ---
+
+**Update, December 13, morning:** President Droupadi Murmu [gave assent on December 12](/elections/president-assent-107th-amendment-delimitation-womens-reservation-law/) to the amendment and its two companion bills. The amendment is now the Constitution (One Hundred and Seventh Amendment) Act, 2026. It takes effect on a date the Centre notifies, and new seats apply only to general elections held after a Delimitation Commission publishes its final orders.
 
 **Every state would get exactly half as many seats again** as it has now. That is the rule the Constitution (One Hundred and Thirty-second Amendment) Bill, 2026 writes into the Constitution: the next delimitation "shall provide for an increase of fifty per cent." in the seats allocated to each state and Union territory in the Lok Sabha, and in the total seats of each Assembly, "over and above the number of seats existing immediately before such delimitation". Because everyone grows by the same proportion, every state's share of the House stays where it is.
 

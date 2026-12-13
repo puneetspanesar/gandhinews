@@ -8,6 +8,7 @@ topics: [parliament, delimitation, census-2027]
 title: "Women's reservation explained: the 33% law is in force, so when will women actually get the seats?"
 standfirst: "The Nari Shakti Vandan Adhiniyam reserving a third of Lok Sabha and assembly seats for women came into force on April 16, 2026. A day later, the amendment meant to apply it in time for 2029 was defeated. What the law says, why it is not yet in effect, and what has to happen first."
 published: 2026-11-10T13:06:00+05:30
+updated: 2026-12-13T06:55:00+05:30
 shortAnswer: "The Constitution (106th Amendment) Act, 2023, the Nari Shakti Vandan Adhiniyam, reserves one-third of seats in the Lok Sabha, state assemblies and the Delhi assembly for women, including a third of the seats already reserved for Scheduled Castes and Tribes. It came into force on April 16, 2026, but the reservation can begin only after the first census after that date and a fresh delimitation of constituencies. On April 17, 2026, the 131st Amendment Bill, which would have allowed delimitation on the 2011 census and an earlier start, won 298 votes to 230 in the Lok Sabha, short of the two-thirds needed. Census 2027 is now under way, so the quota depends on its results and the delimitation that follows."
 hero:
   need: "The new Parliament building in New Delhi, where the women's reservation law was passed"
@@ -69,6 +70,8 @@ verification:
     - "The Akali Dal's August 2026 call for the women's quota bill linked to delimitation from The Week; whether the government has introduced a fresh bill since was not confirmed."
     - "Rajya Sabha and legislative councils: not covered by the law as described in the sources; the copy says it applies to the Lok Sabha and the assemblies."
 ---
+
+**Update, December 13, morning:** President Droupadi Murmu [gave assent on December 12](/elections/president-assent-107th-amendment-delimitation-womens-reservation-law/) to the amendment and its two companion bills. The amendment is now the Constitution (One Hundred and Seventh Amendment) Act, 2026. It takes effect on a date the Centre notifies, and new seats apply only to general elections held after a Delimitation Commission publishes its final orders.
 
 **India has a law reserving a third of its legislative seats for women. It is not yet being applied.** The Constitution (106th Amendment) Act, 2023, known as the Nari Shakti Vandan Adhiniyam, came into force on April 16, 2026. But the reservation itself can begin only after two things happen: a new census, and a fresh delimitation of constituencies based on it. An attempt to speed that up failed in the Lok Sabha the next day.
 

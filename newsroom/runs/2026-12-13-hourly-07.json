@@ -1,0 +1,24 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-13T06:42:53+05:30",
+ "end": "2026-12-13T07:05:30+05:30",
+ "summary": "Morning edition: President signs delimitation package; India-Canada CEPA talks concluded",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "homepage",
+   "why": "Lead picture of President Murmu cropped through her head and glasses on desktop",
+   "done": "Re-cut the 1280 and 640 files from the full official portrait as a head-and-shoulders frame with the wall extended at the sides; whole head and face now inside the frame"
+  },
+  {
+   "id": "homepage",
+   "why": "Under-lead links repeated the delimitation running story (first editor)",
+   "done": "Lead's related list changed to the two explainers; the December 12 ratification piece no longer sits under the lead"
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

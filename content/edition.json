@@ -1,14 +1,11 @@
 {
   "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
-  "lead": "delimitation-amendment-clears-14-states-18-ratify-kerala-rejects",
+  "lead": "president-assent-107th-amendment-delimitation-womens-reservation-law",
   "top": [
+    "india-canada-cepa-negotiations-concluded-ottawa-modi-carney",
+    "supreme-court-bank-pensioners-rbi-pension-updation-1993-settlement",
     "supreme-court-reserves-order-sohrabuddin-acquittal-appeal-92-hostile-witnesses",
     "supreme-court-moves-twisha-sharma-trial-delhi-bail-giribala-singh",
-    "rbi-draft-nbfc-trusts-trustees-prior-approval-explained",
-    "supreme-court-bank-pensioners-rbi-pension-updation-1993-settlement",
-    "allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn",
-    "us-h1b-wage-rule-final-level-one-34th-percentile-february-2027",
-    "all-india-judicial-service-explained-cji-surya-kant-district-judges",
-    "thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission"
+    "rbi-draft-nbfc-trusts-trustees-prior-approval-explained"
   ]
 }

@@ -8,7 +8,7 @@ topics: [delimitation, parliament]
 title: "Delimitation amendment: 18 assemblies have ratified it, past the 14 states it needs. What happens next"
 standfirst: "The Constitution (132nd Amendment) Bill changes how states are represented in Parliament and how the President is elected. Parliament finished with it on December 3, when the Rajya Sabha passed it by 177 votes to 65. Under Article 368, it now goes to the states: at least half of them must pass a resolution before it can go to the President. Bihar, Andhra Pradesh, Madhya Pradesh, Assam, Manipur and Maharashtra moved ratification resolutions on December 7, and more states are reported to be lined up, most of them by December 11."
 published: 2026-12-03T07:10:00+05:30
-updated: 2026-12-12T12:57:00+05:30
+updated: 2026-12-13T06:55:00+05:30
 shortAnswer: "Yes. By December 11, 18 of the 28 state assemblies had ratified it, four more than needed; Kerala rejected it and Nagaland sent it to a committee, and it now goes to the President. Because the bill changes Articles 54 and 55 on the President's election and the number of seats each state gets in the Lok Sabha, Article 368 requires it to be ratified by the legislatures of at least half the states, which today means 14 of 28, before it is sent to the President. The Constitution sets no deadline; when the GST amendment went through the same step in 2016, 17 states ratified it within a month."
 hero:
   need: "A state legislative assembly chamber in session"
@@ -90,6 +90,8 @@ verification:
     - "16 states named: Bihar, Assam, Andhra Pradesh, Manipur, Madhya Pradesh, Chhattisgarh, Rajasthan, Meghalaya, Odisha, Gujarat, Goa, Sikkim, Uttar Pradesh (13 by December 11), Arunachal Pradesh, Tripura, Nagaland; 14 needed. Gandhi News count."
     - "The Constitution does not say what majority a ratifying resolution needs or set a time limit; the copy says only that."
 ---
+
+**Update, December 13, morning:** President Droupadi Murmu [gave assent on December 12](/elections/president-assent-107th-amendment-delimitation-womens-reservation-law/) to the amendment and its two companion bills. The amendment is now the Constitution (One Hundred and Seventh Amendment) Act, 2026. It takes effect on a date the Centre notifies, and new seats apply only to general elections held after a Delimitation Commission publishes its final orders.
 
 **Update, December 12, midday:** The amendment has [cleared the 14-state bar](/elections/delimitation-amendment-clears-14-states-18-ratify-kerala-rejects/). Gujarat, West Bengal and Uttarakhand ratified it on December 10, taking the count to 14, and Sikkim, Tripura, Haryana and Rajasthan followed on December 11, making 18. Kerala became the first assembly to reject it, Nagaland referred it to a select committee, and Delhi, a Union territory, passed it without counting towards the total. It now goes to the President.
 

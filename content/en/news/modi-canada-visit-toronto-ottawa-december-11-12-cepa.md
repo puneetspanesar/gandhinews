@@ -8,6 +8,7 @@ topics: []
 title: "Modi will be in Toronto on December 11 and Ottawa on December 12, and Canada says the two leaders will work to finish the trade deal"
 standfirst: "Prime Minister Mark Carney's office has set out the itinerary of the first bilateral visit by an Indian Prime Minister to Canada since 2015. The Comprehensive Economic Partnership Agreement, under negotiation since March, is the main item; no text has been published and neither side has said the deal is ready to sign."
 published: 2026-12-06T06:55:00+05:30
+updated: 2026-12-13T06:55:00+05:30
 location: New Delhi
 follows: india-canada-cepa-sixth-round-concludes-goyal-sidhu
 development: "On December 4 the Prime Minister of Canada's office announced that Narendra Modi will visit Toronto on December 11 and Ottawa on December 12, and that the leaders will work to finalise the India-Canada CEPA."
@@ -67,6 +68,8 @@ verification:
     - "India's MEA had not issued its own announcement of the itinerary when this was written (searched December 6, morning); India's High Commission had announced the December 11 and 12 dates in October."
     - "The three closed services chapters and the potash language are from ThePrint (November 13, government sources), attributed as reported."
 ---
+
+**Update, December 13, morning:** India and Canada [announced the conclusion of CEPA negotiations](/world/india-canada-cepa-negotiations-concluded-ottawa-modi-carney/) in Ottawa on December 12. The agreement has not yet been signed.
 
 **Update, December 8:** India has now published [the full programme of the tour](/world/modi-four-nation-tour-prague-g20-miami-brussels-eu-trade-deal/), which also takes in Prague, the G20 summit in Miami and Brussels.
 
