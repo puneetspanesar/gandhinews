@@ -1,0 +1,24 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-14T12:43:04+05:30",
+ "end": "2026-12-14T13:17:32+05:30",
+ "summary": "Midday edition: Chinakuri colliery explosion, WPI 11.92% in November, India-Canada joint statement update",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "india-canada-cepa-negotiations-concluded-ottawa-modi-carney",
+   "why": "Main picture is a file portrait of Mark Carney alone. The story is India and Canada concluding the CEPA, with Modi witnessing the declaration and Piyush Goyal giving India's terms; the hero brief itself asks for Modi. Showing only the Canadian side on an Indian site does not show who the headline is about.",
+   "done": "Replaced the Carney portrait with the PMO's photo of Narendra Modi and Mark Carney in Ottawa on December 12, 2026 (Wikimedia Commons, GODL-India), registered with one_photo.py; alt text updated in both languages."
+  },
+  {
+   "id": "homepage",
+   "why": "four-card row uneven: only the first card had a standfirst",
+   "done": "HomeA.astro now shows the standfirst on all four cards of that row, so the row ends level."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

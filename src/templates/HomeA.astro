@@ -147,7 +147,7 @@ const vclass = (d: any) => (d.factcheck ? `v-${verdictKey(d.factcheck.verdict)}`
     </div>
 
     {four.length === 4 && <section class="a-four" aria-label={hi ? 'और खबरें' : 'More stories'}>
-      {four.map((x: any, i: number) => <a href={x.href}><Pic id={x.id} lang={lang} /><div><span class="a-k">{lab(x.d)}</span><h3>{x.d.title}</h3>{i === 0 && <p>{whole(x.d.standfirst, 110)}</p>}</div></a>)}
+      {four.map((x: any, i: number) => <a href={x.href}><Pic id={x.id} lang={lang} /><div><span class="a-k">{lab(x.d)}</span><h3>{x.d.title}</h3><p>{whole(x.d.standfirst, 110)}</p></div></a>)}
     </section>}
   </div>
 

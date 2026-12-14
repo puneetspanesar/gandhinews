@@ -8,6 +8,7 @@ topics: []
 title: "India and Canada close their trade deal talks in Ottawa: duty-free entry for nearly all Indian exports, with dairy kept out"
 standfirst: "Narendra Modi and Mark Carney witnessed a declaration on December 12 that negotiations on the Comprehensive Economic Partnership Agreement are complete. Nothing has been signed yet. Commerce Minister Piyush Goyal says legal review and translation will take a couple of months, and the deal could take effect in four to five months."
 published: 2026-12-13T06:56:00+05:30
+updated: 2026-12-14T13:10:00+05:30
 location: New Delhi
 follows: modi-canada-visit-toronto-ottawa-december-11-12-cepa
 development: "On December 12 in Ottawa, India and Canada announced the conclusion of negotiations on the CEPA, with the two Prime Ministers witnessing the exchange of a declaration."
@@ -19,8 +20,8 @@ keyPoints:
 hero:
   need: "Prime Minister Narendra Modi, who witnessed the declaration in Ottawa with Mark Carney"
   suggested_source: "Mark Carney"
-  subjects: ["Mark Carney"]
-  alt: "Canadian Prime Minister Mark Carney (file photo)"
+  subjects: ["Narendra Modi", "Mark Carney"]
+  alt: "Narendra Modi and Mark Carney in Ottawa on December 12, 2026"
   overlay:
     value: "CEPA talks concluded in Ottawa"
 related: [modi-canada-visit-toronto-ottawa-december-11-12-cepa, india-canada-cepa-sixth-round-concludes-goyal-sidhu]
@@ -53,6 +54,11 @@ sources:
     date: 2026-12-13
     url: "https://www.tribuneindia.com/news/usa-news/in-none-of-agreements-india-compromised-piyush-goyal-on-protection-of-farmers-interests-in-india-canada-cepa"
     primary: false
+  - title: "India-Canada Joint Statement"
+    publisher: "Press Information Bureau, Prime Minister's Office"
+    date: 2026-12-13
+    url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2349042"
+    primary: true
 verification:
   status: approved
   notes:
@@ -61,6 +67,7 @@ verification:
     - "India's side: we did not find a December 12 Indian government release on the conclusion in this run. Goyal's figures and quotes are from ANI's report from Ottawa, carried by The Tribune, and are attributed to him. Goyal is reported to have given both 'nearly 98%' of tariff lines and 'over 97%' duty-free on entry into force; the copy gives both as his. Canada's own figure is a share of trade, not of tariff lines, so the two are not the same measure and the copy says so."
     - "Background on the March launch and the end-2026 target: PIB joint statements of March 2 and May 29, 2026, both opened in this run."
     - "Nothing in any source says the agreement was signed. The copy says it has not been."
+    - "Update, December 14, 2026: the India-Canada Joint Statement issued by the Prime Minister's Office on December 13, 2:38 pm (PIB release ID 2349042), opened and read in full this run. It is the source for annual summits, the NSA-led Nuclear Cooperation Working Group, the 50% two-way investment goal for 2031, the bilateral investment treaty discussion, the CAD 110 billion Canadian investment figure, the ISRO-CSA letter of intent, the civil aviation MoU, the FSSAI-CFIA food safety MoU, the Oil India-PTRC agreement and Carney's 2027 visit. The statement does not count the agreements; a number circulating in reports (21) is not used."
 ---
 
 **India and Canada have finished negotiating a trade agreement.** On Saturday, December 12, in Ottawa, Prime Minister Narendra Modi and Canada's Prime Minister Mark Carney witnessed the exchange of a declaration announcing the conclusion of talks on the Comprehensive Economic Partnership Agreement (CEPA), the main business of the first bilateral visit to Canada by an Indian Prime Minister since 2015.
@@ -72,6 +79,12 @@ verification:
 Carney's office said the leaders announced **"the successful conclusion of negotiations"**. Once implemented, it said, the agreement would cut tariff and non-tariff barriers on **more than 95% of trade** between the two countries, and it set the goal of doubling two-way trade to C$70 billion by 2030, from just over C$30 billion now. India was Canada's seventh-largest trading partner in goods and services in 2025, the release said.
 
 The trade deal came with a set of other arrangements. The release lists a **Joint Security Task Force** on transnational crime, drugs and cyber threats; a General Security of Information Agreement to exchange classified information, which it says opens the way to defence purchases; a Defence Cooperation Arrangement; and a customs agreement against fraud and drug smuggling. A **Migration and Mobility Partnership Arrangement** is meant to curb fraud and irregular migration while keeping legal routes open "within Canada's planned immigration levels". Canada also renewed a nuclear cooperation working group and tabled the International Solar Alliance's framework agreement in its Parliament, a step towards joining.
+
+## What India's joint statement adds
+
+The Prime Minister's Office released the two leaders' joint statement on December 13. Beyond the trade deal, it records that the two countries will **hold annual summits**, alternately in India and Canada, and that Modi will host Carney in India in 2027. It sets a goal of a **50% increase in two-way investment by 2031**, puts existing Canadian investment in India at about CAD 110 billion, and says the two sides discussed starting talks on a bilateral investment treaty.
+
+The statement revives the bilateral Nuclear Cooperation Working Group, now **"to be led by the National Security Advisors"**, to look at small modular reactors and other civil nuclear work. It also welcomes a letter of intent between ISRO and the Canadian Space Agency, a civil aviation MoU, a food safety MoU between FSSAI and its Canadian counterpart, and an agreement between Oil India and Canada's Petroleum Technology Research Centre. On migration, it says Canada intends to streamline visas for eligible students at a select group of institutions and to set up a pilot for trusted business visitors.
 
 ## What Goyal says India gets, and what it kept out
 

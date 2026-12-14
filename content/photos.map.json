@@ -5614,12 +5614,12 @@
   "src800": "/photos/o-india-canada-cepa-negotiations-concluded-ottawa-modi-carney-640.jpg",
   "width": 1280,
   "height": 853,
-  "srcWidth": 2534,
-  "credit": "Photo: Lea-Kim / Wikimedia Commons",
-  "licence": "CC BY-SA 4.0",
-  "alt": "Mark Carney (file photo)",
-  "alt_hi": "मार्क कार्नी (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Mark_Carney_neutral_background_(blue).png",
+  "srcWidth": 2200,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Narendra Modi and Mark Carney in Ottawa on December 12, 2026",
+  "alt_hi": "12 दिसंबर 2026 को ओटावा में नरेंद्र मोदी और मार्क कार्नी",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister_of_Bharat,_Shri_Narendra_Damodardas_Modi_and_the_Prime_Minister_of_Canada,_Mr._Mark_J._Carney.jpg",
   "cut": false
  },
  "umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16": {
@@ -5752,5 +5752,74 @@
    "subj": "ffe7c3c3e7e7d181",
    "credit": "Photo: Government of India / Wikimedia Commons"
   }
+ },
+ "wpi-inflation-november-2026-11-92-per-cent-fuel-power": {
+  "id": "o-wpi-inflation-november-2026-11-92-per-cent-fuel-power",
+  "src": "/photos/o-wpi-inflation-november-2026-11-92-per-cent-fuel-power-1280.jpg",
+  "src800": "/photos/o-wpi-inflation-november-2026-11-92-per-cent-fuel-power-640.jpg",
+  "width": 1280,
+  "height": 592,
+  "srcWidth": 4128,
+  "credit": "Photo: Ganesh Dhamodkar / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "A motorcyclist fills up at a petrol pump near Nagpur (file photo)",
+  "alt_hi": "नागपुर के पास एक पेट्रोल पंप पर ईंधन भरवाता मोटरसाइकिल सवार (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Bharat_Petroleum_Petrol_Pump_near_Nagpur.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-wpi-inflation-november-2026-11-92-per-cent-fuel-power-1280.jpg",
+   "src800": "/photos/t-wpi-inflation-november-2026-11-92-per-cent-fuel-power-640.jpg",
+   "cutout": false,
+   "with": [
+    "8th-pay-commission-explained-salary-pension-fitment-factor"
+   ],
+   "kind": "photo",
+   "subj": "fcfc7c1c3c2da480",
+   "credit": "Photos: Ganesh Dhamodkar / Wikimedia Commons; Pinakpani / Wikimedia Commons"
+  }
+ },
+ "chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners": {
+  "id": "s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners",
+  "src": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-en-3x2-1280.jpg",
+  "src800": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: About 40 to 50 miners trapped after an explosion",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: विस्फोट के बाद करीब 40 से 50 खनिक फंसे",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-hi-3x2-1280.jpg",
+    "src800": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-en-t-1280.jpg",
+    "src800": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-hi-t-1280.jpg",
+    "src800": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-en-1280.jpg",
+    "src800": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-hi-1280.jpg",
+    "src800": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-hi-640.jpg"
+   }
+  },
+  "ihash": "42ab746b2796",
+  "nophoto": "no free photo of Chinakuri No. 3 Colliery or an underground mine in the Raniganj coalfield; PIB (pibmine), quick_photo 'coal mine', finder n13 (Raniganj, Asansol, ECL: only opencast pits and an unrelated temple)"
  }
 }
