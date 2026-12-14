@@ -5821,5 +5821,77 @@
   },
   "ihash": "42ab746b2796",
   "nophoto": "no free photo of Chinakuri No. 3 Colliery or an underground mine in the Raniganj coalfield; PIB (pibmine), quick_photo 'coal mine', finder n13 (Raniganj, Asansol, ECL: only opencast pits and an unrelated temple)"
+ },
+ "tamil-nadu-withdraws-supreme-court-appeal-periyar-statue-thanjavur-temple-land": {
+  "id": "o-tamil-nadu-withdraws-supreme-court-appeal-periyar-statue-thanjavur-temple-land",
+  "src": "/photos/o-tamil-nadu-withdraws-supreme-court-appeal-periyar-statue-thanjavur-temple-land-1280.jpg",
+  "src800": "/photos/o-tamil-nadu-withdraws-supreme-court-appeal-periyar-statue-thanjavur-temple-land-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 2429,
+  "credit": "Photo: Thamizhpparithi Maari / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "A statue of Periyar E.V. Ramasamy at Arasampattu, Kallakurichi district, Tamil Nadu (file photo)",
+  "alt_hi": "कल्लकुरिची ज़िले के अरसमपट्टु में पेरियार ई.वी. रामासामी की मूर्ति (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Periyar_State_of_Arasampattu.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-tamil-nadu-withdraws-supreme-court-appeal-periyar-statue-tha-1280.jpg",
+   "src800": "/photos/t-tamil-nadu-withdraws-supreme-court-appeal-periyar-statue-tha-640.jpg",
+   "cutout": false,
+   "with": [
+    "sc-cases-tracker",
+    "churches-council-supreme-court-madras-high-court-christianity-remarks",
+    "supreme-court-notice-kerala-judge-anticipatory-bail-kochi-mercedes-crash"
+   ],
+   "kind": "photo",
+   "subj": "fffec0c0c0800000",
+   "credit": "Photos: Thamizhpparithi Maari / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Yercaud-elango / Wikimedia Commons"
+  }
+ },
+ "supreme-court-notice-kerala-judge-anticipatory-bail-kochi-mercedes-crash": {
+  "id": "r-supreme-court-notice-kerala-judge-anticipatory-bail-kochi-mercedes-crash",
+  "src": "/photos/r-supreme-court-notice-kerala-judge-anticipatory-bail-kochi-mercedes-crash-1280.jpg",
+  "src800": "/photos/r-supreme-court-notice-kerala-judge-anticipatory-bail-kochi-mercedes-crash-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Photo: Subhashish Panigrahi / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "The Supreme Court of India, New Delhi (file photo)",
+  "alt_hi": "भारत का सुप्रीम कोर्ट, नई दिल्ली (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India.jpg",
+  "cut": false
+ },
+ "supreme-court-bengaluru-civic-polls-february-15-sec-affidavit": {
+  "id": "o-supreme-court-bengaluru-civic-polls-february-15-sec-affidavit",
+  "src": "/photos/o-supreme-court-bengaluru-civic-polls-february-15-sec-affidavit-1280.jpg",
+  "src800": "/photos/o-supreme-court-bengaluru-civic-polls-february-15-sec-affidavit-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 4160,
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Surya Kant (file photo)",
+  "alt_hi": "सूर्यकांत (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Justice_Surya_Kant.jpg",
+  "cut": {
+   "src": "/photos/cut-o-supreme-court-bengaluru-civic-polls-february-15-sec-affidavit-1280.webp",
+   "src800": "/photos/cut-o-supreme-court-bengaluru-civic-polls-february-15-sec-affidavit-640.webp",
+   "width": 1213,
+   "height": 850
+  },
+  "treated": {
+   "src": "/photos/t-supreme-court-bengaluru-civic-polls-february-15-sec-affidavi-1280.jpg",
+   "src800": "/photos/t-supreme-court-bengaluru-civic-polls-february-15-sec-affidavi-640.jpg",
+   "cutout": true,
+   "with": [
+    "sc-cases-tracker",
+    "supreme-court-moves-twisha-sharma-trial-delhi-bail-giribala-singh",
+    "ladakh-hill-council-results-congress-largest-party-eight-councils"
+   ],
+   "kind": "photo",
+   "subj": "efcfc7c7c7c78118",
+   "credit": "Photos: Supreme Court of India / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Pinakpani / Wikimedia Commons; Election Commission of India / Wikimedia Commons"
+  }
  }
 }

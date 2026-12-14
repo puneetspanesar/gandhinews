@@ -11,7 +11,7 @@ published: 2026-12-13T18:05:00+05:30
 updated: 2026-12-13T18:05:00+05:30
 location: New Delhi
 keyPoints:
-  - "The Supreme Court's cause list for December 15, 2026 puts the **National Council of Churches in India's petition at item 11 before Chief Justice Surya Kant's bench**, with Justices Joymalya Bagchi and V. Mohana."
+  - "The Supreme Court's cause list for December 15, 2026, puts the **National Council of Churches in India's petition at item 11 before Chief Justice Surya Kant's bench**, with Justices Joymalya Bagchi and V. Mohana."
   - "The council, which was not a party in the High Court, seeks to have **remarks on Christianity and Christian institutions expunged** from an October 6 judgment of the Madurai Bench, and a stay of the judgment in the meantime."
   - "The judgment, by Justices G.R. Swaminathan and M.D. Sumathi, said: **\"Unlike Hinduism which is inclusive, the Abrahamic religions are inherently exclusive.\"**"
   - "The bench upheld the Home Ministry's refusal of **FCRA registration to a Zen meditation trust in Kodaikanal** because the trust had not declared itself religious. The council says it is not challenging that outcome."
@@ -62,7 +62,7 @@ verification:
     - "The cause list names the bench as 'Hon'ble the Chief Justice'; Surya Kant is Chief Justice as reported in the law reports used for this piece and our earlier pieces."
 ---
 
-The National Council of Churches in India has asked the Supreme Court to **remove a set of remarks about Christianity and Christian institutions** from an October judgment of the Madras High Court, and the matter will be heard on Monday, December 15, 2026, by the Chief Justice's bench.
+The National Council of Churches in India has asked the Supreme Court to **remove a set of remarks about Christianity and Christian institutions** from an October judgment of the Madras High Court, and the matter will be heard on Tuesday, December 15, 2026, by the Chief Justice's bench.
 
 The court's cause list for that day puts the petition, filed under diary number 67730 of 2026, at item 11 before **Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana**, sitting at 10:30 am. The Union of India, through the Deputy Director (FCRA) of the Home Ministry, is the first respondent. The list shows a caveat already entered on the other side, which means the court will hear that side before passing any order.
 

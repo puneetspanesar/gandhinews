@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "सुप्रीम कोर्ट के बड़े मामलों का ट्रैकर",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "compiled_by": "गांधी न्यूज़ संपादकीय डेस्क",
     "status_values": [
       "pending",
@@ -1205,6 +1205,39 @@
         }
       ],
       "notes": "आदेश 11 दिसंबर 2026 को डेस्क ने पढ़ा।"
+    },
+    {
+      "id": "bengaluru-civic-polls",
+      "case": "कर्नाटक राज्य बनाम एम. शिवराजू और अन्य, एसएलपी (सी) संख्या 15181-15183/2020 (बेंगलुरु के पाँच सिटी कॉरपोरेशन के चुनाव)",
+      "issue": "ग्रेटर बेंगलुरु गवर्नेंस एक्ट के तहत बने पाँच सिटी कॉरपोरेशन के चुनाव कब होंगे; बेंगलुरु में 2020 से कोई चुनी हुई परिषद नहीं है।",
+      "bench_size": 3,
+      "bench": "मुख्य न्यायाधीश सूर्यकांत, जस्टिस जॉयमाल्य बागची और जस्टिस वी. मोहना",
+      "status": "pending",
+      "status_text": "16 दिसंबर 2026 तक हलफ़नामे में चुनाव कार्यक्रम",
+      "last_date": "2026-12-14",
+      "last_event": "कोर्ट ने दिसंबर 2026 की समय सीमा से आगे जाने की राज्य चुनाव आयोग की माँग को 'टालमटोल की चालें' कहा और 15 फ़रवरी 2027 को आख़िरी हद बताया।",
+      "next_step": "राज्य चुनाव आयोग 16 दिसंबर 2026 तक पूरे चुनाव कार्यक्रम का हलफ़नामा, आयुक्त के वचन के साथ, दाख़िल करे।",
+      "sources": [
+        {
+          "title": "Office report dated December 8, 2026, SLP (C) Nos. 15181-15183 of 2020, The State of Karnataka v. M. Shivaraju and Others",
+          "publisher": "Supreme Court of India",
+          "date": "2026-12-08",
+          "url": "https://api.sci.gov.in/officereport/2020/27278/27278_2020_2026-12-09.pdf"
+        },
+        {
+          "title": "Daily cause list for December 14, 2026, Chief Justice's Court, item 18",
+          "publisher": "Supreme Court of India",
+          "date": "2026-12-12",
+          "url": "https://api.sci.gov.in/jonew/cl/2026-12-14/M_J_1.pdf"
+        },
+        {
+          "title": "BBMP Elections: Supreme Court reluctant to extend deadline beyond Feb 15, asks Karnataka SEC to submit poll schedule by Dec 16",
+          "publisher": "LiveLaw",
+          "date": "2026-12-14",
+          "url": "https://www.livelaw.in/top-stories/bbmp-elections-supreme-court-reluctant-to-extend-deadline-beyond-feb-15-asks-karnataka-sec-to-submit-poll-schedule-by-dec-16-562427"
+        }
+      ],
+      "notes": "ऑफ़िस रिपोर्ट और वाद सूची 14 दिसंबर 2026 को डेस्क ने पढ़ी; 14 दिसंबर का लिखित आदेश तब तक ऑनलाइन नहीं था।"
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-14T17:43:02+05:30",
+ "end": "2026-12-14T18:05:08+05:30",
+ "summary": "Evening edition: Bengaluru civic polls deadline, Periyar statue appeal withdrawn",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "supreme-court-notice-kerala-judge-anticipatory-bail-kochi-mercedes-crash",
+   "kind": "other",
+   "why": "Breaks owner rule 15. (a)/(b) The only primary source is the daily cause list, which the text uses only to say the petition was item 4. Everything the piece reports (the notice, the January 19 date, the golden-hour arguments, the nameplate, the reply from the judge's counsel) comes from LiveLaw, Bar and Bench and Onmanorama, so the piece is a rewrite of the law reports. No order, petition or High Court bail order was read. (d) Issuing notice with a return date is a procedural step that would not make the front page of The Hindu or The Indian Express today.",
+   "fix": "Take it off the site. Publish only when the Supreme Court's written order of December 14 or the Kerala High Court's November 5 bail order has been obtained, read and used. Until then, add one line to the Supreme Court cases tracker."
+  }
+ ],
+ "fixed_by_run": [
+  {
+   "id": "supreme-court-bengaluru-civic-polls-february-15-sec-affidavit",
+   "why": "Main picture is a generic skyline of Bengaluru seen from Varthur (sky fills two-thirds of the frame). It is a stand-in for the story, which is about the Supreme Court, Chief Justice Surya Kant's bench, ordering the Karnataka State Election Commission to file a poll schedule. A calm skyline shows neither the actor nor the subject (rules 1 and 3).",
+   "done": "Replaced the skyline with the library portrait of Chief Justice Surya Kant (Supreme Court of India, GODL-India) via one_photo.py --person; hero need, subjects and alt updated in both languages."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
