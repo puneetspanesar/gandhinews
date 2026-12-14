@@ -18,9 +18,9 @@ keyPoints:
   - "The text still needs **legal review, translation and Cabinet approval** on both sides. Goyal expects it to take effect in four to five months."
 hero:
   need: "Prime Minister Narendra Modi, who witnessed the declaration in Ottawa with Mark Carney"
-  suggested_source: "Narendra Modi"
-  subjects: ["Narendra Modi"]
-  alt: "Prime Minister Narendra Modi (file photo)"
+  suggested_source: "Mark Carney"
+  subjects: ["Mark Carney"]
+  alt: "Canadian Prime Minister Mark Carney (file photo)"
   overlay:
     value: "CEPA talks concluded in Ottawa"
 related: [modi-canada-visit-toronto-ottawa-december-11-12-cepa, india-canada-cepa-sixth-round-concludes-goyal-sidhu]

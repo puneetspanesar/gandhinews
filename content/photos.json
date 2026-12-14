@@ -2488,16 +2488,6 @@
   "page": "https://commons.wikimedia.org/wiki/File:Droupadi_Murmu_official_portrait.jpg"
  },
  {
-  "id": "o-india-canada-cepa-negotiations-concluded-ottawa-modi-carney",
-  "articleId": "india-canada-cepa-negotiations-concluded-ottawa-modi-carney",
-  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
-  "licence": "GODL-India",
-  "alt": "Narendra Modi (file photo)",
-  "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi.jpg"
- },
- {
   "id": "o-umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16",
   "articleId": "umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16",
   "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Umar_Khalid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -2536,5 +2526,25 @@
   "alt": "The Madras High Court building in Chennai (file photo)",
   "alt_hi": "चेन्नई में मद्रास हाईकोर्ट की इमारत (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Madras_High_Court-2-North_fort_road-chennai-India.jpg"
+ },
+ {
+  "id": "o-g20-miami-summit-explained-doral-what-india-wants",
+  "articleId": "g20-miami-summit-explained-doral-what-india-wants",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Official_portrait_of_the_Prime_Minister_Narendra_Modi%2C_November_2020_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credit": "Photo: Government of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Prime Minister Narendra Modi (file photo)",
+  "alt_hi": "प्रधानमंत्री नरेंद्र मोदी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_the_Prime_Minister_Narendra_Modi,_November_2020_(cropped).jpg"
+ },
+ {
+  "id": "o-india-canada-cepa-negotiations-concluded-ottawa-modi-carney",
+  "articleId": "india-canada-cepa-negotiations-concluded-ottawa-modi-carney",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Mark_Carney_neutral_background_%28blue%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credit": "Photo: Lea-Kim / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "Mark Carney (file photo)",
+  "alt_hi": "मार्क कार्नी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_Carney_neutral_background_(blue).png"
  }
 ]

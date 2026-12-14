@@ -19,9 +19,9 @@ keyPoints:
   - "पाठ को अभी दोनों तरफ **कानूनी जांच, अनुवाद और कैबिनेट की मंजूरी** चाहिए। गोयल को उम्मीद है कि यह चार से पांच महीने में लागू होगा।"
 hero:
   need: "प्रधानमंत्री नरेंद्र मोदी, जो ओटावा में मार्क कार्नी के साथ घोषणा के साक्षी बने"
-  suggested_source: "Narendra Modi"
-  subjects: ["Narendra Modi"]
-  alt: "प्रधानमंत्री नरेंद्र मोदी (फ़ाइल फ़ोटो)"
+  suggested_source: "Mark Carney"
+  subjects: ["Mark Carney"]
+  alt: "कनाडा के प्रधानमंत्री मार्क कार्नी (फ़ाइल फ़ोटो)"
   overlay:
     value: "ओटावा में सीईपीए वार्ता पूरी"
 related: [modi-canada-visit-toronto-ottawa-december-11-12-cepa, india-canada-cepa-sixth-round-concludes-goyal-sidhu]

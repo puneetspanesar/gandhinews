@@ -5614,12 +5614,12 @@
   "src800": "/photos/o-india-canada-cepa-negotiations-concluded-ottawa-modi-carney-640.jpg",
   "width": 1280,
   "height": 853,
-  "srcWidth": 672,
-  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
-  "licence": "GODL-India",
-  "alt": "Narendra Modi (file photo)",
-  "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi.jpg",
+  "srcWidth": 2534,
+  "credit": "Photo: Lea-Kim / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "Mark Carney (file photo)",
+  "alt_hi": "मार्क कार्नी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_Carney_neutral_background_(blue).png",
   "cut": false
  },
  "umar-khalid-sharjeel-imam-bail-pleas-special-bench-december-16": {
@@ -5723,6 +5723,34 @@
    "kind": "photo",
    "subj": "838303030363003f",
    "credit": "Photos: Yercaud-elango / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Vroomtrapit / Wikimedia Commons"
+  }
+ },
+ "g20-miami-summit-explained-doral-what-india-wants": {
+  "id": "o-g20-miami-summit-explained-doral-what-india-wants",
+  "src": "/photos/o-g20-miami-summit-explained-doral-what-india-wants-1280.jpg",
+  "src800": "/photos/o-g20-miami-summit-explained-doral-what-india-wants-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 3459,
+  "credit": "Photo: Government of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Prime Minister Narendra Modi (file photo)",
+  "alt_hi": "प्रधानमंत्री नरेंद्र मोदी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_the_Prime_Minister_Narendra_Modi,_November_2020_(cropped).jpg",
+  "cut": {
+   "src": "/photos/cut-o-g20-miami-summit-explained-doral-what-india-wants-1280.webp",
+   "src800": "/photos/cut-o-g20-miami-summit-explained-doral-what-india-wants-640.webp",
+   "width": 1000,
+   "height": 817
+  },
+  "treated": {
+   "src": "/photos/t-g20-miami-summit-explained-doral-what-india-wants-1280.jpg",
+   "src800": "/photos/t-g20-miami-summit-explained-doral-what-india-wants-640.jpg",
+   "cutout": true,
+   "with": [],
+   "kind": "photo",
+   "subj": "ffe7c3c3e7e7d181",
+   "credit": "Photo: Government of India / Wikimedia Commons"
   }
  }
 }
