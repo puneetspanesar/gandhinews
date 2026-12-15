@@ -5911,5 +5911,93 @@
    "width": 876,
    "height": 698
   }
+ },
+ "supreme-court-delimitation-law-challenge-january-6-third-chamber": {
+  "id": "s-supreme-court-delimitation-law-challenge-january-6-third-chamber",
+  "src": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-en-3x2-1280.jpg",
+  "src800": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Delimitation law challenged in court",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: परिसीमन कानून को अदालत में चुनौती",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-hi-3x2-1280.jpg",
+    "src800": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-en-t-1280.jpg",
+    "src800": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-hi-t-1280.jpg",
+    "src800": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-en-1280.jpg",
+    "src800": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-hi-1280.jpg",
+    "src800": "/photos/s-supreme-court-delimitation-law-challenge-january-6-third-chamber-hi-640.jpg"
+   }
+  },
+  "ihash": "1b681368900f",
+  "nophoto": "CJI Surya Kant's library portraits used December 14 (48-hour rule); no free photo of Justice Joymalya Bagchi; library, quick_photo, finder m13 and m13b"
+ },
+ "rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration": {
+  "id": "s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration",
+  "src": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-en-3x2-1280.jpg",
+  "src800": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: One family law for Rajasthan",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: राजस्थान के लिए एक पारिवारिक कानून",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-hi-3x2-1280.jpg",
+    "src800": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-en-t-1280.jpg",
+    "src800": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-hi-t-1280.jpg",
+    "src800": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-en-1280.jpg",
+    "src800": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-hi-1280.jpg",
+    "src800": "/photos/s-rajasthan-assembly-passes-uniform-civil-code-bill-live-in-registration-hi-640.jpg"
+   }
+  },
+  "ihash": "b38eabb87067",
+  "nophoto": "no free photo of Bhajan Lal Sharma; library, quick_photo, PIB pibucc, finder m13 (Assembly photo 677 px, too small)"
  }
 }

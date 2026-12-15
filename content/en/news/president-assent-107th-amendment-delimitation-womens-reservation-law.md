@@ -55,6 +55,8 @@ verification:
     - "Votes in Parliament (363 to 166 on December 1; 177 to 65 on December 3) are from our earlier reports, which linked the official records, and agree with Bar and Bench."
 ---
 
+**Update, December 15:** the Supreme Court will hear [the first challenge to the 107th Amendment and the Delimitation Act](/law/supreme-court-delimitation-law-challenge-january-6-third-chamber/) on January 6, 2027.
+
 **President Droupadi Murmu has signed the delimitation package into law.** On Saturday, December 12, she gave assent to the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill, the three bills Parliament passed in the first week of December to enlarge the Lok Sabha and the assemblies and to bring in reservation for women.
 
 The amendment is now the **Constitution (One Hundred and Seventh Amendment) Act, 2026**. It took its new number because Parliament changed the short title while passing it. The texts were published in the official gazette the same day, it has been reported.

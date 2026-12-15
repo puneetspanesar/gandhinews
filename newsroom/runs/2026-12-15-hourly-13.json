@@ -1,0 +1,19 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-15T12:43:11+05:30",
+ "end": "2026-12-15T13:03:30+05:30",
+ "summary": "Midday edition: Rajasthan passes UCC; SC lists delimitation law challenge for January 6",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "supreme-court-delimitation-law-challenge-january-6-third-chamber",
+   "why": "Main picture is a generic file photo of the Supreme Court building. The headline is a quote, 'we are not the third chamber of Parliament', spoken by Justice Joymalya Bagchi on a bench headed by CJI Surya Kant (the hero brief itself asks for Surya Kant). The person who spoke has to come first, so a building is a stand-in. The sheet also has no en/hi covers.",
+   "done": "Replaced the generic Supreme Court building photo with a drawn scene (543 and 850 seat chambers, the court, the hearing date, the Bagchi quote), registered NOPHOTO: CJI Surya Kant's library portraits are all inside the 48-hour reuse rule (used December 14) and no free photo of Justice Joymalya Bagchi exists (library, quick_photo, finder m13 and m13b; the only other 'Surya Kant' on Commons is a different person, blocklisted). Homepage: edition.json top re-pinned to three pictured pieces from the last 36 hours so no graphic sits beside the lead and economy has only the lead."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
