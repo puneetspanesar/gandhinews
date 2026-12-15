@@ -1,0 +1,41 @@
+{
+  "k1": {
+    "query": "Joymalya Bagchi",
+    "candidates": []
+  },
+  "k2": {
+    "query": "Justice Surya Kant",
+    "candidates": [
+      {
+        "n": 0,
+        "title": "File:Justice Surya Kant.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Justice_Surya_Kant.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Justice_Surya_Kant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 4160,
+        "height": 6240,
+        "licence": "GODL-India",
+        "author": "Supreme Court of India",
+        "credit": "https://main.sci.gov.in/chief-justice-judges",
+        "date": "2019-06-14 10:13:02",
+        "description": "Justice Surya Kant is a Judge of Supreme Court of India",
+        "thumb": "k2-0.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Justice_Surya_Kant.jpg/1600px-Justice_Surya_Kant.jpg"
+      },
+      {
+        "n": 1,
+        "title": "File:Surya Kant January 14.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Surya_Kant_January_14.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Surya_Kant_January_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 606,
+        "height": 434,
+        "licence": "CC BY-SA 3.0",
+        "author": "Rogers49",
+        "credit": "Photo taken at a public event to award Distinguished Alumni by DCE/DTU Previously published: No",
+        "date": "2014-01-11",
+        "description": "Photo of Surya Kant",
+        "thumb": "k2-1.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Surya_Kant_January_14.jpg"
+      }
+    ]
+  }
+}
