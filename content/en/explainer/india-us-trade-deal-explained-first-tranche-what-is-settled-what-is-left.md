@@ -66,6 +66,8 @@ verification:
     - "G20 Miami December 14 and 15 and a possible announcement are speculation in the sources, not confirmed by the Ministry of External Affairs."
 ---
 
+**Update, December 15, morning:** India and the US [announced the substantial conclusion of the interim trade agreement](/economy/india-us-interim-trade-agreement-concluded-miami-g20/) in Miami on December 14. The agreement takes effect only after the final text is signed, and the US tariff rate for Indian goods has not been published. The explainer below was written on November 15.
+
 ## What is being negotiated?
 
 **A bilateral trade agreement, to be signed in stages.** Talks began in early 2025. India and the United States announced a framework in early February 2026, under which Washington would cut its reciprocal tariff on Indian goods from 25% to 18% and drop an extra 25% duty tied to India's purchases of Russian oil. India said it would reduce or remove tariffs on selected American industrial and farm goods, with tree nuts, fruit, soybean oil, wine and spirits among the items named in reports.

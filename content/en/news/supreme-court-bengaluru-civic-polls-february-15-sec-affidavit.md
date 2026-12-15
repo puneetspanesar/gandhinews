@@ -12,9 +12,9 @@ updated: 2026-12-14T17:56:00+05:30
 location: New Delhi
 keyPoints:
   - "A bench of **Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana** heard the Karnataka State Election Commission's plea for more time on Monday, December 14, 2026."
-  - "The court told the commission to file an **affidavit with a full election schedule by December 16**, and indicated that February 15, 2027 is the furthest it will go."
+  - "The court told the commission to file an **affidavit with a full election schedule by December 16**, and indicated that February 15, 2027, is the furthest it will go."
   - "The commission said it needed about two months to split the **revised rolls from the Special Intensive Revision** into wards; the bench said the data had been supplied and called this \"delaying tactics\"."
-  - "On July 17, 2026 the court had ordered that elections to **all five city corporations** be held \"in all circumstances\" in December 2026."
+  - "On July 17, 2026, the court had ordered that elections to **all five city corporations** be held \"in all circumstances\" in December 2026."
 hero:
   need: "Chief Justice Surya Kant, who led the bench"
   suggested_source: "Surya Kant"
@@ -29,7 +29,7 @@ upcoming:
   hi: "बेंगलुरु चुनाव का कार्यक्रम सुप्रीम कोर्ट में जमा करने की आख़िरी तारीख़"
 seo:
   title: "SC wants Bengaluru civic poll schedule by December 16"
-  description: "The Supreme Court called the Karnataka State Election Commission's request for more time delaying tactics and set February 15, 2027 as the outer limit for Bengaluru's five corporations."
+  description: "The Supreme Court called the Karnataka State Election Commission's request for more time delaying tactics and set February 15, 2027, as the outer limit for Bengaluru's five corporations."
 sources:
   - title: "Office report dated December 8, 2026, SLP (C) Nos. 15181-15183 of 2020, The State of Karnataka v. M. Shivaraju and Others, with I.A. No. 350637/2026 of the State Election Commission, Karnataka"
     publisher: "Supreme Court of India"
@@ -59,14 +59,14 @@ sources:
 verification:
   status: approved
   notes:
-    - "Primary 1: the Supreme Court's office report of December 8, 2026 in SLP (C) 15181-15183/2020 (7 pages), downloaded and read this run. It quotes the July 17, 2026 order word for word, and lists the State Election Commission's I.A. 350637/2026 of November 13 and the State's I.A. 354336/2026 of November 17, both seeking more time."
+    - "Primary 1: the Supreme Court's office report of December 8, 2026, in SLP (C) 15181-15183/2020 (7 pages), downloaded and read this run. It quotes the July 17, 2026, order word for word, and lists the State Election Commission's I.A. 350637/2026 of November 13 and the State's I.A. 354336/2026 of November 17, both seeking more time."
     - "Primary 2: the daily cause list for December 14, 2026, downloaded and read this run: Chief Justice's Court (the Chief Justice, Justices Joymalya Bagchi and V. Mohana), Part B, item 18, only I.A. 350637/2026 and I.A. 354336/2026 listed."
     - "The written order of December 14 was not yet on the court's website when this was written. What was said in court is taken from two law reports and attributed as said in court."
     - "Conflict: the PTI report says the matter is next listed on December 16; LiveLaw gives only the December 16 affidavit deadline. The piece says the affidavit is due on December 16 and does not give a hearing date."
     - "The two reports differ on the commission's figure for a poll on old rolls (PTI: by January 31; LiveLaw: by December 31). The piece leaves that figure out."
 ---
 
-The Supreme Court on Monday, December 14, 2026 told the Karnataka State Election Commission to file an affidavit by December 16 setting out **a complete schedule for the Bengaluru civic elections**, and made it plain that it would not let the process run past February 15, 2027.
+The Supreme Court on Monday, December 14, 2026, told the Karnataka State Election Commission to file an affidavit by December 16 setting out **a complete schedule for the Bengaluru civic elections**, and made it plain that it would not let the process run past February 15, 2027.
 
 The bench of **Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana** was hearing two applications for more time: one filed by the commission on November 13 and one by the State of Karnataka on November 17, according to the court's office report. The court's last order, of July 17, 2026, had fixed December 2026 as the month for the vote.
 
@@ -94,4 +94,4 @@ Bengaluru, India's technology capital and one of its largest cities, has been **
 
 ## What happens next
 
-The commission must file its affidavit by December 16. If the schedule it gives ends by February 15, the court is likely to hold it to that; a later date would put the commission in front of a bench that has already called its reasons delaying tactics. Our [Supreme Court cases tracker](/tracker/sc-cases-tracker/) follows the case.
+The commission must file its affidavit by December 16. If the schedule it gives ends by February 15, the court is likely to hold it to that; a later date would put the commission in front of a bench that has already called its reasons delaying tactics. Our [Supreme Court cases tracker](/law/sc-cases-tracker/) follows the case.

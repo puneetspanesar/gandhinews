@@ -1,0 +1,13 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-15T06:44:03+05:30",
+ "end": "2026-12-15T07:10:55+05:30",
+ "summary": "Morning edition: India-US interim trade deal concluded leads",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": null,
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
