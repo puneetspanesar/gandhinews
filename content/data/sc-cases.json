@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Big Supreme Court cases tracker",
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "compiled_by": "Gandhi News editorial desk",
     "status_values": [
       "pending",
@@ -1167,6 +1167,60 @@
         }
       ],
       "notes": "Office report and cause list opened and read by the desk on December 14, 2026; the written order of December 14 was not yet online."
+    },
+    {
+      "id": "thiruparankundram-deepam-contempt",
+      "case": "In re: Dr Mahesh Kumar Aggarwal, IPS, Director General of Police, Tamil Nadu and Others, SMC(C) No. 5/2026 (arising from Hindu Dharma Parishad v. Union of India, W.P.(C) No. 1280/2025)",
+      "issue": "Whether Tamil Nadu's senior officers and the Thiruparankundram temple's trustees wilfully disobeyed the court's November 20 order to light the Karthigai lamp at the Deepathoon.",
+      "bench_size": 2,
+      "bench": "Justices Aravind Kumar and Vipul M. Pancholi",
+      "status": "pending",
+      "status_text": "Contempt hearing continues January 11, 2027",
+      "last_date": "2026-12-15",
+      "last_event": "The court said the officers were 'passing the buck', put the Chief Secretary's call records and messages in the custody of its Registrar (Judicial), ordered all files produced, discharged the Madurai SP and deferred any finding of guilt.",
+      "next_step": "Inspection of the records by two advocates for the contempt petitioners, then final arguments on the officials' culpability on January 11, 2027.",
+      "sources": [
+        {
+          "title": "Order of November 27, 2026 in W.P.(C) No. 1280/2025 and connected matters",
+          "publisher": "Supreme Court of India",
+          "date": "2026-11-27",
+          "url": "https://www.livelaw.in/pdf_upload/2026/11/27/705542025116076494order27-nov-2026-714740.pdf"
+        },
+        {
+          "title": "Thiruparankundram Contempt: Officers Passing The Buck, TN Govt Maintaining Silence Even Now, Supreme Court Slams Officials",
+          "publisher": "LiveLaw",
+          "date": "2026-12-15",
+          "url": "https://www.livelaw.in/top-stories/thiruparankundram-contempt-officers-passing-the-buck-tn-govt-maintaining-silence-even-now-supreme-court-slams-officials-562668"
+        }
+      ],
+      "notes": "November 27 order opened and read on December 15, 2026; the written order of December 15 was not yet online. Our report: /law/thiruparankundram-contempt-supreme-court-passing-the-buck-officials/"
+    },
+    {
+      "id": "madras-hc-christianity-remarks-expunction",
+      "case": "National Council of Churches in India v. Union of India and Another, Diary No. 67730/2026 (against remarks in Kanzeon Public Charitable Trust v. Union of India, CMA(MD) No. 1057 of 2026, Madras High Court)",
+      "issue": "Whether the Madras High Court's general remarks about Christianity and Christian institutions in an October 6, 2026 FCRA judgment should be struck out.",
+      "bench_size": 3,
+      "bench": "Chief Justice Surya Kant, Justices Joymalya Bagchi and V. Mohana",
+      "status": "pending",
+      "status_text": "Court says it will expunge the remarks under Article 142; adjourned to January 2027",
+      "last_date": "2026-12-15",
+      "last_event": "The bench said it would invoke Article 142 and not allow the general observations to stand, asked senior advocates to identify them as amici curiae, and adjourned the case without passing an order.",
+      "next_step": "Hearing in January 2027 (no date fixed), after the amici identify the remarks to be removed.",
+      "sources": [
+        {
+          "title": "Judgment of October 6, 2026, CMA(MD) No. 1057 of 2026",
+          "publisher": "Madras High Court",
+          "date": "2026-10-06",
+          "url": "https://www.livelaw.in/pdf_upload/2026/10/07/kanzeon-public-charitable-trust-v-union-of-india-704948.pdf"
+        },
+        {
+          "title": "Will Erase Madras High Court's General Comments About Christianity, Says Supreme Court",
+          "publisher": "LiveLaw",
+          "date": "2026-12-15",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-churches-council-plea-for-expunction-of-madras-high-court-remarks-on-christianity-conversion-562587"
+        }
+      ],
+      "notes": "High Court judgment opened and read on December 15, 2026; no written Supreme Court order from December 15 was online. Our report: /law/supreme-court-to-expunge-madras-high-court-christianity-remarks-article-142/"
     }
   ]
 }

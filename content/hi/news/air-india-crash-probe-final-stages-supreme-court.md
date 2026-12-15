@@ -9,6 +9,7 @@ topics: [supreme-court]
 title: "एयर इंडिया एआई171 हादसे की जांच 'अंतिम चरण' में, केंद्र ने सुप्रीम कोर्ट से मांगे दो से तीन हफ्ते"
 standfirst: "सॉलिसिटर जनरल तुषार मेहता ने बुधवार को प्रधान न्यायाधीश की अगुवाई वाली पीठ से कहा कि अहमदाबाद हादसे की अंतिम रिपोर्ट करीब है, जबकि सरकार का अपना अक्टूबर का लक्ष्य निकल चुका है। याचिकाकर्ताओं का कहना है कि रिपोर्ट अब भी सार्वजनिक नहीं है।"
 published: 2026-11-19T08:06:00+05:30
+updated: 2026-12-15T18:05:00+05:30
 location: नई दिल्ली
 keyPoints:
   - "केंद्र ने बुधवार को सुप्रीम कोर्ट से कहा कि जांच **\"अंतिम चरण\" (fag end)** में है और दो से तीन हफ्ते मांगे।"
@@ -40,6 +41,11 @@ seo:
   title: "एयर इंडिया हादसे की जांच अंतिम चरण में: केंद्र, सुप्रीम कोर्ट"
   description: "केंद्र ने 18 नवंबर को सुप्रीम कोर्ट से कहा कि अहमदाबाद के एआई171 हादसे की जांच अंतिम चरण में है और दो से तीन हफ्ते मांगे; याचिकाकर्ता रिपोर्ट सार्वजनिक चाहते हैं।"
 sources:
+  - title: "Interim Statement on the Progress of Investigation into the Accident Involving Air India Flight AI-171"
+    publisher: "Aircraft Accident Investigation Bureau"
+    date: 2026-06-12
+    url: "https://aaib.gov.in/What's%20New%20Assets/AAIB%20Interim%20Statement.pdf"
+    primary: true
   - title: "Probe into Air India crash in final stages, govt tells apex court"
     publisher: "The Hans India"
     date: 2026-11-19
@@ -70,11 +76,24 @@ sources:
     date: 2025-07-12
     url: "https://www.newsonair.gov.in/preliminary-report-of-investigation-into-air-india-plane-crash-reveals-fuel-supply-to-both-engines-was-cut-off-soon-after-takeoff"
     primary: true
+  - title: "Air India Plane Crash: Supreme Court Informed AAIB Investigation 'At The Final Leg'"
+    publisher: "LawBeat"
+    date: 2026-12-15
+    url: "https://lawbeat.in/top-stories/air-india-plane-crash-supreme-court-informed-aaib-investigation-at-the-final-leg-1660993"
+    primary: false
+  - title: "Air India Crash: Supreme Court Seeks Final Probe Report In Sealed Cover"
+    publisher: "OdishaBytes"
+    date: 2026-12-15
+    url: "https://odishabytes.com/air-india-crash-supreme-court-seeks-final-probe-report-in-sealed-cover/"
+    primary: false
 verification:
   status: approved
   notes:
+    - "December 15 update: AAIB interim statement of June 12, 2026 opened and read this run; the hearing of December 15 is from two reports of the hearing; the sealed-cover direction was first given on July 28, 2026 and repeated on December 15."
     - "Same notes as the English file."
 ---
+**अपडेट, 15 दिसंबर 2026:** केंद्र ने मंगलवार को इसी पीठ से कहा कि जांच **"आखिरी पड़ाव"** पर है और अनुरोध किया कि एएआईबी की रिपोर्ट जनवरी के दूसरे हफ्ते में अदालत तक पहुंचे, जबकि करीब एक महीने पहले उसने दो से तीन हफ्ते मांगे थे। पीठ ने अपने 28 जुलाई के निर्देश को दोहराया कि रिपोर्ट उसे **सीलबंद लिफाफे में** सौंपी जाए, कहा कि क्या सार्वजनिक होगा यह बाद में तय करेगी, और मामले को किसी गैर-विविध दिन सूचीबद्ध करने को कहा। हादसे की पहली बरसी पर 12 जून 2026 को जारी एएआईबी के अपने अंतरिम बयान में बस इतना कहा गया था कि जांच जारी है।
+
 केंद्र ने बुधवार, 18 नवंबर को सुप्रीम कोर्ट से कहा कि जून 2025 में अहमदाबाद में हुए एयर इंडिया हादसे की जांच लगभग पूरी हो चुकी है, और अदालत के मामले को दोबारा सुनने से पहले **दो से तीन हफ्ते और** मांगे। प्रधान न्यायाधीश सूर्य कांत की अगुवाई वाली पीठ के सामने सॉलिसिटर जनरल तुषार मेहता ने कहा, "We are at the fag end of the investigation" (हम जांच के अंतिम चरण में हैं)। पीठ ने सुनवाई टालने पर सहमति दे दी।
 
 260 लोगों की जान लेने वाले हादसे की स्वतंत्र जांच चाहने वाले याचिकाकर्ताओं ने तेजी की मांग की। अधिवक्ता प्रशांत भूषण ने अदालत से कहा कि **अंतिम रिपोर्ट अब भी सार्वजनिक नहीं हुई है** और जल्द सुनवाई का अनुरोध किया।

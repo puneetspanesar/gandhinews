@@ -5999,5 +5999,57 @@
   },
   "ihash": "b38eabb87067",
   "nophoto": "no free photo of Bhajan Lal Sharma; library, quick_photo, PIB pibucc, finder m13 (Assembly photo 677 px, too small)"
+ },
+ "supreme-court-to-expunge-madras-high-court-christianity-remarks-article-142": {
+  "id": "r-supreme-court-to-expunge-madras-high-court-christianity-remarks-article-142",
+  "src": "/photos/r-supreme-court-to-expunge-madras-high-court-christianity-remarks-article-142-1280.jpg",
+  "src800": "/photos/r-supreme-court-to-expunge-madras-high-court-christianity-remarks-article-142-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Photo: Yercaud-elango / Wikimedia Commons",
+  "licence": "CC BY 4.0",
+  "alt": "The Madras High Court building in Chennai (file photo)",
+  "alt_hi": "चेन्नई में मद्रास हाईकोर्ट की इमारत (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Madras_High_Court-2-North_fort_road-chennai-India.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-supreme-court-to-expunge-madras-high-court-christianity-rema-1280.jpg",
+   "src800": "/photos/t-supreme-court-to-expunge-madras-high-court-christianity-rema-640.jpg",
+   "cutout": false,
+   "with": [
+    "sc-cases-tracker",
+    "supreme-court-notice-kerala-judge-anticipatory-bail-kochi-mercedes-crash",
+    "allahabad-high-court-quashes-satyam-verma-nsa-detention-noida-dm-powers-withdrawn"
+   ],
+   "kind": "photo",
+   "subj": "838303030363003f",
+   "credit": "Photos: Yercaud-elango / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Vroomtrapit / Wikimedia Commons"
+  }
+ },
+ "air-india-ai171-supreme-court-aaib-report-sealed-cover": {
+  "id": "r-air-india-ai171-supreme-court-aaib-report-sealed-cover",
+  "src": "/photos/r-air-india-ai171-supreme-court-aaib-report-sealed-cover-1280.jpg",
+  "src800": "/photos/r-air-india-ai171-supreme-court-aaib-report-sealed-cover-640.jpg",
+  "width": 1280,
+  "height": 960,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "The tail section of the crashed Air India Flight 171 lodged in the hostel building in Ahmedabad (file photo)",
+  "alt_hi": "अहमदाबाद में हॉस्टल की इमारत में फंसा एयर इंडिया उड़ान 171 का पिछला हिस्सा (फाइल फोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_wreckage_of_the_crashed_Air_India_Flight_171_(cropped).jpg",
+  "cut": false
+ },
+ "thiruparankundram-contempt-supreme-court-passing-the-buck-officials": {
+  "id": "r-thiruparankundram-contempt-supreme-court-passing-the-buck-officials",
+  "src": "/photos/r-thiruparankundram-contempt-supreme-court-passing-the-buck-officials-1280.jpg",
+  "src800": "/photos/r-thiruparankundram-contempt-supreme-court-passing-the-buck-officials-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Photo: Mani chiral / Wikimedia Commons",
+  "licence": "CC BY 2.0",
+  "alt": "Thiruparankundram hill above the Subramaniaswamy temple, Madurai (file photo)",
+  "alt_hi": "मदुरै में सुब्रमण्यस्वामी मंदिर के ऊपर थिरुपरनकुंद्रम पहाड़ी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Thiruparankundram_Murugan_temple_and_rock_hill.jpg",
+  "cut": false
  }
 }

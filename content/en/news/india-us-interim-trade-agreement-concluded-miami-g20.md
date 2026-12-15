@@ -5,7 +5,7 @@ type: news
 section: economy
 format_label: "Economy / India-US trade"
 topics: []
-title: "India and the US conclude an interim trade deal in Miami: dairy and GM food kept out, a $500 billion purchase plan in"
+title: "India and the US conclude an interim trade deal in Miami: dairy and GM food kept out, a $500 billion purchase plan included"
 standfirst: "The two governments announced the substantial conclusion of the agreement on December 14, after Narendra Modi met Donald Trump at the G20 summit. The Commerce Ministry says it takes effect only after the final text is signed, and neither side has published the US tariff rate Indian goods will pay."
 published: 2026-12-15T06:58:00+05:30
 updated: 2026-12-15T06:58:00+05:30
@@ -55,7 +55,7 @@ verification:
     - "Primary: the Commerce Ministry release on PIB (release ID 2349658, posted 2:52 am IST, December 15, 2026), opened and read twice in this run. It is the source for 'substantial conclusion', the USD 500 billion by 2030 trade aim, the 2025 trade figures, the protected farm list, the export gains, the textiles, gems, toys and leather, auto parts, aircraft and generic drug lines, rebalancing, standards cooperation, the purchase intention and its conditions, and the Way Forward line on entry into force."
     - "Primary: USTR's statement of December 14, 2026, opened and read. Greer's lines on India eliminating or reducing tariffs on all US industrial goods and the $500 billion purchase commitment are quoted from it. USTR describes the purchase as a commitment; the Indian release says India 'intends to purchase, subject to availability, technical feasibility and commercial terms'. The copy gives both."
     - "CONFLICT: several outlets report that the deal was 'signed' at Doral, with Goyal and Greer signing. Neither official release says the agreement was signed; the PIB release says it takes effect 'only upon signing of the final text'. The copy says the conclusion was announced and the final text is still to be signed. The joint statement PDF linked from USTR could not be opened in this run and is not cited."
-    - "No US tariff rate appears in either official release. The 17% figure in reports is the rate USTR proposed for India if it signs a trade agreement, in its November 25 Section 301 action (from our fact check of November 26, which opened the USTR page); the copy attributes it there. The draft 25% and the January 5 and January 25, 2027 dates are from the same fact check."
+    - "No US tariff rate appears in either official release. The 17% figure in reports is the rate USTR proposed for India if it signs a trade agreement, in its November 25 Section 301 action (from our fact check of November 26, which opened the USTR page); the copy attributes it there. The draft 25% and the January 5 and January 25, 2027, dates are from the same fact check."
     - "Deccan Herald reports an official saying finalising tariffs may take two to three months; attributed to an unnamed official in the copy."
     - "MEA spokesperson Randhir Jaiswal's 'landmark moment' quote is from his X post as carried by ANI in The Tribune; the post itself was not opened, so it is attributed to the report."
 ---

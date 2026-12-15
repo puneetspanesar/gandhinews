@@ -32,7 +32,7 @@ infographic:
     - {icon: shield-check, value: "CRPF", label: "takes over security of the temple and the whole hill"}
     - {icon: calendar, value: "Dec 15", label: "all of them to appear in person"}
   source: "Supreme Court order of November 27, 2026, W.P.(C) No. 1280/2025"
-related: [supreme-court-stays-madras-hc-thiruparankundram-deepam-lamp]
+related: [thiruparankundram-contempt-supreme-court-passing-the-buck-officials, supreme-court-stays-madras-hc-thiruparankundram-deepam-lamp]
 seo:
   title: "Thiruparankundram: SC suspends trustees, lamp lit on hill"
   description: "The Supreme Court found wilful disobedience over the Thiruparankundram lamp, suspended the trustees, put the CRPF in charge and issued contempt notices. The lamp was lit on November 28."
@@ -67,6 +67,8 @@ verification:
     - "The Tamil Nadu government's review and stay plea is from our November 21 piece; the November 27 order does not say what became of it, so the copy does not either."
     - "Spelling: the order spells the place both 'Thirupparankundram' and 'Thiruparankundram'; the copy keeps our earlier spelling."
 ---
+
+**Update, December 15:** at the first contempt hearing the Supreme Court said the officials were ["passing the buck" and took the Chief Secretary's call records into its custody](/law/thiruparankundram-contempt-supreme-court-passing-the-buck-officials/); the case returns on January 11.
 
 **Update, December 8:** the dargah on the hill has [asked the Supreme Court to let it hold its Urs](/law/thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission/) from December 10, saying the CRPF is blocking its preparations.
 

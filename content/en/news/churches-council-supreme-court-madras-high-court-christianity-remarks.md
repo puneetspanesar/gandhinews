@@ -22,7 +22,7 @@ hero:
   alt: "The Madras High Court building in Chennai (file photo)"
   overlay:
     value: "Hearing on December 15"
-related: [fcra-explained-2026-amendment-bill, sc-cases-tracker]
+related: [supreme-court-to-expunge-madras-high-court-christianity-remarks-article-142, fcra-explained-2026-amendment-bill, sc-cases-tracker]
 seo:
   title: "Churches' body asks SC to expunge Madras HC remarks"
   description: "The National Council of Churches in India's plea against the Madras High Court's October 2026 remarks on Christianity is listed before the CJI's bench on December 15."
@@ -99,3 +99,5 @@ Every church-run school, hospital or charity that takes money from abroad needs 
 ## What happens next
 
 On December 15 the Chief Justice's bench will first decide whether a body that was not a party below may bring the challenge at all. If it lets the petition in, it can issue notice to the Union and the trust, or deal with the remarks directly, since striking out an observation does not disturb the result of a case. The trust's own loss of its FCRA application is not before the court in this petition.
+
+**Update, December 15, 2026:** At the first hearing, the Chief Justice's bench said it will use Article 142 to strike out the remarks and adjourned the case to January. [Read our report on the hearing](/law/supreme-court-to-expunge-madras-high-court-christianity-remarks-article-142/).

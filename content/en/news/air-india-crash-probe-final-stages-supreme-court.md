@@ -8,6 +8,7 @@ topics: [supreme-court]
 title: "Air India AI171 crash probe is at its 'fag end', Centre tells Supreme Court, asks for two to three more weeks"
 standfirst: "Solicitor General Tushar Mehta told a bench led by the Chief Justice on Wednesday that the final report on the Ahmedabad crash is close, after the government's own October target passed. Petitioners say the report is still not public."
 published: 2026-11-19T08:06:00+05:30
+updated: 2026-12-15T18:05:00+05:30
 location: New Delhi
 keyPoints:
   - "The Centre told the Supreme Court on Wednesday that the probe is at the **\"fag end of the investigation\"** and asked for two to three weeks."
@@ -39,6 +40,11 @@ seo:
   title: "Air India crash probe in final stages, Centre tells SC"
   description: "The Centre told the Supreme Court on November 18 that the AI171 Ahmedabad crash probe is at its fag end and sought two to three weeks; petitioners want the report made public."
 sources:
+  - title: "Interim Statement on the Progress of Investigation into the Accident Involving Air India Flight AI-171"
+    publisher: "Aircraft Accident Investigation Bureau"
+    date: 2026-06-12
+    url: "https://aaib.gov.in/What's%20New%20Assets/AAIB%20Interim%20Statement.pdf"
+    primary: true
   - title: "Probe into Air India crash in final stages, govt tells apex court"
     publisher: "The Hans India"
     date: 2026-11-19
@@ -69,14 +75,27 @@ sources:
     date: 2025-07-12
     url: "https://www.newsonair.gov.in/preliminary-report-of-investigation-into-air-india-plane-crash-reveals-fuel-supply-to-both-engines-was-cut-off-soon-after-takeoff"
     primary: true
+  - title: "Air India Plane Crash: Supreme Court Informed AAIB Investigation 'At The Final Leg'"
+    publisher: "LawBeat"
+    date: 2026-12-15
+    url: "https://lawbeat.in/top-stories/air-india-plane-crash-supreme-court-informed-aaib-investigation-at-the-final-leg-1660993"
+    primary: false
+  - title: "Air India Crash: Supreme Court Seeks Final Probe Report In Sealed Cover"
+    publisher: "OdishaBytes"
+    date: 2026-12-15
+    url: "https://odishabytes.com/air-india-crash-supreme-court-seeks-final-probe-report-in-sealed-cover/"
+    primary: false
 verification:
   status: approved
   notes:
+    - "December 15 update: AAIB interim statement of June 12, 2026, opened and read this run; the hearing of December 15 is from two reports of the hearing; the sealed-cover direction was first given on July 28, 2026, and repeated on December 15."
     - "Supreme Court order text not opened (sci.gov.in not read); story rests on five independent published reports of the November 18 hearing, which agree on the bench, Mehta's words and the adjournment. Outlets: Hans India, Free Press Journal, ThePrint, India TV, Aerocorner."
     - "Sources differ on the July 28 timeline: one says draft final report in sealed cover in the first week of October, others say mid-September with end-October at the outside. Text says only that the autumn target has passed."
     - "The claim that three of five team members are from the DGCA is attributed to Prashant Bhushan, as reported by Free Press Journal only."
     - "Next hearing date not given in any report; no upcoming block."
 ---
+**Update, December 15, 2026:** The Centre told the same bench on Tuesday that the investigation is **"at the final leg"** and asked that the AAIB's report reach the court in the second week of January, nearly a month after it asked for two to three weeks. The bench repeated its July 28 direction that the report be submitted to it **in a sealed cover**, said it would decide afterwards what is disclosed, and asked for the case to be listed on a non-miscellaneous day. The AAIB's own interim statement of June 12, 2026, issued on the first anniversary of the crash, said only that the investigation was continuing.
+
 The Centre told the Supreme Court on Wednesday, November 18, that the investigation into the June 2025 Air India crash at Ahmedabad is nearly done, and asked for **two to three more weeks** before the court takes the matter up again. Appearing before a bench led by Chief Justice Surya Kant, Solicitor General Tushar Mehta said, "We are at the fag end of the investigation." The bench agreed to the adjournment.
 
 The petitioners, who want an independent inquiry into the crash that killed 260 people, pressed for speed. Advocate Prashant Bhushan told the court that **the final report has still not been made public** and asked for an early hearing.

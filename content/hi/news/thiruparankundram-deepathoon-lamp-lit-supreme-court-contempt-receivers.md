@@ -33,7 +33,7 @@ infographic:
     - {icon: shield-check, value: "सीआरपीएफ", label: "मंदिर और पूरी पहाड़ी की सुरक्षा संभालेगी"}
     - {icon: calendar, value: "15 दिसंबर", label: "सभी को व्यक्तिगत रूप से पेश होना है"}
   source: "सुप्रीम कोर्ट का 27 नवंबर 2026 का आदेश, W.P.(C) No. 1280/2025"
-related: [supreme-court-stays-madras-hc-thiruparankundram-deepam-lamp]
+related: [thiruparankundram-contempt-supreme-court-passing-the-buck-officials, supreme-court-stays-madras-hc-thiruparankundram-deepam-lamp]
 seo:
   title: "थिरुपरनकुंद्रम: कोर्ट ने ट्रस्टी हटाए, दीपथून पर दीप जला"
   description: "सुप्रीम कोर्ट ने थिरुपरनकुंद्रम दीप मामले में जानबूझकर अवहेलना पाई, ट्रस्टियों को निलंबित किया, सीआरपीएफ को ज़िम्मा दिया और अवमानना नोटिस जारी किए। 28 नवंबर को दीप जलाया गया।"
@@ -63,6 +63,8 @@ verification:
   notes:
     - "Hindi version of the English piece; same sources and notes."
 ---
+
+**अपडेट, 15 दिसंबर:** अवमानना की पहली सुनवाई में सुप्रीम कोर्ट ने कहा कि [अधिकारी ज़िम्मेदारी टाल रहे हैं और मुख्य सचिव के कॉल रिकॉर्ड अपनी हिरासत में लिए](/hi/law/thiruparankundram-contempt-supreme-court-passing-the-buck-officials/); मामला 11 जनवरी को फिर सुना जाएगा।
 
 **अपडेट, 8 दिसंबर:** पहाड़ी की दरगाह ने [10 दिसंबर से उर्स करने देने के लिए सुप्रीम कोर्ट में अर्ज़ी](/hi/law/thiruparankundram-dargah-urs-plea-supreme-court-crpf-permission/) दी है और कहा है कि सीआरपीएफ तैयारी रोक रही है।
 

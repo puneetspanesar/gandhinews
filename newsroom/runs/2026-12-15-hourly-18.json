@@ -1,0 +1,31 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-15T17:42:59+05:30",
+ "end": "2026-12-15T18:09:55+05:30",
+ "summary": "Evening edition: SC raps TN officials in Thiruparankundram contempt; SC to expunge Madras HC remarks on Christianity",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "air-india-ai171-supreme-court-aaib-report-sealed-cover",
+   "kind": "facts",
+   "why": "Rule 15(c): the development is not new. The sealed-cover direction was already given on July 28, 2026 (the piece's own verification note says today's direction 'repeats it'), and the Centre's 'final leg' on December 15 only restates the 'fag end' it told the same bench on November 18 (covered in air-india-crash-probe-final-stages-supreme-court, published November 19). Yet the headline, development line and 'what sealed cover changes' section present the sealed cover as today's news and never mention July 28, which misleads readers. The in-story photo of Solicitor General Tushar Mehta (a well-known person) was also NOT FOUND and dropped.",
+   "fix": "Withdraw this as a separate piece. Add a short dated update to air-india-crash-probe-final-stages-supreme-court (EN and HI): on December 15 the Centre said the probe is at 'the final leg' and asked for the second week of January; the bench repeated its July 28 direction that the report come to it in a sealed cover and will list the case on a non-miscellaneous day. If kept as an update, use a library or quick_photo.py photo of Tushar Mehta."
+  }
+ ],
+ "fixed_by_run": [
+  {
+   "id": "supreme-court-to-expunge-madras-high-court-christianity-remarks-article-142",
+   "why": "Rule 1 and 3: the main picture is a generic file shot of the Supreme Court building, while the people who spoke and acted are named and well known (Chief Justice Surya Kant, Justice Joymalya Bagchi, who said 'We will invoke Article 142'). The same Supreme Court dome already appears twice on the homepage. Both in-story photos are NOT FOUND and dropped: the Madras High Court building (Chennai, widely photographed) and Justice G.R. Swaminathan, so the piece has no relevant in-story picture at all.",
+   "done": "Main picture changed from the Supreme Court building to the Madras High Court building (quick_photo, last used December 13, 6:05 pm, now outside 48 hours); CJI Surya Kant's only portrait is inside the 48-hour rule and no free photo of Justice Bagchi exists. Both in-story photo blocks that did not arrive were deleted from both language files."
+  },
+  {
+   "id": "thiruparankundram-contempt-supreme-court-passing-the-buck-officials",
+   "why": "Rule 6: the only in-story photo (Supreme Court of India) is NOT FOUND and dropped, although Supreme Court building photos are in the site's own library (used on story 02 and twice on the homepage). Lazy: the piece ends up with the hill file photo only.",
+   "done": "Dropped the in-story Supreme Court photo block that did not arrive, from both language files (a third Supreme Court dome photo would repeat the homepage)."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
