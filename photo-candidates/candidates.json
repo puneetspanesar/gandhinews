@@ -1,0 +1,71 @@
+{
+  "k1": {
+    "query": "P. S. Narasimha judge",
+    "candidates": []
+  },
+  "k2": {
+    "query": "Arvind Sawant",
+    "candidates": [
+      {
+        "n": 0,
+        "title": "File:Arvind Sawant (cropped).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Arvind_Sawant_(cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Arvind_Sawant_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 588,
+        "height": 668,
+        "licence": "GODL-India",
+        "author": "Ministry of Heavy Industries",
+        "credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Heavy Industries and Public E",
+        "date": "2019-06-04 16:50:16",
+        "description": "Shri Arvind Ganpat Sawant being greeted by the Secretary, Heavy Industry, Shri Asha Ram Sihag after taking charge as the Union Minister for Heavy Industries and Public Enterprise, in New Delhi on June",
+        "thumb": "k2-0.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/0/07/Arvind_Sawant_%28cropped%29.jpg"
+      },
+      {
+        "n": 1,
+        "title": "File:Arvind Sawant.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Arvind_Sawant.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Arvind_Sawant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 1635,
+        "height": 1603,
+        "licence": "GODL-India",
+        "author": "Ministry of Heavy Industries",
+        "credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Heavy Industries and Public E",
+        "date": "2019-06-04 16:50:16",
+        "description": "Shri Arvind Ganpat Sawant being greeted by the Secretary, Heavy Industry, Shri Asha Ram Sihag after taking charge as the Union Minister for Heavy Industries and Public Enterprise, in New Delhi on June",
+        "thumb": "k2-1.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Arvind_Sawant.jpg/1600px-Arvind_Sawant.jpg"
+      },
+      {
+        "n": 2,
+        "title": "File:Suresh Prabhakar Prabhu launching and inaugurating the Wi–Fi facility, 2 new 12 coach platforms for Harbour, 2 lifts at Andheri Station, 12 car EMU service.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Suresh_Prabhakar_Prabhu_launching_and_inaugurating_the_Wi%E2%80%93Fi_facility,_2_new_12_coach_platforms_for_Harbour,_2_lifts_at_Andheri_Station,_12_car_EMU_service.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Suresh_Prabhakar_Prabhu_launching_and_inaugurating_the_Wi%E2%80%93Fi_facility%2C_2_new_12_coach_platforms_for_Harbour%2C_2_lifts_at_Andheri_Station%2C_12_car_EMU_service.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 2000,
+        "height": 1471,
+        "licence": "GODL-India",
+        "author": "Ministry of Railways",
+        "credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Railways, Government of India",
+        "date": "2013-05-31 03:24:36",
+        "description": "The Union Minister for Railways, Shri Suresh Prabhakar Prabhu launching and inaugurating the Wi–Fi facility, 2 new 12 coach platforms for Harbour, 2 lifts at Andheri Station, 12 car EMU service, Eleva",
+        "thumb": "k2-2.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Suresh_Prabhakar_Prabhu_launching_and_inaugurating_the_Wi%E2%80%93Fi_facility%2C_2_new_12_coach_platforms_for_Harbour%2C_2_lifts_at_Andheri_Station%2C_12_car_EMU_service.jpg/1600px-thumbnail.jpg"
+      },
+      {
+        "n": 3,
+        "title": "File:Suresh Prabhakar Prabhu launching and inaugurating the Wi–Fi facility, 2 new 12 coach platforms for Harbour, 2 lifts at Andheri Station, 12 car EMU service (1).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Suresh_Prabhakar_Prabhu_launching_and_inaugurating_the_Wi%E2%80%93Fi_facility,_2_new_12_coach_platforms_for_Harbour,_2_lifts_at_Andheri_Station,_12_car_EMU_service_(1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Suresh_Prabhakar_Prabhu_launching_and_inaugurating_the_Wi%E2%80%93Fi_facility%2C_2_new_12_coach_platforms_for_Harbour%2C_2_lifts_at_Andheri_Station%2C_12_car_EMU_service_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 2000,
+        "height": 1206,
+        "licence": "GODL-India",
+        "author": "Ministry of Railways",
+        "credit": "This file or its source was published by Press Information Bureau on behalf of Ministry of Railways, Government of India",
+        "date": "2013-05-31 03:27:07",
+        "description": "The Union Minister for Railways, Shri Suresh Prabhakar Prabhu launching and inaugurating the Wi–Fi facility, 2 new 12 coach platforms for Harbour, 2 lifts at Andheri Station, 12 car EMU service, Eleva",
+        "thumb": "k2-3.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Suresh_Prabhakar_Prabhu_launching_and_inaugurating_the_Wi%E2%80%93Fi_facility%2C_2_new_12_coach_platforms_for_Harbour%2C_2_lifts_at_Andheri_Station%2C_12_car_EMU_service_%281%29.jpg/1600px-thumbnail.jpg"
+      }
+    ]
+  }
+}
