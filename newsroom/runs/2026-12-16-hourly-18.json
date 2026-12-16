@@ -1,0 +1,26 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-16T17:43:05+05:30",
+ "end": "2026-12-16T18:16:44+05:30",
+ "summary": "evening edition, December 16, 2026: SC rules general TET not mandatory for special educators; Delhi SIR deadline piece held for the order",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "delhi-sir-supreme-court-enumeration-deadline-december-31-final-roll-january-31",
+   "kind": "other",
+   "why": "Rule 15(a)/(b): the piece does not rest on an official document it actually uses. The written order of December 16 was not uploaded, so every direction in it (December 31, January 15, January 31, paper forms at every booth-level office, the Form 6 refusal) and every quote is taken from outlets' reports of the hearing; it is in substance a rewrite of those reports. The primary links only show that the case was listed and an order is dated. The September 22, 2026 record of proceedings is marked primary but the text never draws on it, and the CEO Delhi figures of December 8 also come from a report, not the CEO's statement.",
+   "fix": "Hold until the December 16 order of W.P.(C) No. 1188 of 2026 is on sci.gov.in; rebuild the timeline and directions from that order, link it as primary and quote it; drop the September 22 record unless the text uses it; link the CEO Delhi statement itself for 47,56,722 / 95,358 / 97,53,577 / 33,14,032 or remove those figures. Same changes in the Hindi twin. Picture (CJI Surya Kant, library file photo) is fine."
+  }
+ ],
+ "fixed_by_run": [
+  {
+   "id": "supreme-court-tet-not-mandatory-special-educators-rci-qualification",
+   "why": "Rule 8: the infographic timeline gives 'May 5, 2026: States with TET may go ahead', but the story only says 'in May 2026'; a number on the graphic is not in the story and cannot be checked against it. Everything else passes: NOPHOTO is marked so the new-style drawing stands, headline and Hindi cover read correctly, text and Hindi twin match, primary order linked and used.",
+   "done": "The order (para 13) dates the order 'dated 5th May, 2026'; the English and Hindi text now say 'on May 5, 2026', matching the graphic."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

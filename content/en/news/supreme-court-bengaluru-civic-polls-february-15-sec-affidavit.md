@@ -94,4 +94,4 @@ Bengaluru, India's technology capital and one of its largest cities, has been **
 
 ## What happens next
 
-The commission must file its affidavit by December 16. If the schedule it gives ends by February 15, the court is likely to hold it to that; a later date would put the commission in front of a bench that has already called its reasons delaying tactics. Our [Supreme Court cases tracker](/law/sc-cases-tracker/) follows the case.
+The commission must file its affidavit by December 16. If the schedule it gives ends by February 15, the court is likely to hold it to that; a later date would put the commission in front of a bench that has already called its reasons delaying tactics. Our [Supreme Court cases tracker](/trackers/sc-cases-tracker/) follows the case.
