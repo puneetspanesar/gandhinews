@@ -6051,5 +6051,43 @@
   "alt_hi": "मदुरै में सुब्रमण्यस्वामी मंदिर के ऊपर थिरुपरनकुंद्रम पहाड़ी (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Thiruparankundram_Murugan_temple_and_rock_hill.jpg",
   "cut": false
+ },
+ "g20-doral-declaration-india-modi-deep-fair-fast-critical-minerals": {
+  "id": "o-g20-doral-declaration-india-modi-deep-fair-fast-critical-minerals",
+  "src": "/photos/o-g20-doral-declaration-india-modi-deep-fair-fast-critical-minerals-1280.jpg",
+  "src800": "/photos/o-g20-doral-declaration-india-modi-deep-fair-fast-critical-minerals-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 3459,
+  "credit": "Photo: Government of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Prime Minister Narendra Modi (file photo)",
+  "alt_hi": "प्रधानमंत्री नरेंद्र मोदी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_the_Prime_Minister_Narendra_Modi,_November_2020_(cropped).jpg",
+  "cut": {
+   "src": "/photos/cut-o-g20-doral-declaration-india-modi-deep-fair-fast-critical-minerals-1280.webp",
+   "src800": "/photos/cut-o-g20-doral-declaration-india-modi-deep-fair-fast-critical-minerals-640.webp",
+   "width": 1000,
+   "height": 817
+  }
+ },
+ "supreme-court-shiv-sena-ubt-six-mps-merger-tenth-schedule-not-triggered": {
+  "id": "o-supreme-court-shiv-sena-ubt-six-mps-merger-tenth-schedule-not-triggered",
+  "src": "/photos/o-supreme-court-shiv-sena-ubt-six-mps-merger-tenth-schedule-not-triggered-1280.jpg",
+  "src800": "/photos/o-supreme-court-shiv-sena-ubt-six-mps-merger-tenth-schedule-not-triggered-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 948,
+  "credit": "Photo: Ministry of Heavy Industries / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Shiv Sena (UBT) MP Arvind Sawant, the petitioner (file photo)",
+  "alt_hi": "याचिकाकर्ता, शिवसेना (यूबीटी) सांसद अरविंद सावंत (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Arvind_Sawant.jpg",
+  "cut": {
+   "src": "/photos/cut-o-supreme-court-shiv-sena-ubt-six-mps-merger-tenth-schedule-not-triggered-1280.webp",
+   "src800": "/photos/cut-o-supreme-court-shiv-sena-ubt-six-mps-merger-tenth-schedule-not-triggered-640.webp",
+   "width": 726,
+   "height": 591
+  }
  }
 }

@@ -8,10 +8,10 @@ topics: []
 title: "Allahabad High Court quashes journalist Satyam Verma's NSA detention and orders the state to strip Noida's District Magistrate of her detention powers"
 standfirst: "The court found no material linking Verma to the April 13 violence in Noida, said he was held for his ideology, and called the District Magistrate's role \"worthy of the highest derision\". Uttar Pradesh must pay him Rs 10 lakh within 30 days and recover the money from the officials responsible."
 published: 2026-12-11T06:57:00+05:30
-updated: 2026-12-11T06:57:00+05:30
+updated: 2026-12-16T13:40:00+05:30
 location: Prayagraj
 keyPoints:
-  - "A bench of Justices Atul Sreedharan and Achal Sachdev on December 10, 2026 **quashed the National Security Act detention** of journalist Satyam Verma, ordered on May 12, 2026 by the District Magistrate of Gautam Buddh Nagar (Noida), Medha Roopam."
+  - "A bench of Justices Atul Sreedharan and Achal Sachdev on December 10, 2026 **quashed the National Security Act detention** of journalist Satyam Verma, ordered on May 12, 2026, by the District Magistrate of Gautam Buddh Nagar (Noida), Medha Roopam."
   - "The court held there was **\"no material to connect the Corpus\"** with the Noida violence of April 13, 2026, and that he had been \"detained only for his ideology\", making him \"a prisoner of conscience\"."
   - "It directed the state to **withdraw the DM's powers of detention under the NSA \"forthwith\"**, citing her \"personal bias\" in the grounds of detention."
   - "Uttar Pradesh must pay Verma **Rs 10 lakh within 30 days** and recover the loss from the salaries of \"all those responsible\". He is to be freed only if he is not wanted in any other case."
@@ -25,13 +25,18 @@ hero:
 related: [police-detention-powers-bnss-explained, 24-hour-rule-explained-article-22-detention-arrest]
 seo:
   title: "HC quashes Satyam Verma NSA detention, curbs Noida DM"
-  description: "On December 10, 2026 the Allahabad High Court quashed journalist Satyam Verma's NSA detention, ordered Rs 10 lakh compensation and told UP to withdraw the Noida DM's NSA powers."
+  description: "On December 10, 2026, the Allahabad High Court quashed journalist Satyam Verma's NSA detention, ordered Rs 10 lakh compensation and told UP to withdraw the Noida DM's NSA powers."
 sources:
   - title: "Satyam Verma (Detenue) v. Union of India and 4 others, Habeas Corpus Writ Petition No. 1344 of 2026, judgment of December 10, 2026"
     publisher: "High Court of Judicature at Allahabad (copy hosted by Bar and Bench)"
     date: 2026-12-10
     url: "https://images.assettype.com/barandbench/2026-12-10/cn9sp81n/Satyam_Verma__Detenue__vs_Union_Of_India_AND_4_Others.pdf"
     primary: true
+  - title: "UP Govt Moves Supreme Court Challenging High Court Judgment Quashing NSA Detention Of Journalist Satyam Verma"
+    publisher: "LiveLaw"
+    date: 2026-12-16
+    url: "https://www.livelaw.in/top-stories/up-govt-moves-supreme-court-challenging-high-court-judgment-quashing-nsa-detention-of-journalist-satyam-verma-562747"
+    primary: false
   - title: "Allahabad High Court Directs Withdrawal Of NSA Powers From Noida DM Medha Roopam, Calls Her Role Worthy Of 'Highest Derision'"
     publisher: "LiveLaw"
     date: 2026-12-10
@@ -55,9 +60,11 @@ verification:
     - "The judgment records the petitioner's case that he was in Lucknow on April 13; the court's own finding is that the material placed before the DM disclosed no nexus with the events in Noida. The piece keeps the two apart."
 ---
 
+**Update, December 16, 2026:** The Uttar Pradesh government filed a special leave petition in the Supreme Court on the night of December 15 **challenging this judgment**, according to reports. The date of hearing and the state's grounds had not been published by midday on December 16.
+
 The Allahabad High Court has quashed the preventive detention of journalist **Satyam Verma under the National Security Act (NSA)**, holding that he was held for his ideas rather than for anything he did, and has directed the Uttar Pradesh government to take away the detention powers of the District Magistrate who ordered it.
 
-A bench of Justices Atul Sreedharan and Achal Sachdev delivered the judgment on December 10, 2026, in a habeas corpus petition filed by Verma's wife, Shakambari. Verma had been detained by an order of May 12, 2026 passed by the District Magistrate of Gautam Buddh Nagar (Noida), Medha Roopam, over the industrial workers' unrest in Noida in April.
+A bench of Justices Atul Sreedharan and Achal Sachdev delivered the judgment on December 10, 2026, in a habeas corpus petition filed by Verma's wife, Shakambari. Verma had been detained by an order of May 12, 2026, passed by the District Magistrate of Gautam Buddh Nagar (Noida), Medha Roopam, over the industrial workers' unrest in Noida in April.
 
 "The Court holds that the impugned order has been passed on the basis of mere surmises and conjecture and that there is **no material to connect the Corpus with the events** that unfolded in NOIDA on [April 13, 2026]," the judgment says, "and that Corpus has been detained only for his ideology which is at conflict with the ideology of the DM, making the Corpus a prisoner of conscience."
 

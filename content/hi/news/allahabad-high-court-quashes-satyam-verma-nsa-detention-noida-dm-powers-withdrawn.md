@@ -9,7 +9,7 @@ topics: []
 title: "इलाहाबाद हाई कोर्ट ने पत्रकार सत्यम वर्मा की एनएसए हिरासत रद्द की, राज्य से नोएडा की ज़िलाधिकारी के हिरासत अधिकार वापस लेने को कहा"
 standfirst: "कोर्ट को वर्मा को 13 अप्रैल की नोएडा हिंसा से जोड़ने वाली कोई सामग्री नहीं मिली। कोर्ट ने कहा कि उन्हें उनकी विचारधारा के लिए हिरासत में रखा गया और ज़िलाधिकारी की भूमिका को \"घोर निंदा के योग्य\" बताया। उत्तर प्रदेश को 30 दिन में उन्हें 10 लाख रुपये देने होंगे और यह रक़म ज़िम्मेदार अधिकारियों से वसूलनी होगी।"
 published: 2026-12-11T06:57:00+05:30
-updated: 2026-12-11T06:57:00+05:30
+updated: 2026-12-16T13:40:00+05:30
 location: प्रयागराज
 keyPoints:
   - "जस्टिस अतुल श्रीधरन और जस्टिस अचल सचदेव की बेंच ने 10 दिसंबर 2026 को पत्रकार सत्यम वर्मा की **राष्ट्रीय सुरक्षा क़ानून (एनएसए) के तहत हिरासत रद्द कर दी**। यह आदेश 12 मई 2026 को गौतम बुद्ध नगर (नोएडा) की ज़िलाधिकारी मेधा रूपम ने दिया था।"
@@ -33,6 +33,11 @@ sources:
     date: 2026-12-10
     url: "https://images.assettype.com/barandbench/2026-12-10/cn9sp81n/Satyam_Verma__Detenue__vs_Union_Of_India_AND_4_Others.pdf"
     primary: true
+  - title: "UP Govt Moves Supreme Court Challenging High Court Judgment Quashing NSA Detention Of Journalist Satyam Verma"
+    publisher: "LiveLaw"
+    date: 2026-12-16
+    url: "https://www.livelaw.in/top-stories/up-govt-moves-supreme-court-challenging-high-court-judgment-quashing-nsa-detention-of-journalist-satyam-verma-562747"
+    primary: false
   - title: "Allahabad High Court Directs Withdrawal Of NSA Powers From Noida DM Medha Roopam, Calls Her Role Worthy Of 'Highest Derision'"
     publisher: "LiveLaw"
     date: 2026-12-10
@@ -53,6 +58,8 @@ verification:
   notes:
     - "Primary: the 51-page judgment of December 10, 2026, read this run. Quotes are translated from the English judgment."
 ---
+
+**अपडेट, 16 दिसंबर 2026:** रिपोर्टों के अनुसार उत्तर प्रदेश सरकार ने 15 दिसंबर की रात सुप्रीम कोर्ट में विशेष अनुमति याचिका दाख़िल कर **इस फ़ैसले को चुनौती दी है**। 16 दिसंबर की दोपहर तक सुनवाई की तारीख़ और राज्य के आधार सार्वजनिक नहीं हुए थे।
 
 इलाहाबाद हाई कोर्ट ने पत्रकार **सत्यम वर्मा की राष्ट्रीय सुरक्षा क़ानून (एनएसए) के तहत निवारक हिरासत** रद्द कर दी है। कोर्ट ने कहा कि उन्हें किसी काम के लिए नहीं, बल्कि उनके विचारों के लिए हिरासत में रखा गया था, और उत्तर प्रदेश सरकार को निर्देश दिया कि हिरासत का आदेश देने वाली ज़िलाधिकारी के हिरासत के अधिकार वापस लिए जाएं।
 

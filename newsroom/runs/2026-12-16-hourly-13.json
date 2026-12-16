@@ -1,0 +1,20 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-16T12:43:16+05:30",
+ "end": "2026-12-16T13:14:37+05:30",
+ "summary": "midday edition, December 16, 2026: G20 Doral Declaration leads; Sena (UBT) merger hearing held for its picture",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "supreme-court-shiv-sena-ubt-six-mps-merger-tenth-schedule-not-triggered",
+   "kind": "picture",
+   "why": "The main picture is the uncropped 2019 PIB ceremony photo of Arvind Sawant being handed a bouquet by Heavy Industries Secretary Asha Ram Sihag: two men share the frame equally, the second is an unrelated official, and the caption has to say 'left' for the reader to know which is the petitioner. A smiling bouquet ceremony from his ministerial days also does not fit a story about the court questioning his petition.",
+   "fix": "Use the single-person crop of the same photo already in the candidates (Wikimedia 'File:Arvind Sawant (cropped).jpg', GODL-India) so Sawant alone fills the frame, and drop 'left' from the alt and caption in both English and Hindi. If a photo of Justice P.S. Narasimha can be found (library, quick_photo.py, finder), that is better still."
+  }
+ ],
+ "fixed_by_run": null,
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
