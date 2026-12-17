@@ -1,0 +1,24 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-17T12:43:12+05:30",
+ "end": "2026-12-17T13:01:26+05:30",
+ "summary": "Collegium: Ashwani Kumar Mishra for SC, 40 HC judges",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges",
+   "why": "The headline is about Justice Ashwani Kumar Mishra, but the main picture is a library portrait captioned as CJI Surya Kant, who is not named in the headline or the text. list.txt does not mark the story NOPHOTO, and the photo finder only searched Wikimedia Commons (k1 returned nothing). The library tags this same black-haired portrait as Surya Kant in two older pieces, and nobody has checked that it really is him, so the caption may also be wrong.",
+   "done": "Checked the portrait: it is the Supreme Court's official GODL-India portrait of Justice Surya Kant (library entry File:Justice Surya Kant.jpg). No free photo of Justice Mishra exists in the library, quick_photo or the finder. The story now names Chief Justice Surya Kant as head of the collegium that made the recommendation in the first paragraph (EN and HI), so the picture shows who acted, and the verification note records the search."
+  },
+  {
+   "id": "collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges",
+   "why": "The figures and names all match the court's PDFs. The sourcing does not. The primary source titled 'meeting of December 16: Patna, Gauhati, Uttarakhand, Jammu and Kashmir and Ladakh, and Jharkhand High Courts' (2026121640.pdf) covers only the two Gauhati judicial officers. The statements behind the Patna names (2026121617, 2026121654), Jammu and Kashmir and Ladakh (2026121658), Uttarakhand (2026121681-2) and Jharkhand (2026121693) are not linked, so 6 of the 40 names have no linked primary source.",
+   "done": "Retitled 2026121640.pdf as Gauhati only, added the five missing statements (2026121617, -54, -58, -81-2, -93) as primary sources in EN and HI, dropped the Bar and Bench link."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
