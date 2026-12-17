@@ -106,3 +106,5 @@ A [first-phase trade deal with Washington](/world/india-us-trade-deal-explained-
 ## What to watch
 
 The first test comes before Mr Modi leaves: whether EU ambassadors clear the signing on **December 9**. Ottawa follows on December 12 and the G20 on December 14 and 15. By December 17 it should be clear how many of the three deals have moved from talks to signature.
+
+**Update, December 17, 2026:** India and the EU signed the free trade agreement in Brussels on December 16. [Read our report](/economy/india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic/).

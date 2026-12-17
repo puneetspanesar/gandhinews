@@ -1,0 +1,29 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-17T06:43:03+05:30",
+ "end": "2026-12-17T07:07:51+05:30",
+ "summary": "India-EU FTA signed: news and explainer; Chinakuri update",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic",
+   "why": "Main picture (and homepage lead picture) is a file portrait of Narendra Modi, who only watched. The story is the signing, and the people who acted are Piyush Goyal and Maros Sefcovic. hero.need itself asks for Modi.",
+   "done": "No photo of the signing exists in PIB releases (the four Brussels releases carry no images) and none was found elsewhere in time; switched to a clear, well-framed file photo of Piyush Goyal (quick_photo, last used November 15) and updated hero need, source, subjects and alt in EN and HI."
+  },
+  {
+   "id": "india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes",
+   "why": "Main picture of Piyush Goyal is a very tight, low-quality crop of a candid: the top of his head is cut off and the face fills the frame with a wide grin. It reads as a badly cropped stand-in, not a news picture.",
+   "done": "Replaced the tight Goyal crop with a library portrait of Narendra Modi (GODL-India), different from the news picture; hero fields updated in EN and HI."
+  },
+  {
+   "id": "chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners",
+   "why": "1) Third item in the facts box has a garbled source in EN and HI: 'District Magistrate, Paschim Bardhaman; toll as reported, December 16, December 14, 2026' (the infographic source string leaked in). 2) The 'What happens next' section is a stale preview written on December 14: 'The search goes on through Monday... teams from Bilaspur and Sambalpur due to join' (HI: 'सोमवार को भी तलाश जारी है...'), which reads as current under a December 17 update. 3) hero.alt says 'A colliery in the Raniganj coalfield (file photo)' but the main picture is the Gandhi News graphic.",
+   "done": "Facts box source fixed to District Magistrate, Paschim Bardhaman, December 14, 2026 in EN and HI; What happens next rewritten for December 17 in both; hero.alt describes the graphic in both. The graphic uses the kit India map already used on the site."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

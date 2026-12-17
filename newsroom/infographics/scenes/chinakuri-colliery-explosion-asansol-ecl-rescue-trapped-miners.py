@@ -5,19 +5,19 @@
 # not a count. The India locator marks West Bengal.
 from gnig import *
 STR = {
- 'en': dict(kicker='Chinakuri No. 3 Colliery, December 13, 2026', headline='About 40 to 50 miners trapped after an explosion', dek='Gas and a damaged ventilation system slowed the rescue near Asansol',
-            source='Ministry of Coal, December 14, 2026; Eastern Coalfields bulletin; District Magistrate, Paschim Bardhaman',
+ 'en': dict(kicker='Chinakuri No. 3 Colliery, December 13, 2026', headline='Toll reported at 18, about 40 still underground', dek='Gas and a damaged ventilation system slowed the rescue near Asansol',
+            source='Ministry of Coal, December 14, 2026; Eastern Coalfields bulletin; District Magistrate, Paschim Bardhaman; toll as reported, December 16',
             india='West Bengal', place=['Kulti, near Asansol,', 'Paschim Bardhaman'], surface='Surface', head='Headframe over the shaft',
             fan=['Main ventilation fan: damaged', 'by the blast, restored 2:40 am'], l6='6th level', l13='13th level',
             resc=['Rescuers had reached the', '13th level by Monday morning'], gas=['Carbon monoxide above', '2,000 parts per million'],
-            below='Lower workings', est='40 to 50', estl='workers estimated underground', blast=['Explosion at about 7 pm,', 'second shift, December 13'],
+            below='Lower workings', est='40 to 50', estl='workers first estimated underground', blast=['Explosion at about 7 pm,', 'second shift, December 13'],
             schem='Cross-section is schematic, not to scale'),
- 'hi': dict(kicker='चिनाकुरी नंबर 3 कोलियरी, 13 दिसंबर 2026', headline='विस्फोट के बाद करीब 40 से 50 खनिक फंसे', dek='आसनसोल के पास गैस और खराब वेंटिलेशन व्यवस्था ने बचाव धीमा किया',
-            source='कोयला मंत्रालय, 14 दिसंबर 2026; ईस्टर्न कोलफील्ड्स बुलेटिन; ज़िलाधिकारी, पश्चिम बर्धमान',
+ 'hi': dict(kicker='चिनाकुरी नंबर 3 कोलियरी, 13 दिसंबर 2026', headline='मृतकों की संख्या 18 बताई गई, करीब 40 अब भी अंदर', dek='आसनसोल के पास गैस और खराब वेंटिलेशन व्यवस्था ने बचाव धीमा किया',
+            source='कोयला मंत्रालय, 14 दिसंबर 2026; ईस्टर्न कोलफील्ड्स बुलेटिन; ज़िलाधिकारी, पश्चिम बर्धमान; मृतकों की संख्या रिपोर्टों के अनुसार, 16 दिसंबर',
             india='पश्चिम बंगाल', place=['कुल्टी, आसनसोल के पास,', 'पश्चिम बर्धमान'], surface='सतह', head='शाफ़्ट के ऊपर हेडफ़्रेम',
             fan=['मुख्य वेंटिलेशन पंखा: धमाके से', 'क्षतिग्रस्त, तड़के 2:40 बजे ठीक'], l6='छठा स्तर', l13='13वां स्तर',
             resc=['सोमवार सुबह तक बचावकर्मी', '13वें स्तर तक पहुंचे'], gas=['कार्बन मोनोऑक्साइड', '2,000 पार्ट्स प्रति मिलियन से ऊपर'],
-            below='निचले हिस्से', est='40 से 50', estl='मज़दूर अनुमानतः अंदर', blast=['करीब शाम 7 बजे विस्फोट,', 'दूसरी पाली, 13 दिसंबर'],
+            below='निचले हिस्से', est='40 से 50', estl='मज़दूर, शुरुआती अनुमान', blast=['करीब शाम 7 बजे विस्फोट,', 'दूसरी पाली, 13 दिसंबर'],
             schem='क्रॉस-सेक्शन सांकेतिक है, पैमाने पर नहीं'),
 }
 def headframe(x, y, P, h=96):

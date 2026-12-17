@@ -5,35 +5,51 @@ type: news
 section: states
 format_label: "States / West Bengal"
 topics: []
-title: "Explosion at Chinakuri No. 3 colliery near Asansol: about 40 to 50 miners trapped, gas holds back rescuers"
-standfirst: "The blast hit the Kulti mine during Sunday's second shift. The Coal Ministry calls it an auctioned mine in Eastern Coalfields' area; Eastern Coalfields says a private contractor runs it. Carbon monoxide is slowing the search."
+title: "Chinakuri colliery blast near Asansol: toll reported at 18, PMO reviews rescue as about 40 remain underground"
+standfirst: "Three days after the blast in the Kulti mine, a high-level meeting at the Prime Minister's Office reviewed the rescue and the PM announced ex-gratia for the families. Eastern Coalfields says a private contractor runs the mine; no cause has been officially given."
 published: 2026-12-14T12:55:00+05:30
+updated: 2026-12-17T07:00:00+05:30
 location: Asansol
 keyPoints:
-  - "An explosion at **Chinakuri No. 3 Colliery** in Kulti, near Asansol, on the evening of Sunday, December 13, has left an estimated **40 to 50 workers** underground."
+  - "Update, December 17: the death toll was **reported to have risen to 18** on December 16, with about 40 workers still underground; a **high-level meeting at the PMO** reviewed the rescue that day."
+  - "The Prime Minister announced **₹2 lakh from the PM's National Relief Fund** for the family of each person killed and ₹50,000 for each injured worker."
+  - "An explosion at **Chinakuri No. 3 Colliery** in Kulti, near Asansol, on the evening of Sunday, December 13, trapped an estimated **40 to 50 workers**, by the first official estimates."
   - "The Coal Ministry calls it **an auctioned mine** in Eastern Coalfields' area; Eastern Coalfields' bulletin says a private firm runs it under a revenue-sharing arrangement."
-  - "The Air Force, the NDRF and rescue teams from **four Coal India companies** are at or heading to the mine, and a three-member expert committee is guiding the operation."
-  - "Rescuers say **carbon monoxide levels above safe limits** and a damaged ventilation system have slowed them. By Monday morning two bodies had been reported recovered."
 hero:
   need: "the Chinakuri colliery or a coal mine rescue in the Asansol-Raniganj coalfield"
   suggested_source: "Chinakuri colliery Asansol"
-  alt: "A colliery in the Raniganj coalfield, West Bengal (file photo)"
+  alt: "Gandhi News graphic: a cross-section of the Chinakuri No. 3 colliery, showing the shaft, the ventilation fan and the levels where workers were trapped"
   overlay:
-    value: "About 40 to 50 trapped"
+    value: "Toll reported at 18"
 related: []
 seo:
-  title: "Chinakuri colliery blast: 40 to 50 miners trapped"
-  description: "An explosion at Chinakuri No. 3 colliery near Asansol trapped an estimated 40 to 50 miners. What the Coal Ministry and Eastern Coalfields have said, and who runs the mine."
+  title: "Chinakuri colliery blast: toll reported at 18"
+  description: "The toll in the Chinakuri No. 3 colliery blast near Asansol was reported at 18 on December 16 as the PMO reviewed the rescue. What officials have said and who runs the mine."
 infographic:
-  headline: "About 40 to 50 miners trapped after an explosion"
+  headline: "Toll reported at 18, about 40 still underground"
   dek: "Gas and a damaged ventilation system slowed the rescue near Asansol"
-  source: "Ministry of Coal, December 14, 2026; Eastern Coalfields bulletin; District Magistrate, Paschim Bardhaman"
+  source: "Ministry of Coal, December 14, 2026; Eastern Coalfields bulletin; District Magistrate, Paschim Bardhaman; toll as reported, December 16"
 sources:
   - title: "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal"
     publisher: "Press Information Bureau, Ministry of Coal"
     date: 2026-12-14
     url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2349197"
     primary: true
+  - title: "High-Level Meeting at PMO Reviews Rescue and Relief Operations at Chinakuri No. 3 Mine of ECL"
+    publisher: "Press Information Bureau, Ministry of Coal"
+    date: 2026-12-16
+    url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2350573"
+    primary: true
+  - title: "Prime Minister condoles the loss of lives in the mishap in Asansol, West Bengal"
+    publisher: "Press Information Bureau, Prime Minister's Office"
+    date: 2026-12-16
+    url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2350725"
+    primary: true
+  - title: "Bengal coal mine explosion: Death toll reported to have risen to 18, around 40 workers still trapped"
+    publisher: "Down To Earth"
+    date: 2026-12-16
+    url: "https://www.downtoearth.org.in/mining/bengal-coal-mine-explosion-death-toll-reported-to-have-risen-to-18-around-40-workers-still-trapped"
+    primary: false
   - title: "Bengal coal mine explosion: One body recovered, 50 workers feared trapped"
     publisher: "Business Standard"
     date: 2026-12-14
@@ -57,6 +73,7 @@ sources:
 verification:
   status: approved
   notes:
+    - "Update of December 17, 2026: PIB releases 2350573 (Ministry of Coal, 8:26 pm, December 16: the PMO meeting and who attended) and 2350725 (PMO, 11:33 pm, December 16: ex-gratia of ₹2 lakh and ₹50,000) were opened and read in full. Neither gives a toll. The figure of 18 dead and about 40 still trapped is from Down To Earth's report of December 16, which itself says 'reportedly'; it cites an official bulletin at 7 am on December 16 confirming seven bodies recovered overnight, also confirmed by the district magistrate. ECL CMD Satish Jha's remarks on an inquiry are from the same report. Reports of two officials arrested and of workers' methane complaints were not verified from a source we opened and are not used."
     - "Primary: the Ministry of Coal's release of December 14, 2026, 2:19 am (PIB release ID 2349197, Hindi version 2349231), opened and read in full this run. It is the source for 'an auctioned mine located within the Eastern Coalfields Limited (ECL) area in Kulti near Asansol', the CIL experts' estimate of about 40 workers, the IAF, NDRF and WCL teams, the expert committee, the control rooms at the ministry, BCCL and CCL, the SECL and MCL teams travelling by road, and the quote 'The rescue and recovery remains the foremost priority.'"
     - "Counts conflict and are given with their sources: about 40 (CIL experts, Coal Ministry); about 50 (ECL bulletin as reported by Business Standard); 50 to 60 (District Magistrate Ponnambalam S, preliminary, to ANI as reported by The Week and Daily Jagran); 82 on duty in the second shift (The Week, preliminary; not used in the headline). The headline gives 40 to 50, the two official estimates."
     - "Deaths: Business Standard reported one body recovered; Daily Jagran (9:00 am) and The Week reported two dead. No official statement we read gives a toll. The copy says two bodies had been reported recovered by Monday morning, attributed to reports from the site."
@@ -64,6 +81,16 @@ verification:
     - "Gas readings (CO above 2,000 ppm, methane at 62 on the LEL scale), the ventilator restoration at 2:40 am and the expert committee's members are from Business Standard's account of the ECL bulletin. Manish Ranjan's and Satish Jha's quotes are from Daily Jagran (ANI). G Kishan Reddy's quote is from his X post as quoted by Nation Press."
     - "Chief Minister Suvendu Adhikari monitoring the operation overnight is from The Week."
 ---
+
+## Update, December 17
+
+**Eighteen people were reported dead by Wednesday, December 16**, with about 40 workers still underground, three days after the explosion. An official bulletin issued at 7 am that day confirmed that seven bodies had been recovered overnight, a figure the district magistrate, Ponnambalam S, also confirmed. No official statement we have read gives the full toll.
+
+**A high-level meeting at the Prime Minister's Office** reviewed the rescue on December 16, the Coal Ministry said. Officials of the Coal Ministry, the NDRF, the Petroleum Ministry, the National Disaster Management Authority, NHPC and the West Bengal government attended, with the heads of Coal India and Eastern Coalfields. The meeting went over "the day-wise progress of rescue and recovery" and "the challenges being faced", the ministry said, without giving figures.
+
+Late that night Prime Minister Narendra Modi said the loss of lives was "deeply distressing" and announced **₹2 lakh from the Prime Minister's National Relief Fund** for the next of kin of each person killed and ₹50,000 for each injured worker. Eastern Coalfields' chairman, Satish Jha, was reported as saying an official inquiry would be ordered by the Union government or the Directorate General of Mines Safety; none has been announced yet.
+
+## The first report, December 14
 
 An explosion tore through an underground coal mine near Asansol in West Bengal on Sunday evening, December 13, and **an estimated 40 to 50 workers are trapped inside**. The blast hit Chinakuri No. 3 Colliery in Kulti, in Paschim Bardhaman district, at about 7 pm, as workers went in for the second shift. By Monday morning, rescuers had been held back for hours by toxic gas and a damaged ventilation system.
 
@@ -100,4 +127,4 @@ The blast damaged the mine's main ventilation fan and the walls that steer air b
 
 ## What happens next
 
-The search goes on through Monday, with the Western Coalfields team airlifted from Nagpur on Sunday and the teams from Bilaspur and Sambalpur due to join. Once it ends, the questions will be about cause and responsibility: what set off the explosion, whether gas levels were being watched before the shift went in, and who answers for safety in a Coal India area mine that a private company works. We will update this report as officials give figures.
+As of the morning of December 17, the rescue is still going on, with about 40 workers reported to be underground. The PMO meeting of December 16 reviewed its progress, and Eastern Coalfields' chairman has said an inquiry will be ordered by the Union government or the Directorate General of Mines Safety. The questions it will have to answer are about cause and responsibility: what set off the explosion, whether gas levels were being watched before the shift went in, and who answers for safety in a Coal India area mine that a private company works. We will update this report as officials give figures.

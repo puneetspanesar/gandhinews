@@ -5788,8 +5788,8 @@
   "licence": "",
   "graphic": true,
   "style": "scene",
-  "alt": "Gandhi News graphic: About 40 to 50 miners trapped after an explosion",
-  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: विस्फोट के बाद करीब 40 से 50 खनिक फंसे",
+  "alt": "Gandhi News graphic: Toll reported at 18, about 40 still underground",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: मृतकों की संख्या 18 बताई गई, करीब 40 अब भी अंदर",
   "page": null,
   "byLang": {
    "hi": {
@@ -5819,7 +5819,7 @@
     "src800": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-hi-640.jpg"
    }
   },
-  "ihash": "42ab746b2796",
+  "ihash": "4eccef30a637",
   "nophoto": "no free photo of Chinakuri No. 3 Colliery or an underground mine in the Raniganj coalfield; PIB (pibmine), quick_photo 'coal mine', finder n13 (Raniganj, Asansol, ECL: only opencast pits and an unrelated temple)"
  },
  "tamil-nadu-withdraws-supreme-court-appeal-periyar-statue-thanjavur-temple-land": {
@@ -6152,5 +6152,55 @@
   },
   "ihash": "36596190cd5e",
   "nophoto": "no free photo of Justices Dipankar Datta or Sheel Nagu or a special-education classroom; library, finder e18 and e18b"
+ },
+ "india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic": {
+  "id": "r-india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic",
+  "src": "/photos/r-india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic-1280.jpg",
+  "src800": "/photos/r-india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Photo: Ministry of Commerce and Industry (India) / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Commerce Minister Piyush Goyal (file photo)",
+  "alt_hi": "वाणिज्य मंत्री पीयूष गोयल (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Shri_Piyush_Goyal_Minister_of_Commerce_and_Industry_addressing_a_press_conference_(4).jpg",
+  "cut": {
+   "src": "/photos/cut-r-india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic-1280.webp",
+   "src800": "/photos/cut-r-india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic-640.webp",
+   "width": 1205,
+   "height": 772
+  },
+  "treated": {
+   "src": "/photos/t-india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic-1280.jpg",
+   "src800": "/photos/t-india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic-640.jpg",
+   "cutout": true,
+   "with": [],
+   "kind": "photo",
+   "subj": "7001018196ff7ff",
+   "credit": "Photo: Ministry of Commerce and Industry (India) / Wikimedia Commons"
+  }
+ },
+ "india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes": {
+  "id": "o-india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes",
+  "src": "/photos/o-india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes-1280.jpg",
+  "src800": "/photos/o-india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1161,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Narendra Modi (file photo)",
+  "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_2021_(cropped).jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-india-eu-free-trade-agreement-explained-tariffs-cars-wine-wh-1280.jpg",
+   "src800": "/photos/t-india-eu-free-trade-agreement-explained-tariffs-cars-wine-wh-640.jpg",
+   "cutout": true,
+   "with": [],
+   "kind": "photo",
+   "subj": "939bd3438b0e2d39",
+   "credit": "Photo: Prime Minister's Office / Wikimedia Commons"
+  }
  }
 }
