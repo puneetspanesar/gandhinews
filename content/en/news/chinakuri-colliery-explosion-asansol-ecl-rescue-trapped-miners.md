@@ -5,13 +5,14 @@ type: news
 section: states
 format_label: "States / West Bengal"
 topics: []
-title: "Chinakuri colliery blast near Asansol: toll reported at 18, PMO reviews rescue as about 40 remain underground"
-standfirst: "Three days after the blast in the Kulti mine, a high-level meeting at the Prime Minister's Office reviewed the rescue and the PM announced ex-gratia for the families. Eastern Coalfields says a private contractor runs the mine; no cause has been officially given."
+title: "Chinakuri colliery blast near Asansol: Eastern Coalfields puts the toll at 33 after rescuers sight 15 more bodies"
+standfirst: "Eastern Coalfields' rescue update on December 17 put the toll at 33 after 15 bodies were sighted deep in the mine; earlier reports that day still gave 18. The State and Coal India have announced ₹97 lakh for each bereaved family; no cause has been officially given."
 published: 2026-12-14T12:55:00+05:30
-updated: 2026-12-17T07:00:00+05:30
+updated: 2026-12-17T18:01:00+05:30
 location: Asansol
 keyPoints:
-  - "Update, December 17: the death toll was **reported to have risen to 18** on December 16, with about 40 workers still underground; a **high-level meeting at the PMO** reviewed the rescue that day."
+  - "Update, December 17 evening: the toll **rose to 33**, Eastern Coalfields said in a rescue update at 12:30 pm, after rescuers sighted **15 more bodies** between pillars 32 and 34; they have not yet been brought out."
+  - "Chief Minister Suvendu Adhikari announced **₹97 lakh for each bereaved family**, ₹20 lakh from the State and ₹77 lakh from Coal India, as reported; a **high-level meeting at the PMO** reviewed the rescue on December 16."
   - "The Prime Minister announced **₹2 lakh from the PM's National Relief Fund** for the family of each person killed and ₹50,000 for each injured worker."
   - "An explosion at **Chinakuri No. 3 Colliery** in Kulti, near Asansol, on the evening of Sunday, December 13, trapped an estimated **40 to 50 workers**, by the first official estimates."
   - "The Coal Ministry calls it **an auctioned mine** in Eastern Coalfields' area; Eastern Coalfields' bulletin says a private firm runs it under a revenue-sharing arrangement."
@@ -20,16 +21,31 @@ hero:
   suggested_source: "Chinakuri colliery Asansol"
   alt: "Gandhi News graphic: a cross-section of the Chinakuri No. 3 colliery, showing the shaft, the ventilation fan and the levels where workers were trapped"
   overlay:
-    value: "Toll reported at 18"
+    value: "Toll rises to 33"
 related: []
 seo:
-  title: "Chinakuri colliery blast: toll reported at 18"
-  description: "The toll in the Chinakuri No. 3 colliery blast near Asansol was reported at 18 on December 16 as the PMO reviewed the rescue. What officials have said and who runs the mine."
+  title: "Chinakuri colliery blast: ECL puts toll at 33"
+  description: "The toll in the Chinakuri No. 3 colliery blast near Asansol rose to 33 on December 17, Eastern Coalfields said. What officials have said and who runs the mine."
 infographic:
-  headline: "Toll reported at 18, about 40 still underground"
+  headline: "Toll rises to 33, rescuers still searching"
   dek: "Gas and a damaged ventilation system slowed the rescue near Asansol"
-  source: "Ministry of Coal, December 14, 2026; Eastern Coalfields bulletin; District Magistrate, Paschim Bardhaman; toll as reported, December 16"
+  source: "Ministry of Coal, December 14, 2026; Eastern Coalfields bulletin; District Magistrate, Paschim Bardhaman; toll: Eastern Coalfields update as reported, December 17"
 sources:
+  - title: "Bengal mine blast toll rises to 33 as rescuers spot 15 more bodies"
+    publisher: "Northeast India (IANS)"
+    date: 2026-12-17
+    url: "https://neindia.com/bengal-mine-blast-toll-rises-to-33-as-rescuers-spot-15-more-bodies/"
+    primary: false
+  - title: "Kulti tragedy: At least 18 dead, about 55 feared trapped as rescue continues"
+    publisher: "Millennium Post"
+    date: 2026-12-17
+    url: "https://www.millenniumpost.in/bengal/kulti-tragedy-at-least-18-dead-about-55-feared-trapped-as-rescue-continues-687282"
+    primary: false
+  - title: "Over 90 miners? Confusion mounts over count of workers trapped inside Chinakuri coal mine"
+    publisher: "The Week"
+    date: 2026-12-17
+    url: "https://theweek.in/news/india/2026/12/17/over-90-workers-confusion-mounts-over-count-of-workers-trapped-inside-chinakuri-coal-mine.html"
+    primary: false
   - title: "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal"
     publisher: "Press Information Bureau, Ministry of Coal"
     date: 2026-12-14
@@ -73,6 +89,7 @@ sources:
 verification:
   status: approved
   notes:
+    - "Update of December 17, evening: the toll of 33 and the 15 bodies sighted between pillars 32 and 34 are from ECL's 12:30 pm rescue update as carried by IANS and confirmed in other reports the same day; we did not open the ECL update itself. The ₹97 lakh (₹20 lakh State, ₹77 lakh Coal India), ₹5 lakh for the injured, the job offer, the CBI remark and the two arrests are from reports of December 16 and 17 and are attributed. No official count of the missing exists; relatives dispute ECL's second-shift list."
     - "Update of December 17, 2026: PIB releases 2350573 (Ministry of Coal, 8:26 pm, December 16: the PMO meeting and who attended) and 2350725 (PMO, 11:33 pm, December 16: ex-gratia of ₹2 lakh and ₹50,000) were opened and read in full. Neither gives a toll. The figure of 18 dead and about 40 still trapped is from Down To Earth's report of December 16, which itself says 'reportedly'; it cites an official bulletin at 7 am on December 16 confirming seven bodies recovered overnight, also confirmed by the district magistrate. ECL CMD Satish Jha's remarks on an inquiry are from the same report. Reports of two officials arrested and of workers' methane complaints were not verified from a source we opened and are not used."
     - "Primary: the Ministry of Coal's release of December 14, 2026, 2:19 am (PIB release ID 2349197, Hindi version 2349231), opened and read in full this run. It is the source for 'an auctioned mine located within the Eastern Coalfields Limited (ECL) area in Kulti near Asansol', the CIL experts' estimate of about 40 workers, the IAF, NDRF and WCL teams, the expert committee, the control rooms at the ministry, BCCL and CCL, the SECL and MCL teams travelling by road, and the quote 'The rescue and recovery remains the foremost priority.'"
     - "Counts conflict and are given with their sources: about 40 (CIL experts, Coal Ministry); about 50 (ECL bulletin as reported by Business Standard); 50 to 60 (District Magistrate Ponnambalam S, preliminary, to ANI as reported by The Week and Daily Jagran); 82 on duty in the second shift (The Week, preliminary; not used in the headline). The headline gives 40 to 50, the two official estimates."
@@ -82,7 +99,13 @@ verification:
     - "Chief Minister Suvendu Adhikari monitoring the operation overnight is from The Week."
 ---
 
-## Update, December 17
+## Update, December 17 evening
+
+**The toll rose to 33 on Thursday, December 17**, after rescuers sighted 15 more bodies in the debris between pillars 32 and 34, Eastern Coalfields (ECL) said in a rescue update issued at 12:30 pm, as reported. An ECL official said bringing the bodies out of the underground sections would take time. Earlier reports on the same day, from figures of December 16, still gave 18 dead; the rise to 33 counts the 15 bodies sighted but not yet recovered. Officials said most of the workers still unaccounted for are believed to be further in, beyond pillar 34, where toxic gas and heat are still holding the teams back; restoring fresh air there could take several more hours. The exact number still underground remains unclear: relatives have disputed the company's list of the second shift, and no official count of the missing has been given since the first estimates of 40 to 60.
+
+On December 16 Chief Minister Suvendu Adhikari announced **₹97 lakh for each bereaved family**, ₹20 lakh from the State and ₹77 lakh from Coal India, and ₹5 lakh for each injured worker, according to reports; Coal India is also to give a job to one member of each family. The State said it had no objection to a CBI inquiry. Police have registered a case against officials of the private operator, and two people, including a director of the company, have been arrested, according to reports.
+
+## Update, December 17 morning
 
 **Eighteen people were reported dead by Wednesday, December 16**, with about 40 workers still underground, three days after the explosion. An official bulletin issued at 7 am that day confirmed that seven bodies had been recovered overnight, a figure the district magistrate, Ponnambalam S, also confirmed. No official statement we have read gives the full toll.
 
@@ -127,4 +150,4 @@ The blast damaged the mine's main ventilation fan and the walls that steer air b
 
 ## What happens next
 
-As of the morning of December 17, the rescue is still going on, with about 40 workers reported to be underground. The PMO meeting of December 16 reviewed its progress, and Eastern Coalfields' chairman has said an inquiry will be ordered by the Union government or the Directorate General of Mines Safety. The questions it will have to answer are about cause and responsibility: what set off the explosion, whether gas levels were being watched before the shift went in, and who answers for safety in a Coal India area mine that a private company works. We will update this report as officials give figures.
+As of the evening of December 17, the rescue is still going on: 33 deaths have been counted, 15 of the bodies have yet to be brought out, and the number still missing is disputed. The PMO meeting of December 16 reviewed the operation, and Eastern Coalfields' chairman has said an inquiry will be ordered by the Union government or the Directorate General of Mines Safety. The questions it will have to answer are about cause and responsibility: what set off the explosion, whether gas levels were being watched before the shift went in, and who answers for safety in a Coal India area mine that a private company works. We will update this report as officials give figures.

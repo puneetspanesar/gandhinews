@@ -5788,8 +5788,8 @@
   "licence": "",
   "graphic": true,
   "style": "scene",
-  "alt": "Gandhi News graphic: Toll reported at 18, about 40 still underground",
-  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: मृतकों की संख्या 18 बताई गई, करीब 40 अब भी अंदर",
+  "alt": "Gandhi News graphic: Toll rises to 33, rescuers still searching",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: मृतकों की संख्या 33, तलाश जारी",
   "page": null,
   "byLang": {
    "hi": {
@@ -5819,7 +5819,7 @@
     "src800": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-hi-640.jpg"
    }
   },
-  "ihash": "4eccef30a637",
+  "ihash": "21efb8922c58",
   "nophoto": "no free photo of Chinakuri No. 3 Colliery or an underground mine in the Raniganj coalfield; PIB (pibmine), quick_photo 'coal mine', finder n13 (Raniganj, Asansol, ECL: only opencast pits and an unrelated temple)"
  },
  "tamil-nadu-withdraws-supreme-court-appeal-periyar-statue-thanjavur-temple-land": {
@@ -6220,6 +6220,25 @@
    "src800": "/photos/cut-o-collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges-640.webp",
    "width": 1213,
    "height": 850
+  }
+ },
+ "supreme-court-abhishek-banerjee-security-fresh-threat-review-calcutta-high-court-december-21": {
+  "id": "o-supreme-court-abhishek-banerjee-security-fresh-threat-review-calcutta-high-court-decembe",
+  "src": "/photos/o-supreme-court-abhishek-banerjee-security-fresh-threat-review-calcutta-high-court-decembe-1280.jpg",
+  "src800": "/photos/o-supreme-court-abhishek-banerjee-security-fresh-threat-review-calcutta-high-court-decembe-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 6000,
+  "credit": "Photo: Mainakchatterjee.tech / Wikimedia Commons",
+  "licence": "CC0",
+  "alt": "Abhishek Banerjee (file photo)",
+  "alt_hi": "अभिषेक बनर्जी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Abhishek_Banerjee_Photo.jpg",
+  "cut": {
+   "src": "/photos/cut-o-supreme-court-abhishek-banerjee-security-fresh-threat-review-calcutta-high-court-decembe-1280.webp",
+   "src800": "/photos/cut-o-supreme-court-abhishek-banerjee-security-fresh-threat-review-calcutta-high-court-decembe-640.webp",
+   "width": 867,
+   "height": 830
   }
  }
 }
