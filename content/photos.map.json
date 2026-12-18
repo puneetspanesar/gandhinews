@@ -6265,5 +6265,51 @@
    "subj": "e7ffe3e3c3c38191",
    "credit": "Photos: Supreme Court of India / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
   }
+ },
+ "supreme-court-sambhal-mosque-survey-upheld-trial-court-objections": {
+  "id": "o-supreme-court-sambhal-mosque-survey-upheld-trial-court-objections",
+  "src": "/photos/o-supreme-court-sambhal-mosque-survey-upheld-trial-court-objections-1280.jpg",
+  "src800": "/photos/o-supreme-court-sambhal-mosque-survey-upheld-trial-court-objections-640.jpg",
+  "width": 1280,
+  "height": 576,
+  "srcWidth": 2560,
+  "credit": "Photo: J ansari / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "The entrance of the Shahi Jama Masjid in Sambhal, Uttar Pradesh (file photo)",
+  "alt_hi": "उत्तर प्रदेश के संभल में शाही जामा मस्जिद का प्रवेश द्वार (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_gate_Shahi_Jama_Masjid_Sambhal.jpg",
+  "cut": false
+ },
+ "supreme-court-pawan-khera-discharge-refused-trial-eight-months": {
+  "id": "o-supreme-court-pawan-khera-discharge-refused-trial-eight-months",
+  "src": "/photos/o-supreme-court-pawan-khera-discharge-refused-trial-eight-months-1280.jpg",
+  "src800": "/photos/o-supreme-court-pawan-khera-discharge-refused-trial-eight-months-640.jpg",
+  "width": 1280,
+  "height": 852,
+  "srcWidth": 901,
+  "credit": "Photo: Anirudh2811 / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "Pawan Khera (file photo)",
+  "alt_hi": "पवन खेड़ा (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Pawan_khera_1.jpg",
+  "cut": {
+   "src": "/photos/cut-o-supreme-court-pawan-khera-discharge-refused-trial-eight-months-1280.webp",
+   "src800": "/photos/cut-o-supreme-court-pawan-khera-discharge-refused-trial-eight-months-640.webp",
+   "width": 838,
+   "height": 574
+  },
+  "treated": {
+   "src": "/photos/t-supreme-court-pawan-khera-discharge-refused-trial-eight-mont-1280.jpg",
+   "src800": "/photos/t-supreme-court-pawan-khera-discharge-refused-trial-eight-mont-640.jpg",
+   "cutout": true,
+   "with": [
+    "supreme-court-reserves-order-sohrabuddin-acquittal-appeal-92-hostile-witnesses",
+    "how-uttar-pradesh-voted-2022-what-it-takes-to-win",
+    "how-rajya-sabha-elections-work"
+   ],
+   "kind": "photo",
+   "subj": "e3e3e363e7c343c3",
+   "credit": "Photos: Anirudh2811 / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Shoonyea / Wikimedia Commons; IM3847 / Wikimedia Commons"
+  }
  }
 }
