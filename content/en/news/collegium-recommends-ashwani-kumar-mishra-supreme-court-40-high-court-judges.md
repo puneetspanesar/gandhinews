@@ -24,7 +24,7 @@ hero:
 related: [gavai-letter-president-collegium-judges-diversity-explained]
 seo:
   title: "Collegium names Ashwani Kumar Mishra for Supreme Court"
-  description: "On December 16, 2026 the Supreme Court Collegium recommended P&H Chief Justice Ashwani Kumar Mishra for the Supreme Court and approved 40 High Court judges."
+  description: "On December 16, 2026, the Supreme Court Collegium recommended P&H Chief Justice Ashwani Kumar Mishra for the Supreme Court and approved 40 High Court judges."
 sources:
   - title: "Statement of the Supreme Court Collegium, December 16, 2026: elevation of Justice Ashwani Kumar Mishra"
     publisher: "Supreme Court of India"
@@ -112,7 +112,7 @@ verification:
     - "All eleven collegium statements (each linked as a primary source) uploaded to the Supreme Court's website on December 16, 2026 (files 2026121617, -35, -40, -54, -58, -67, -68, -72, -81-1, -81-2, -93) were downloaded from the court's own server and read in this run. Every name, court and meeting date in the piece is taken from them; the quote on Justice Mishra is from file 2026121635."
     - "Count: Allahabad 15 advocates; Punjab and Haryana 7 advocates and 3 judicial officers; Delhi 7 advocates; Patna 2 advocates; Gauhati 2, Uttarakhand 2, Jammu and Kashmir and Ladakh 1, Jharkhand 1 judicial officers. 31 advocates plus 9 judicial officers is 40. Women, by the honorifics in the statements: Mamta Singla, Ambika Singh Luthra, Harpreet Kaur Randhawa (Punjab and Haryana), Kaadambari Singh (Delhi), Iti Suman and Shama Sinha (Patna): 6."
     - "36 sitting judges: counted from the Supreme Court's Chief Justice and Judges page, fetched this run. The sanctioned strength of 38 including the Chief Justice is from the Supreme Court (Number of Judges) Amendment Act, 2026, as reported on its assent in August 2026; one report of the recommendation also gives 37 against 38."
-    - "Justice Mishra's career dates are from the Allahabad High Court's profile page; his oath as Chief Justice on September 7, 2026 and acting charge from June 1, 2026 are from a report of the swearing-in."
+    - "Justice Mishra's career dates are from the Allahabad High Court's profile page; his oath as Chief Justice on September 7, 2026, and acting charge from June 1, 2026, are from a report of the swearing-in."
     - "Picture: no free photo of Justice Mishra was found (people library, quick_photo, finder query k1). The picture is the Supreme Court's official portrait of Chief Justice Surya Kant (GODL-India), who heads the collegium that made the recommendation, and the text names him."
     - "Not used: a report that Justice Mishra is in line to become Chief Justice of India in 2033. It depends on seniority and retirement dates the run could not check from an official record."
 ---
@@ -149,3 +149,5 @@ Of the 40, **31 come from the Bar and 9 from the judicial service**, and six are
 A collegium recommendation is not an appointment. The names now go to the Union Law Ministry, which processes them and sends them to the President; a judge is appointed only when the government notifies the warrant. The government can send a name back once for reconsideration, but under the Supreme Court's rulings a recommendation the collegium reiterates is binding.
 
 How the collegium chooses its names has been under scrutiny this year; our explainer on [former Chief Justice Gavai's letter to the President](/law/gavai-letter-president-collegium-judges-diversity-explained/) sets out what the record shows about who becomes a judge.
+
+**Update, December 18, 2026:** the collegium has since [recommended Additional Solicitor General K.M. Nataraj](/law/collegium-recommends-asg-km-nataraj-supreme-court-judge-from-bar/) for the court's remaining vacancy.
