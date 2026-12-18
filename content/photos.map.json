@@ -6240,5 +6240,30 @@
    "width": 867,
    "height": 830
   }
+ },
+ "supreme-court-bci-menstrual-health-leave-policy-law-students": {
+  "id": "r-supreme-court-bci-menstrual-health-leave-policy-law-students",
+  "src": "/photos/r-supreme-court-bci-menstrual-health-leave-policy-law-students-1280.jpg",
+  "src800": "/photos/r-supreme-court-bci-menstrual-health-leave-policy-law-students-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Vikram Nath (file photo)",
+  "alt_hi": "विक्रम नाथ (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Hon%27ble_Justice_Vikram_Nath.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-supreme-court-bci-menstrual-health-leave-policy-law-students-1280.jpg",
+   "src800": "/photos/t-supreme-court-bci-menstrual-health-leave-policy-law-students-640.jpg",
+   "cutout": true,
+   "with": [
+    "supreme-court-refuses-stay-vande-mataram-six-stanzas",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "e7ffe3e3c3c38191",
+   "credit": "Photos: Supreme Court of India / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
  }
 }
