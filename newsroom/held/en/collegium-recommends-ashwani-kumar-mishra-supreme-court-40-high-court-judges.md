@@ -5,13 +5,15 @@ type: news
 section: law
 format_label: "Law / Judges"
 topics: [supreme-court]
-title: "Collegium names Punjab and Haryana Chief Justice Ashwani Kumar Mishra for the Supreme Court, and 40 new judges for eight High Courts"
-standfirst: "If the Centre clears his appointment, the Supreme Court will have 37 judges against a sanctioned strength of 38. In three days of meetings the collegium also approved 31 advocates and 9 judicial officers for the High Courts, 15 of them for Allahabad alone."
+title: "Collegium names Chief Justice Ashwani Kumar Mishra and ASG K.M. Nataraj for the Supreme Court, and 40 new judges for eight High Courts"
+standfirst: "With Additional Solicitor General K.M. Nataraj, recommended on December 18, and Justice Mishra, the Supreme Court would reach its full sanctioned strength of 38 if the Centre clears both. In three days of meetings the collegium also approved 31 advocates and 9 judicial officers for the High Courts, 15 of them for Allahabad alone."
 published: 2026-12-17T12:57:00+05:30
+updated: 2026-12-19T07:25:00+05:30
 location: New Delhi
 keyPoints:
+  - "Update, December 19: on **December 18** the collegium also recommended **Senior Advocate K.M. Nataraj**, an Additional Solicitor General, for the Supreme Court, directly from the Bar; with both names the court would reach **38 of 38**."
   - "The Supreme Court Collegium **recommended Justice Ashwani Kumar Mishra**, Chief Justice of the Punjab and Haryana High Court, for elevation as a Supreme Court judge on December 16, 2026, after meetings on November 5, 7 and 18 and December 11."
-  - "The court's website lists **36 sitting judges**, the Chief Justice included; Justice Mishra's appointment would take it to 37 of the 38 posts Parliament sanctioned this year."
+  - "The court's website lists **36 sitting judges**, the Chief Justice included; Justice Mishra's and Mr Nataraj's appointments would take it to all 38 posts Parliament sanctioned this year."
   - "In meetings on December 14, 15 and 16 the collegium approved **40 names for eight High Courts**: 31 advocates and 9 judicial officers."
   - "**Allahabad gets 15** advocates, Punjab and Haryana 10, Delhi 7, Patna, Gauhati and Uttarakhand 2 each, and Jammu and Kashmir and Ladakh and Jharkhand 1 each. Six of the 40 are women."
 hero:
@@ -24,8 +26,13 @@ hero:
 related: [gavai-letter-president-collegium-judges-diversity-explained]
 seo:
   title: "Collegium names Ashwani Kumar Mishra for Supreme Court"
-  description: "On December 16, 2026 the Supreme Court Collegium recommended P&H Chief Justice Ashwani Kumar Mishra for the Supreme Court and approved 40 High Court judges."
+  description: "On December 16, 2026, the Supreme Court Collegium recommended P&H Chief Justice Ashwani Kumar Mishra for the Supreme Court and approved 40 High Court judges."
 sources:
+  - title: "Statement of the Supreme Court Collegium, meeting of December 18, 2026 (K.M. Nataraj)"
+    publisher: "Supreme Court of India"
+    date: 2026-12-18
+    url: "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121868.pdf"
+    primary: true
   - title: "Statement of the Supreme Court Collegium, December 16, 2026: elevation of Justice Ashwani Kumar Mishra"
     publisher: "Supreme Court of India"
     date: 2026-12-16
@@ -109,13 +116,17 @@ sources:
 verification:
   status: approved
   notes:
+    - "Update, December 19, 2026: the collegium's one-page statement of December 18 on K.M. Nataraj was downloaded and read in this run; it says only that the collegium, at its meeting of December 18, 2026, 'has recommended appointment of Shri K.M. Nataraj, Senior Advocate/Additional Solicitor General of India as a Judge in the Supreme Court.' The judges' page was re-read on December 19 and still lists 36 judges. His posts (Additional Advocate General of Karnataka 2009 to 2013, ASG for the southern zone from 2015 and in the Supreme Court from January 2019) are from LawChakra and were not checked against an official biography. Added as an update rather than a separate piece (editor's ruling: a single appointment is not a piece of its own)."
     - "All eleven collegium statements (each linked as a primary source) uploaded to the Supreme Court's website on December 16, 2026 (files 2026121617, -35, -40, -54, -58, -67, -68, -72, -81-1, -81-2, -93) were downloaded from the court's own server and read in this run. Every name, court and meeting date in the piece is taken from them; the quote on Justice Mishra is from file 2026121635."
     - "Count: Allahabad 15 advocates; Punjab and Haryana 7 advocates and 3 judicial officers; Delhi 7 advocates; Patna 2 advocates; Gauhati 2, Uttarakhand 2, Jammu and Kashmir and Ladakh 1, Jharkhand 1 judicial officers. 31 advocates plus 9 judicial officers is 40. Women, by the honorifics in the statements: Mamta Singla, Ambika Singh Luthra, Harpreet Kaur Randhawa (Punjab and Haryana), Kaadambari Singh (Delhi), Iti Suman and Shama Sinha (Patna): 6."
     - "36 sitting judges: counted from the Supreme Court's Chief Justice and Judges page, fetched this run. The sanctioned strength of 38 including the Chief Justice is from the Supreme Court (Number of Judges) Amendment Act, 2026, as reported on its assent in August 2026; one report of the recommendation also gives 37 against 38."
-    - "Justice Mishra's career dates are from the Allahabad High Court's profile page; his oath as Chief Justice on September 7, 2026 and acting charge from June 1, 2026 are from a report of the swearing-in."
+    - "Justice Mishra's career dates are from the Allahabad High Court's profile page; his oath as Chief Justice on September 7, 2026, and acting charge from June 1, 2026, are from a report of the swearing-in."
     - "Picture: no free photo of Justice Mishra was found (people library, quick_photo, finder query k1). The picture is the Supreme Court's official portrait of Chief Justice Surya Kant (GODL-India), who heads the collegium that made the recommendation, and the text names him."
     - "Not used: a report that Justice Mishra is in line to become Chief Justice of India in 2033. It depends on seniority and retirement dates the run could not check from an official record."
 ---
+
+**Update, December 19, 2026:** The collegium sent a second name on Friday. At its meeting of December 18 it recommended **Senior Advocate K.M. Nataraj**, an Additional Solicitor General of India, for appointment as a Supreme Court judge, directly from the Bar. The one-sentence statement gives no reasons. Mr Nataraj, from Puttur in Karnataka, was Additional Advocate General of Karnataka from 2009 to 2013 and has argued for the Union government in the Supreme Court as an ASG since January 2019. If the Centre notifies both him and Justice Mishra, the court, which lists 36 judges, would reach its **full sanctioned strength of 38**. Neither name had been notified when this update was written.
+
 
 The Supreme Court Collegium, headed by Chief Justice of India Surya Kant, has recommended **Justice Ashwani Kumar Mishra, Chief Justice of the Punjab and Haryana High Court**, for appointment as a judge of the Supreme Court. Its statement, put up on the court's website on December 16, 2026, says the collegium made the recommendation that day after deliberating at its meetings of November 5, 7 and 18 and December 11, 2026. The statement names Justice Mishra's parent High Court as Allahabad.
 

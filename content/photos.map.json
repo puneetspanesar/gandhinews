@@ -6212,8 +6212,8 @@
   "srcWidth": 4160,
   "credit": "Photo: Supreme Court of India / Wikimedia Commons",
   "licence": "GODL-India",
-  "alt": "Surya Kant (file photo)",
-  "alt_hi": "सूर्यकांत (फ़ाइल फ़ोटो)",
+  "alt": "Chief Justice of India Surya Kant, who heads the Supreme Court Collegium that made the recommendations (file photo)",
+  "alt_hi": "भारत के मुख्य न्यायाधीश सूर्यकांत, जिनकी अध्यक्षता वाले सुप्रीम कोर्ट कॉलेजियम ने ये सिफ़ारिशें कीं (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Justice_Surya_Kant.jpg",
   "cut": {
    "src": "/photos/cut-o-collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges-1280.webp",
@@ -6310,6 +6310,63 @@
    "kind": "photo",
    "subj": "e3e3e363e7c343c3",
    "credit": "Photos: Anirudh2811 / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Shoonyea / Wikimedia Commons; IM3847 / Wikimedia Commons"
+  }
+ },
+ "goyal-canada-250-billion-investment-commitment-cepa-15-years": {
+  "id": "o-goyal-canada-250-billion-investment-commitment-cepa-15-years",
+  "src": "/photos/o-goyal-canada-250-billion-investment-commitment-cepa-15-years-1280.jpg",
+  "src800": "/photos/o-goyal-canada-250-billion-investment-commitment-cepa-15-years-640.jpg",
+  "width": 1280,
+  "height": 891,
+  "srcWidth": 2200,
+  "credit": "Photo: Ministry of Commerce and Industry (India) / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Commerce and Industry Minister Piyush Goyal at a press conference in New Delhi (file photo)",
+  "alt_hi": "नई दिल्ली में एक प्रेस कॉन्फ़्रेंस में वाणिज्य एवं उद्योग मंत्री पीयूष गोयल (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Commerce_%26_Industry,_Consumer_Affairs,_Food_%26_Public_Distribution_and_Textiles,_Shri_Piyush_Goyal_briefing_the_media_on_Cabinet_decisions_at_National_Media_Centre,_in_New_Delhi_on_March_07,_2024_(4).jpg",
+  "cut": {
+   "src": "/photos/cut-o-goyal-canada-250-billion-investment-commitment-cepa-15-years-1280.webp",
+   "src800": "/photos/cut-o-goyal-canada-250-billion-investment-commitment-cepa-15-years-640.webp",
+   "width": 936,
+   "height": 824
+  }
+ },
+ "supreme-court-bengal-revisit-welfare-denial-sir-deleted-voters": {
+  "id": "o-supreme-court-bengal-revisit-welfare-denial-sir-deleted-voters",
+  "src": "/photos/o-supreme-court-bengal-revisit-welfare-denial-sir-deleted-voters-1280.jpg",
+  "src800": "/photos/o-supreme-court-bengal-revisit-welfare-denial-sir-deleted-voters-640.jpg",
+  "width": 1280,
+  "height": 798,
+  "srcWidth": 2200,
+  "credit": "Photo: Election Commission of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Voters with their identity cards in a queue at a polling booth in West Bengal (file photo)",
+  "alt_hi": "पश्चिम बंगाल में एक मतदान केंद्र पर पहचान पत्र लिए कतार में खड़े मतदाता (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Voters_standing_in_a_queue_to_cast_their_votes_at_a_polling_booth,_during_the_fifth_phase_of_West_Bengal_Assembly_Election,_at_Baruipur_(west),_South_24_Pargana,_West_Bengal_on_April_30,_2016.jpg",
+  "cut": {
+   "src": "/photos/cut-o-supreme-court-bengal-revisit-welfare-denial-sir-deleted-voters-1280.webp",
+   "src800": "/photos/cut-o-supreme-court-bengal-revisit-welfare-denial-sir-deleted-voters-640.webp",
+   "width": 774,
+   "height": 741
+  }
+ },
+ "supreme-court-vantara-chelameswar-commission-acquisitions-after-september-2025": {
+  "id": "o-supreme-court-vantara-chelameswar-commission-acquisitions-after-september-2025",
+  "src": "/photos/o-supreme-court-vantara-chelameswar-commission-acquisitions-after-september-2025-1280.jpg",
+  "src800": "/photos/o-supreme-court-vantara-chelameswar-commission-acquisitions-after-september-2025-640.jpg",
+  "width": 1280,
+  "height": 960,
+  "srcWidth": 3072,
+  "credit": "Photo: Annamayyagrandha / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "Former Supreme Court judge Jasti Chelameswar, who will chair the commission, at a library (file photo)",
+  "alt_hi": "आयोग की अध्यक्षता करने वाले सुप्रीम कोर्ट के पूर्व जज जस्ती चेलमेश्वर, एक पुस्तकालय में (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Supreme_court_judge_jasti_chelameswar_garu_in_annamayya_library_(8).jpg",
+  "cut": {
+   "src": "/photos/cut-o-supreme-court-vantara-chelameswar-commission-acquisitions-after-september-2025-1280.webp",
+   "src800": "/photos/cut-o-supreme-court-vantara-chelameswar-commission-acquisitions-after-september-2025-640.webp",
+   "width": 878,
+   "height": 872
   }
  }
 }
