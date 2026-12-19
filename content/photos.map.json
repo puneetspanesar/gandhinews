@@ -6186,22 +6186,13 @@
   "src800": "/photos/o-india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes-640.jpg",
   "width": 1280,
   "height": 853,
-  "srcWidth": 1161,
-  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
-  "licence": "GODL-India",
-  "alt": "Narendra Modi (file photo)",
-  "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_2021_(cropped).jpg",
-  "cut": false,
-  "treated": {
-   "src": "/photos/t-india-eu-free-trade-agreement-explained-tariffs-cars-wine-wh-1280.jpg",
-   "src800": "/photos/t-india-eu-free-trade-agreement-explained-tariffs-cars-wine-wh-640.jpg",
-   "cutout": true,
-   "with": [],
-   "kind": "photo",
-   "subj": "939bd3438b0e2d39",
-   "credit": "Photo: Prime Minister's Office / Wikimedia Commons"
-  }
+  "srcWidth": 3344,
+  "credit": "Photo: European People's Party / Wikimedia Commons",
+  "licence": "CC BY 2.0",
+  "alt": "European Commission President Ursula von der Leyen, who attended the signing in Brussels (file photo)",
+  "alt_hi": "यूरोपीय आयोग की अध्यक्ष उर्सुला वॉन डेर लेयेन, जो ब्रसेल्स में हस्ताक्षर के समय मौजूद थीं (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_2024.jpg",
+  "cut": false
  },
  "collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges": {
   "id": "o-collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges",
@@ -6368,5 +6359,19 @@
    "width": 878,
    "height": 872
   }
+ },
+ "supreme-court-no-full-toll-incomplete-highways-nh44-60-km-rule": {
+  "id": "o-supreme-court-no-full-toll-incomplete-highways-nh44-60-km-rule",
+  "src": "/photos/o-supreme-court-no-full-toll-incomplete-highways-nh44-60-km-rule-1280.jpg",
+  "src800": "/photos/o-supreme-court-no-full-toll-incomplete-highways-nh44-60-km-rule-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1280,
+  "credit": "Photo: TeshTesh / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "Vehicles at a toll plaza on a national highway in Rajasthan (file photo)",
+  "alt_hi": "राजस्थान में एक राष्ट्रीय राजमार्ग के टोल प्लाज़ा पर वाहन (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Toll_Plaza_on_Roads_in_India_NH_27_National_Highway_Rajasthan_NH76_(old_system)_in_India.jpg",
+  "cut": false
  }
 }

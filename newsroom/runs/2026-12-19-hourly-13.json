@@ -1,0 +1,20 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-19T12:43:24+05:30",
+ "end": "2026-12-19T13:17:17+05:30",
+ "summary": "Toll judgment; collegium republished; Goyal held",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [
+  {
+   "id": "goyal-canada-250-billion-investment-commitment-cepa-15-years",
+   "kind": "facts",
+   "why": "The section 'The scale of the promise' states as fact, in the site's own voice, that DPIIT 'has recorded about $4.9 billion' of Canadian FDI equity from April 2000 to September 2026 and that this makes Canada 'India's 16th-largest source', and builds the piece's key comparison on it ('more than three times that entire 26-year total, every year'). The piece's own verification note says the DPIIT factsheet was not opened: both the figure and the rank were taken from a wire report. Neither appears in any listed official source, so they cannot be checked against the sources (the wire link given could not be opened in this review either). Hindi carries the same unverified figure and rank.",
+   "fix": "Open DPIIT's quarterly FDI factsheet up to September 2026, confirm Canada's cumulative FDI equity inflow (April 2000 to September 2026) and its rank, link the factsheet as a primary source, and correct the figure, rank and the 'more than three times' arithmetic if needed. If the factsheet cannot be reached, drop the '16th-largest' rank and attribute the $4.9 billion in the body as 'DPIIT data cited in reports', as the key point already does. Make the same change in English and Hindi."
+  }
+ ],
+ "fixed_by_run": null,
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

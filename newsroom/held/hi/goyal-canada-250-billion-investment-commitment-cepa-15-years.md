@@ -65,7 +65,7 @@ verification:
   notes:
     - "Three official texts were opened and read in this run: the India-Canada Joint Statement of December 13 (PIB 2349042), PIB's backgrounder of December 18 on the Canada, US and EU deals (PIB 2351489) and the Canadian Prime Minister's release of December 12. None of them gives a $250 billion figure or describes an investment commitment with remedies. The joint statement's investment lines (CAD 110 billion existing, 50% two-way increase by 2031, possible bilateral investment treaty and Investment Board) are quoted from it."
     - "Mr Goyal's words are from his remarks to reporters in New Delhi on December 18 as reported by PTI and Reuters, which agree on the figure, the 15 years and the EFTA model. No transcript, video or ministry release of the remarks was found in this run, so his figure is attributed to him throughout and not stated as fact."
-    - "The three-year grace period and the clawback of tariff concessions are from PTI's report of his remarks. The EFTA ($100 billion) and New Zealand ($20 billion) comparisons are his. The $4.9 billion of Canadian FDI inflows from April 2000 to September 2026 is DPIIT data as cited in PTI's report; the DPIIT factsheet itself was not opened."
+    - "The three-year grace period and the clawback of tariff concessions are from PTI's report of his remarks. The EFTA ($100 billion) and New Zealand ($20 billion) comparisons are his. The $4.9 billion of Canadian FDI inflows from April 2000 to September 2026 is DPIIT data as cited in PTI's report; the DPIIT factsheet itself was not opened, so the body attributes the figure to DPIIT data as cited in reports and the '16th-largest source' rank was cut."
     - "The currency: PTI and Reuters report US dollars. The joint statement's CAD 110 billion counts all existing Canadian investment, portfolio and pension fund money included, and is not comparable with DPIIT's FDI figure."
 ---
 
@@ -89,7 +89,7 @@ verification:
 
 ## वादे का पैमाना
 
-सरकार के अपने आंकड़ों के हिसाब से कनाडा एक छोटा प्रत्यक्ष निवेशक है। उद्योग संवर्धन और आंतरिक व्यापार विभाग (डीपीआईआईटी) ने अप्रैल 2000 से सितंबर 2026 तक भारत में **करीब 4.9 अरब डॉलर** का कनाडाई एफडीआई इक्विटी निवेश दर्ज किया है, जिससे कनाडा भारत का 16वां सबसे बड़ा स्रोत है। 250 अरब डॉलर के वादे का मतलब होगा 15 साल तक हर साल 16 अरब डॉलर से ज़्यादा, यानी हर साल उस पूरे 26 साल के कुल निवेश के तिगुने से भी ज़्यादा।
+प्रत्यक्ष निवेश के हिसाब से कनाडा एक छोटा निवेशक है। रिपोर्टों में उद्धृत उद्योग संवर्धन और आंतरिक व्यापार विभाग (डीपीआईआईटी) के आंकड़ों में अप्रैल 2000 से सितंबर 2026 तक भारत में **करीब 4.9 अरब डॉलर** का कनाडाई एफडीआई इक्विटी निवेश दर्ज है। 250 अरब डॉलर के वादे का मतलब होगा 15 साल तक हर साल 16 अरब डॉलर से ज़्यादा, यानी हर साल रिपोर्टों में बताए गए उस 26 साल के कुल निवेश के तिगुने से भी ज़्यादा।
 
 यह अंतर कुछ हद तक परिभाषा का है। भारत में आने वाला बहुत सा कनाडाई पैसा, खासकर वहां के बड़े पेंशन फंडों का, सूचीबद्ध शेयरों में लगा है या तीसरे देशों में स्थित होल्डिंग कंपनियों और फंडों के ज़रिये आता है। 110 अरब कनाडाई डॉलर के आंकड़े में यह गिना जाता है, जबकि एफडीआई आंकड़ों में सिर्फ कनाडा से आई प्रत्यक्ष इक्विटी दर्ज होती है।
 

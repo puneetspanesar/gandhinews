@@ -2698,26 +2698,6 @@
   "articleId": "india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic"
  },
  {
-  "id": "o-india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes",
-  "articleId": "india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes",
-  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Narendra_Modi_2021_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
-  "licence": "GODL-India",
-  "alt": "Narendra Modi (file photo)",
-  "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_2021_(cropped).jpg"
- },
- {
-  "id": "o-collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges",
-  "articleId": "collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges",
-  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Justice_Surya_Kant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
-  "licence": "GODL-India",
-  "alt": "Chief Justice of India Surya Kant, who heads the Supreme Court Collegium that made the recommendations (file photo)",
-  "alt_hi": "भारत के मुख्य न्यायाधीश सूर्यकांत, जिनकी अध्यक्षता वाले सुप्रीम कोर्ट कॉलेजियम ने ये सिफ़ारिशें कीं (फ़ाइल फ़ोटो)",
-  "page": "https://commons.wikimedia.org/wiki/File:Justice_Surya_Kant.jpg"
- },
- {
   "id": "o-supreme-court-abhishek-banerjee-security-fresh-threat-review-calcutta-high-court-decembe",
   "articleId": "supreme-court-abhishek-banerjee-security-fresh-threat-review-calcutta-high-court-december-21",
   "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Abhishek_Banerjee_Photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -2786,5 +2766,35 @@
   "alt": "Commerce and Industry Minister Piyush Goyal at a press conference in New Delhi (file photo)",
   "alt_hi": "नई दिल्ली में एक प्रेस कॉन्फ़्रेंस में वाणिज्य एवं उद्योग मंत्री पीयूष गोयल (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Commerce_%26_Industry,_Consumer_Affairs,_Food_%26_Public_Distribution_and_Textiles,_Shri_Piyush_Goyal_briefing_the_media_on_Cabinet_decisions_at_National_Media_Centre,_in_New_Delhi_on_March_07,_2024_(4).jpg"
+ },
+ {
+  "id": "o-supreme-court-no-full-toll-incomplete-highways-nh44-60-km-rule",
+  "articleId": "supreme-court-no-full-toll-incomplete-highways-nh44-60-km-rule",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Toll_Plaza_on_Roads_in_India_NH_27_National_Highway_Rajasthan_NH76_%28old_system%29_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credit": "Photo: TeshTesh / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "Vehicles at a toll plaza on a national highway in Rajasthan (file photo)",
+  "alt_hi": "राजस्थान में एक राष्ट्रीय राजमार्ग के टोल प्लाज़ा पर वाहन (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Toll_Plaza_on_Roads_in_India_NH_27_National_Highway_Rajasthan_NH76_(old_system)_in_India.jpg"
+ },
+ {
+  "id": "o-collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges",
+  "articleId": "collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Justice_Surya_Kant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Surya Kant (file photo)",
+  "alt_hi": "सूर्यकांत (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Justice_Surya_Kant.jpg"
+ },
+ {
+  "id": "o-india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes",
+  "articleId": "india-eu-free-trade-agreement-explained-tariffs-cars-wine-what-changes",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ursula_von_der_Leyen_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "credit": "Photo: European People's Party / Wikimedia Commons",
+  "licence": "CC BY 2.0",
+  "alt": "Ursula von der Leyen (file photo)",
+  "alt_hi": "उर्सुला फॉन डेर लेयेन (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_2024.jpg"
  }
 ]

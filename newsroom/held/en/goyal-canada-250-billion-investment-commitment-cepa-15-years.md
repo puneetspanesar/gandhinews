@@ -13,7 +13,7 @@ location: New Delhi
 follows: india-canada-cepa-negotiations-concluded-ottawa-modi-carney
 development: "On December 18, 2026 Commerce Minister Piyush Goyal said the India-Canada CEPA embeds a commitment of $250 billion in Canadian investment in India over 15 years."
 keyPoints:
-  - "Commerce and Industry Minister **Piyush Goyal** told reporters in New Delhi on December 18, 2026 that \"an investment commitment of **USD 250 billion** is embedded\" in the India-Canada Comprehensive Economic Partnership Agreement, to be met over **15 years**."
+  - "Commerce and Industry Minister **Piyush Goyal** told reporters in New Delhi on December 18, 2026, that \"an investment commitment of **USD 250 billion** is embedded\" in the India-Canada Comprehensive Economic Partnership Agreement, to be met over **15 years**."
   - "He said the investment chapter follows the **EFTA model**: if the target is missed, India can take remedial steps, including withdrawing tariff concessions, after a three-year grace period."
   - "The India-Canada joint statement of December 13 sets a goal of a **50% increase in two-way investment by 2031** and puts existing Canadian investment in India at about **CAD 110 billion**; it names no $250 billion figure."
   - "DPIIT data cited in reports count only **$4.9 billion** of Canadian FDI equity into India from April 2000 to September 2026. The CEPA is yet to be signed."
@@ -27,7 +27,7 @@ hero:
 related: [india-canada-cepa-negotiations-concluded-ottawa-modi-carney]
 seo:
   title: "Goyal: Canada CEPA has $250 billion investment pledge"
-  description: "Piyush Goyal said on December 18, 2026 the India-Canada CEPA embeds a $250 billion investment commitment over 15 years. The published official texts do not mention it."
+  description: "Piyush Goyal said on December 18, 2026, the India-Canada CEPA embeds a $250 billion investment commitment over 15 years. The published official texts do not mention it."
 sources:
   - title: "India-Canada Joint Statement (PIB release ID 2349042)"
     publisher: "Prime Minister's Office, PIB"
@@ -64,7 +64,7 @@ verification:
   notes:
     - "Three official texts were opened and read in this run: the India-Canada Joint Statement of December 13 (PIB 2349042), PIB's backgrounder of December 18 on the Canada, US and EU deals (PIB 2351489) and the Canadian Prime Minister's release of December 12. None of them gives a $250 billion figure or describes an investment commitment with remedies. The joint statement's investment lines (CAD 110 billion existing, 50% two-way increase by 2031, possible bilateral investment treaty and Investment Board) are quoted from it."
     - "Mr Goyal's words are from his remarks to reporters in New Delhi on December 18 as reported by PTI and Reuters, which agree on the figure, the 15 years and the EFTA model. No transcript, video or ministry release of the remarks was found in this run, so his figure is attributed to him throughout and not stated as fact."
-    - "The three-year grace period and the clawback of tariff concessions are from PTI's report of his remarks. The EFTA ($100 billion) and New Zealand ($20 billion) comparisons are his. The $4.9 billion of Canadian FDI inflows from April 2000 to September 2026 is DPIIT data as cited in PTI's report; the DPIIT factsheet itself was not opened."
+    - "The three-year grace period and the clawback of tariff concessions are from PTI's report of his remarks. The EFTA ($100 billion) and New Zealand ($20 billion) comparisons are his. The $4.9 billion of Canadian FDI inflows from April 2000 to September 2026 is DPIIT data as cited in PTI's report; the DPIIT factsheet itself was not opened, so the body attributes the figure to DPIIT data as cited in reports and the '16th-largest source' rank was cut."
     - "The currency: PTI and Reuters report US dollars. The joint statement's CAD 110 billion counts all existing Canadian investment, portfolio and pension fund money included, and is not comparable with DPIIT's FDI figure."
 ---
 
@@ -88,7 +88,7 @@ None of this means the clause is not there. The agreement's text has not been pu
 
 ## The scale of the promise
 
-By the government's own count, Canada is a small direct investor. The Department for Promotion of Industry and Internal Trade has recorded **about $4.9 billion** of Canadian FDI equity inflows into India from April 2000 to September 2026, making Canada India's 16th-largest source. A $250 billion pledge would mean more than $16 billion a year for 15 years, more than three times that entire 26-year total, every year.
+On the direct-investment count, Canada is a small investor. Data of the Department for Promotion of Industry and Internal Trade (DPIIT), as cited in reports, record **about $4.9 billion** of Canadian FDI equity inflows into India from April 2000 to September 2026. A $250 billion pledge would mean more than $16 billion a year for 15 years, more than three times that reported 26-year total, every year.
 
 The gap is partly one of definition. Much of the Canadian money in India, especially from its large pension funds, sits in listed shares or comes in through holding companies and funds based in third countries; the CAD 110 billion figure counts it, while the FDI data records only direct equity from Canada.
 

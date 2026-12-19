@@ -14,13 +14,13 @@ hero:
   need: "Prime Minister Narendra Modi, who concluded the deal with the EU leaders and attended its signing"
   suggested_source: "Narendra Modi"
   subjects: ["Narendra Modi"]
-  alt: "Prime Minister Narendra Modi (file photo)"
+  alt: "European Commission President Ursula von der Leyen, who attended the signing in Brussels (file photo)"
   overlay:
     value: "What the deal changes"
 related: [india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic, india-us-interim-trade-agreement-concluded-miami-g20, india-canada-cepa-negotiations-concluded-ottawa-modi-carney]
 seo:
   title: "India-EU trade deal explained: tariffs, cars, timing"
-  description: "What the India-EU free trade agreement signed on December 16, 2026 changes: EU duties on Indian goods, Indian tariffs on cars and wine, what India kept out and when it applies."
+  description: "What the India-EU free trade agreement signed on December 16, 2026, changes: EU duties on Indian goods, Indian tariffs on cars and wine, what India kept out and when it applies."
 sources:
   - title: "Opportunities for Andhra Pradesh with INDIA-EU Trade Deal (sector-wise duty elimination table)"
     publisher: "Press Information Bureau, Vijayawada"

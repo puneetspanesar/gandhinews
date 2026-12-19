@@ -15,7 +15,7 @@ hero:
   need: "प्रधानमंत्री नरेंद्र मोदी, जिन्होंने ईयू नेताओं के साथ समझौता पूरा किया और हस्ताक्षर के समय मौजूद रहे"
   suggested_source: "Narendra Modi"
   subjects: ["Narendra Modi"]
-  alt: "प्रधानमंत्री नरेंद्र मोदी (फ़ाइल फ़ोटो)"
+  alt: "यूरोपीय आयोग की अध्यक्ष उर्सुला वॉन डेर लेयेन, जो ब्रसेल्स में हस्ताक्षर के समय मौजूद थीं (फ़ाइल फ़ोटो)"
   overlay:
     value: "समझौते से क्या बदलेगा"
 related: [india-eu-free-trade-agreement-signed-brussels-goyal-sefcovic, india-us-interim-trade-agreement-concluded-miami-g20, india-canada-cepa-negotiations-concluded-ottawa-modi-carney]
