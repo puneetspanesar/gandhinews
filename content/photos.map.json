@@ -6192,7 +6192,16 @@
   "alt": "European Commission President Ursula von der Leyen, who attended the signing in Brussels (file photo)",
   "alt_hi": "यूरोपीय आयोग की अध्यक्ष उर्सुला वॉन डेर लेयेन, जो ब्रसेल्स में हस्ताक्षर के समय मौजूद थीं (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_2024.jpg",
-  "cut": false
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-india-eu-free-trade-agreement-explained-tariffs-cars-wine-wh-1280.jpg",
+   "src800": "/photos/t-india-eu-free-trade-agreement-explained-tariffs-cars-wine-wh-640.jpg",
+   "cutout": true,
+   "with": [],
+   "kind": "photo",
+   "subj": "d3fb91b991d3f3f3",
+   "credit": "Photo: European People's Party / Wikimedia Commons"
+  }
  },
  "collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges": {
   "id": "o-collegium-recommends-ashwani-kumar-mishra-supreme-court-40-high-court-judges",
