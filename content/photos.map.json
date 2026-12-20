@@ -5788,8 +5788,8 @@
   "licence": "",
   "graphic": true,
   "style": "scene",
-  "alt": "Gandhi News graphic: Toll rises to 33, rescuers still searching",
-  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: मृतकों की संख्या 33, तलाश जारी",
+  "alt": "Gandhi News graphic: Toll reaches 42 in a flooded mine",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: पानी भरी खदान में मृतकों की संख्या 42",
   "page": null,
   "byLang": {
    "hi": {
@@ -5819,7 +5819,7 @@
     "src800": "/photos/s-chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners-hi-640.jpg"
    }
   },
-  "ihash": "21efb8922c58",
+  "ihash": "4095f8fc645b",
   "nophoto": "no free photo of Chinakuri No. 3 Colliery or an underground mine in the Raniganj coalfield; PIB (pibmine), quick_photo 'coal mine', finder n13 (Raniganj, Asansol, ECL: only opencast pits and an unrelated temple)"
  },
  "tamil-nadu-withdraws-supreme-court-appeal-periyar-statue-thanjavur-temple-land": {
@@ -6481,5 +6481,24 @@
   },
   "ihash": "51ea2dd4be4c",
   "nophoto": "no Sanjay Malhotra photo at 900px or more; library, quick_photo, PIB (mal), finder e07 and e07b found only 391 and 484 px"
+ },
+ "supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought": {
+  "id": "o-supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought",
+  "src": "/photos/o-supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought-1280.jpg",
+  "src800": "/photos/o-supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 4000,
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Justice Prasanna B. Varale of the Supreme Court (file photo)",
+  "alt_hi": "सुप्रीम कोर्ट के न्यायमूर्ति प्रसन्ना बी. वराले (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Justice_P._B._Varale.jpg",
+  "cut": {
+   "src": "/photos/cut-o-supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought-1280.webp",
+   "src800": "/photos/cut-o-supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought-640.webp",
+   "width": 987,
+   "height": 719
+  }
  }
 }

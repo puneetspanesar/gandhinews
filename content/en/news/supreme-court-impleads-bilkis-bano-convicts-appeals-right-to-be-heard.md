@@ -23,7 +23,7 @@ hero:
   alt: "Inside the Supreme Court of India complex, New Delhi (file photo)"
   overlay:
     value: "Now a party"
-related: [bilkis-bano-supreme-court-impleadment-plea-convicts-bail, supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts, suspension-of-sentence-explained-tejpal-supreme-court]
+related: [supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought, bilkis-bano-supreme-court-impleadment-plea-convicts-bail, supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts, suspension-of-sentence-explained-tejpal-supreme-court]
 seo:
   title: "Supreme Court makes Bilkis Bano a party in convicts' appeal"
   description: "The Supreme Court has allowed Bilkis Bano to be impleaded in the appeals of two convicts whose life sentences it suspended on October 28, 2026. What it means for the bail."
@@ -56,8 +56,8 @@ sources:
 verification:
   status: approved
   notes:
-    - "The Supreme Court orders of October 14 and October 28, 2026 were opened and read in full in this run. The bench, the sections of conviction, the sessions case and FIR numbers, the May 4, 2017 High Court judgment, the reasons for suspending the sentences, the exact words of the operative paragraph and the absence of any recorded notice to Bilkis Bano come from them. The October 28 order was read as hosted by Bar and Bench because the court's own copy was not found."
-    - "The order of December 7, 2026 was not available on the Supreme Court's website when this was written. Justice Sundresh's remark that everyone has the right to be heard is as reported by LiveLaw; the submissions of Senior Advocates Shobha Gupta and Siddharth Luthra, the bench's refusal to go into the objections at this stage and its observation about amending the application are as reported by LiveLaw, Bar and Bench and LawBeat, and are attributed."
+    - "The Supreme Court orders of October 14 and October 28, 2026, were opened and read in full in this run. The bench, the sections of conviction, the sessions case and FIR numbers, the May 4, 2017 High Court judgment, the reasons for suspending the sentences, the exact words of the operative paragraph and the absence of any recorded notice to Bilkis Bano come from them. The October 28 order was read as hosted by Bar and Bench because the court's own copy was not found."
+    - "The order of December 7, 2026, was not available on the Supreme Court's website when this was written. Justice Sundresh's remark that everyone has the right to be heard is as reported by LiveLaw; the submissions of Senior Advocates Shobha Gupta and Siddharth Luthra, the bench's refusal to go into the objections at this stage and its observation about amending the application are as reported by LiveLaw, Bar and Bench and LawBeat, and are attributed."
     - "Reports differ on when her applications were filed. LiveLaw's December 4 report said they had been filed; Bar and Bench gives November 30 and names her advocate-on-record as Aditya Ranjan. The copy says they were filed in late November and reported on December 4."
     - "LawBeat numbers the matters Criminal Appeal Nos. 5118-5119 of 2026, which follows from leave being granted on October 28 in SLP (Crl) Nos. 5265-5266/2026. Both are given."
     - "Luthra's submission that Bilkis Bano did not disclose a Gujarat High Court order refusing her intervention is his, as reported by LiveLaw. That order was not read in this run and the copy attributes the claim to him."
@@ -90,7 +90,7 @@ The order gives its reasons. The two had been in prison for **more than seventee
 
 The 11 men were convicted by a special court in Mumbai in 2008 of offences including murder and gang rape, in a case arising out of **FIR No. 59 of 2002** registered at Godhra Town police station. The Bombay High Court upheld the convictions on May 4, 2017.
 
-In August 2022 the Gujarat government remitted their sentences and all 11 walked out. It was Bilkis Bano's petition that undid that: on January 8, 2024 the Supreme Court held that Gujarat was not the government competent to decide remission, because the trial had been held in Maharashtra, and the men surrendered that month. The October bail order was the first relief any of them had since, and again it came in a proceeding she was not part of.
+In August 2022 the Gujarat government remitted their sentences and all 11 walked out. It was Bilkis Bano's petition that undid that: on January 8, 2024, the Supreme Court held that Gujarat was not the government competent to decide remission, because the trial had been held in Maharashtra, and the men surrendered that month. The October bail order was the first relief any of them had since, and again it came in a proceeding she was not part of.
 
 ## What it does not decide
 
@@ -99,3 +99,5 @@ The impleadment settles her standing, not the bail. Joshi and Modhiya remain out
 ## Why it matters
 
 Victims have no automatic place in an appeal filed by a convict, which is a case between the accused and the State. That is how a woman whose case has twice been to the Supreme Court found herself reading about the release of two of her attackers. Monday's order does not change the rule, but it puts her in the room for the rest of this case.
+
+*Later: on December 9 a bench of Justices Sundresh and Varale dismissed a separate review petition by convict Ramesh Rupabhai Chandana and others as an "afterthought". [Read our report](/law/supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought/).*

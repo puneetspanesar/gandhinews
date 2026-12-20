@@ -24,7 +24,7 @@ hero:
   alt: "सुप्रीम कोर्ट परिसर के भीतर, नई दिल्ली (फ़ाइल फ़ोटो)"
   overlay:
     value: "अब पक्षकार"
-related: [bilkis-bano-supreme-court-impleadment-plea-convicts-bail, supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts, suspension-of-sentence-explained-tejpal-supreme-court]
+related: [supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought, bilkis-bano-supreme-court-impleadment-plea-convicts-bail, supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts, suspension-of-sentence-explained-tejpal-supreme-court]
 seo:
   title: "बिलकिस बानो दोषियों की अपील में पक्षकार बनाई गईं"
   description: "सुप्रीम कोर्ट ने बिलकिस बानो को उन दो दोषियों की अपीलों में पक्षकार बना दिया जिनकी सज़ा 28 अक्टूबर 2026 को निलंबित हुई थी। इसका ज़मानत पर क्या असर होगा।"
@@ -95,3 +95,5 @@ verification:
 ## यह क्यों मायने रखता है
 
 किसी दोषी की दायर अपील में पीड़ित को अपने आप जगह नहीं मिलती, क्योंकि वह मुकदमा आरोपी और राज्य के बीच होता है। यही वजह है कि जिस महिला का मामला दो बार सुप्रीम कोर्ट तक जा चुका है, उसे अपने दो हमलावरों की रिहाई की खबर अख़बारों से मिली। सोमवार का आदेश यह नियम नहीं बदलता, लेकिन इस मुकदमे के बाकी हिस्से में उन्हें कमरे के भीतर खड़ा कर देता है।
+
+*आगे: 9 दिसंबर को जस्टिस सुंदरेश और जस्टिस वराले की पीठ ने दोषी रमेश रूपाभाई चांदना और अन्य की एक अलग पुनर्विचार याचिका को "बाद में सूझी बात" बताकर ख़ारिज कर दिया। [हमारी रिपोर्ट पढ़ें](/hi/law/supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought/)।*

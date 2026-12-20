@@ -11,7 +11,7 @@ published: 2026-12-19T17:46:00+05:30
 updated: 2026-12-19T17:46:00+05:30
 location: New Delhi
 keyPoints:
-  - "The Supreme Court on December 18, 2026 held that a woman who had **a brief relationship with a married man**, while her own marriage still subsisted, is not his 'wife' under Section 125 of the CrPC."
+  - "The Supreme Court on December 18, 2026, held that a woman who had **a brief relationship with a married man**, while her own marriage still subsisted, is not his 'wife' under Section 125 of the CrPC."
   - "The court said the presumption of marriage from cohabitation **needs a reasonably long period** and two people legally free to marry each other."
   - "It restored a Purnia Family Court order of 2019 dismissing the claim and said **the liberal reading of 'wife'** for women in long relationships is not diluted."
 hero:
@@ -27,16 +27,16 @@ infographic:
   dek: "Supreme Court restores a 2019 Family Court order"
   motif: scales
   timeline:
-    - {date: "Nov 2010", text: "Alleged temple marriage in Purnia", icon: house-line}
-    - {date: "Jul 2013", text: "Maintenance case filed in Family Court", icon: file-text}
-    - {date: "Jun 2019", text: "Family Court dismisses the claim", icon: gavel}
-    - {date: "Jan 2026", text: "Patna High Court orders ₹10,000 a month", icon: bank}
-    - {date: "Dec 2026", text: "Supreme Court restores the dismissal", icon: scales}
+    - {date: "November 2010", text: "Alleged temple marriage in Purnia", icon: house-line}
+    - {date: "July 2013", text: "Maintenance case filed in Family Court", icon: file-text}
+    - {date: "June 2019", text: "Family Court dismisses the claim", icon: gavel}
+    - {date: "January 2026", text: "Patna High Court orders ₹10,000 a month", icon: bank}
+    - {date: "December 2026", text: "Supreme Court restores the dismissal", icon: scales}
   source: "Supreme Court judgment of December 18, 2026, 2026 INSC 1404"
 related: []
 seo:
   title: "Supreme Court: brief relationship no ground for maintenance"
-  description: "The Supreme Court held on December 18, 2026 that a married woman's brief relationship with a married man does not make her his 'wife' under Section 125 CrPC."
+  description: "The Supreme Court held on December 18, 2026, that a married woman's brief relationship with a married man does not make her his 'wife' under Section 125 CrPC."
 sources:
   - title: "Awdhesh Kumar Sinha versus Nitu Sinha & Another, Criminal Appeal of 2026 (arising out of SLP (Criminal) No. 4730 of 2026), 2026 INSC 1404, judgment of December 18, 2026"
     publisher: "Supreme Court of India"
@@ -76,7 +76,7 @@ The woman married in 2005 and had a daughter; her husband, she said, went missin
 
 She said they married at a temple in Purnia on November 3, 2010, and that he hid his existing marriage. After a criminal complaint in 2012 and a compromise, they lived together again, she said, until May 10, 2013, when he turned her and her daughter out. She filed for maintenance on July 5, 2013. He denied any marriage.
 
-The Family Court at Purnia dismissed her claim on June 12, 2019. It found no proof of the temple marriage and noted that **her first marriage was never dissolved**. On January 27, 2026 the Patna High Court set that order aside, sent the case back and ordered interim maintenance, relying only on the Supreme Court's 2011 observations in Chanmuniya versus Virendra Kumar Singh Kushwaha. The Supreme Court stayed that order on March 20, 2026.
+The Family Court at Purnia dismissed her claim on June 12, 2019. It found no proof of the temple marriage and noted that **her first marriage was never dissolved**. On January 27, 2026, the Patna High Court set that order aside, sent the case back and ordered interim maintenance, relying only on the Supreme Court's 2011 observations in Chanmuniya versus Virendra Kumar Singh Kushwaha. The Supreme Court stayed that order on March 20, 2026.
 
 ## The question, and why Chanmuniya did not help
 
@@ -99,7 +99,7 @@ Taking the woman's own account at its highest, the bench found that **the associ
 The court said it "has not been entrusted to pass moral judgement on the choices made by adults", and called the woman's circumstances "unfortunate". But "sympathy alone cannot be a ground" for **placing on the man an obligation** the law does not impose. It also held he is not liable for the daughter, who is not his child, and faulted the High Court for ordering ₹10,000 a month without even a prima facie finding that she was his wife.
 
 ```timeline
-{"title":"How the claim travelled","items":[{"date":"Nov 3, 2010","text":"Alleged temple marriage in Purnia"},{"date":"Jul 5, 2013","text":"Maintenance case filed in the Family Court"},{"date":"Jun 12, 2019","text":"Family Court dismisses the claim after trial"},{"date":"Jan 27, 2026","text":"Patna High Court remands and orders ₹10,000 a month"},{"date":"Dec 18, 2026","text":"Supreme Court restores the Family Court's order"}]}
+{"title":"How the claim travelled","items":[{"date":"November 3, 2010","text":"Alleged temple marriage in Purnia"},{"date":"July 5, 2013","text":"Maintenance case filed in the Family Court"},{"date":"June 12, 2019","text":"Family Court dismisses the claim after trial"},{"date":"January 27, 2026","text":"Patna High Court remands and orders ₹10,000 a month"},{"date":"December 18, 2026","text":"Supreme Court restores the Family Court's order"}]}
 ```
 
 ## What changes for women in live-in relationships, and what does not

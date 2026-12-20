@@ -1,23 +1,23 @@
 # News: explosion at Chinakuri No. 3 Colliery, Kulti, near Asansol, December 13, 2026. A cross-section of an underground mine:
 # the headframe over the shaft, the ventilation fan house, the 6th and 13th levels and the lower workings. The depth, the
 # number of galleries and the layout are schematic (no plan of the mine is public); the level numbers, the fan restoration time,
-# the gas reading and the worker estimates come from the story. The small helmeted figures stand for workers in general and are
+# the toll, the flooding and the divers come from the story's December 20 update. The small helmeted figures stand for workers in general and are
 # not a count. The India locator marks West Bengal.
 from gnig import *
 STR = {
- 'en': dict(kicker='Chinakuri No. 3 Colliery, December 13, 2026', headline='Toll rises to 33, rescuers still searching', dek='Gas and a damaged ventilation system slowed the rescue near Asansol',
-            source='Ministry of Coal, December 14, 2026; Eastern Coalfields bulletin; District Magistrate, Paschim Bardhaman; toll: Eastern Coalfields update as reported, December 17',
+ 'en': dict(kicker='Chinakuri No. 3 Colliery: blast December 13, position as of December 20, 2026', headline='Toll reaches 42 in a flooded mine', dek='Gas, damaged ventilation and water have slowed the rescue near Asansol',
+            source='Ministry of Coal, December 14, 2026; Eastern Coalfields bulletin; District Magistrate, Paschim Bardhaman; toll: Chief Minister of West Bengal as reported, December 19 and 20',
             india='West Bengal', place=['Kulti, near Asansol,', 'Paschim Bardhaman'], surface='Surface', head='Headframe over the shaft',
-            fan=['Main ventilation fan: damaged', 'by the blast, restored 2:40 am'], l6='6th level', l13='13th level',
-            resc=['Rescuers had reached the', '13th level by Monday morning'], gas=['Carbon monoxide above', '2,000 parts per million'],
-            below='Lower workings', est='40 to 50', estl='workers first estimated underground', blast=['Explosion at about 7 pm,', 'second shift, December 13'],
+            fan=['Main ventilation fan:', 'damaged by the blast'], l6='Upper workings', l13='Middle workings',
+            resc=['Rescue teams, joined by', 'Army divers'], gas=['Toxic gas and damaged', 'ventilation held rescuers back'],
+            below='Lower workings, flooded', est='42', estl='dead by December 20: 34 brought out, 8 located', blast=['Explosion at about 7 pm,', 'second shift, December 13'],
             schem='Cross-section is schematic, not to scale'),
- 'hi': dict(kicker='चिनाकुरी नंबर 3 कोलियरी, 13 दिसंबर 2026', headline='मृतकों की संख्या 33, तलाश जारी', dek='आसनसोल के पास गैस और खराब वेंटिलेशन व्यवस्था ने बचाव धीमा किया',
-            source='कोयला मंत्रालय, 14 दिसंबर 2026; ईस्टर्न कोलफील्ड्स बुलेटिन; ज़िलाधिकारी, पश्चिम बर्धमान; मृतकों की संख्या: ईस्टर्न कोलफील्ड्स अपडेट, रिपोर्टों के अनुसार, 17 दिसंबर',
+ 'hi': dict(kicker='चिनाकुरी नंबर 3 कोलियरी: धमाका 13 दिसंबर, स्थिति 20 दिसंबर 2026 तक', headline='पानी भरी खदान में मृतकों की संख्या 42', dek='आसनसोल के पास गैस, खराब वेंटिलेशन और पानी ने बचाव धीमा किया',
+            source='कोयला मंत्रालय, 14 दिसंबर 2026; ईस्टर्न कोलफील्ड्स बुलेटिन; ज़िलाधिकारी, पश्चिम बर्धमान; मृतकों की संख्या: पश्चिम बंगाल के मुख्यमंत्री, रिपोर्टों के अनुसार, 19 और 20 दिसंबर',
             india='पश्चिम बंगाल', place=['कुल्टी, आसनसोल के पास,', 'पश्चिम बर्धमान'], surface='सतह', head='शाफ़्ट के ऊपर हेडफ़्रेम',
-            fan=['मुख्य वेंटिलेशन पंखा: धमाके से', 'क्षतिग्रस्त, तड़के 2:40 बजे ठीक'], l6='छठा स्तर', l13='13वां स्तर',
-            resc=['सोमवार सुबह तक बचावकर्मी', '13वें स्तर तक पहुंचे'], gas=['कार्बन मोनोऑक्साइड', '2,000 पार्ट्स प्रति मिलियन से ऊपर'],
-            below='निचले हिस्से', est='40 से 50', estl='मज़दूर, शुरुआती अनुमान', blast=['करीब शाम 7 बजे विस्फोट,', 'दूसरी पाली, 13 दिसंबर'],
+            fan=['मुख्य वेंटिलेशन पंखा:', 'धमाके से क्षतिग्रस्त'], l6='ऊपरी हिस्से', l13='बीच के हिस्से',
+            resc=['बचाव दल, साथ में', 'सेना के गोताखोर'], gas=['ज़हरीली गैस और ख़राब', 'वेंटिलेशन ने बचाव रोका'],
+            below='निचले हिस्से, पानी भरा', est='42', estl='मौतें, 20 दिसंबर तक: 34 शव निकाले गए, 8 मिले', blast=['करीब शाम 7 बजे विस्फोट,', 'दूसरी पाली, 13 दिसंबर'],
             schem='क्रॉस-सेक्शन सांकेतिक है, पैमाने पर नहीं'),
 }
 def headframe(x, y, P, h=96):
@@ -79,8 +79,8 @@ def draw(P, S, lang):
     a.append(hatch(P, 'gz', 10, 2.6))
     a.append(f'<path d="M{shx+40} {L13+24} C 560 {L13+90}, 760 {L13+70}, 900 {L13+100} S 1150 {L13+80}, 1200 {L13+100} V{LOW-26} H{shx+40} Z" fill="url(#gz)" opacity="0.7"/>')
     n.append(TL(880, L13 + 42, S['gas'], 13, 700))
-    # workers in the lower workings: generic, not a count
-    a.append(''.join(miner(x, LOW + 18) for x in range(500, 1000, 70)))
+    # water filling the lower workings
+    a.append(''.join(f'<path d="M{shx+16} {LOW-8+k*10} ' + ' '.join(f'q 12 -6 24 0 t 24 0' for _ in range(15)) + '" fill="none" stroke="#fff" stroke-width="1.6" opacity="0.85"/>' for k in range(3)))
     # blast mark
     bx, by = 1120, LOW + 40
     a.append(''.join(f'<path d="M{bx+7*math.cos(t):.1f} {by-40+7*math.sin(t):.1f} L{bx+17*math.cos(t):.1f} {by-40+17*math.sin(t):.1f}" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>' for t in [k * math.pi / 4 for k in range(8)]))

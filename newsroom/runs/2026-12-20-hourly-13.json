@@ -1,0 +1,34 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-20T12:43:13+05:30",
+ "end": "2026-12-20T12:58:23+05:30",
+ "summary": "Bilkis Bano convict's review plea dismissed; Chinakuri toll 42 and arrests; Section 125 ruling republished",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners",
+   "why": "The main graphic and both covers show the state of the mine on December 14, not December 20. The headline says 'Toll reaches 42 in a flooded mine', but the drawing shows no water at all. It still says 'Rescuers had reached the 13th level by Monday morning', 'restored 2:40 am' and '40 to 50 workers first estimated underground', and it draws eight standing workers in the lower workings. These are six-day-old figures on today's update, so the picture contradicts its own headline.",
+   "done": "Redrew the scene in both languages (3x2, covers): kicker now says position as of December 20, lower workings drawn flooded, rescuers' callout says Army divers joined, gas callout no longer gives the December 14 reading, big figure is 42 (34 brought out, 8 located), level numbers replaced by upper/middle/lower workings, stale 'Monday morning', '2:40 am' and '40 to 50' callouts removed, the standing workers in the lower workings replaced by water."
+  },
+  {
+   "id": "chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners",
+   "why": "Rule 14: the December 20 update names an outlet: 'All India Radio reported' (Hindi: 'ऑल इंडिया रेडियो के मुताबिक'). The copy also contradicts itself. The December 17 update says 'two people, including a director of the company, have been arrested', while the December 20 update says director Alok Agarwal is still being sought. It also mixes 'pillar' and 'level': the quote says 'from the sixth to the 13th pillar', but the text and graphic say '13th level'.",
+   "done": "'All India Radio reported' replaced with 'according to reports' (Hindi too). December 17 arrest line now says two people from the company had been arrested by then, per reports at the time, and that the Chief Minister later said the MD was among those held and director Alok Agarwal is still sought (both languages). Pillar appears only inside ECL chairman's quote; the graphic no longer uses level numbers."
+  },
+  {
+   "id": "supreme-court-dismisses-bilkis-bano-convict-review-plea-afterthought",
+   "why": "The main picture is a generic stand-in, the Supreme Court building file photo. The story is a ruling by a named bench, Justices M.M. Sundresh and Prasanna B. Varale, so the people who acted are not shown. The sister story in this run (story 03) correctly shows the judge who wrote its ruling.",
+   "done": "Swapped the main picture for a portrait of Justice Prasanna B. Varale (Supreme Court of India, GODL-India, via Commons), found by the finder this run; Justice Sundresh's only free portrait is 400 px, below the main-picture minimum. Hero need, subjects and alt updated in both languages."
+  },
+  {
+   "id": "supreme-court-section-125-maintenance-married-woman-brief-relationship-married-man",
+   "why": "Rule 14: the English timeline block uses abbreviated dates: 'Nov 3, 2010', 'Jul 5, 2013', 'Jun 12, 2019', 'Jan 27, 2026', 'Dec 18, 2026'. The infographic timeline in the front matter also uses 'Nov 2010', 'Jul 2013' and so on.",
+   "done": "Timeline dates written in full in the body facts block and the front-matter infographic timeline."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
