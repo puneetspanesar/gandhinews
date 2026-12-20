@@ -37,10 +37,10 @@ infographic:
     - {date: "Dec 19", text: "Kharge and Rahul Gandhi write to the PM", icon: envelope-simple}
     - {date: "Dec 21", text: "Session opens", icon: bank}
     - {date: "Dec 30", text: "Session due to end", icon: calendar-check}
-  source: "Letter of December 19, 2026 posted by the Congress and Mallikarjun Kharge; All India Radio, December 5 and 6, 2026"
+  source: "Letter of December 19, 2026, posted by the Congress and Mallikarjun Kharge; All India Radio, December 5 and 6, 2026"
 seo:
   title: "Kharge, Rahul Gandhi write to PM: debate SIR, tribal rights"
-  description: "Mallikarjun Kharge and Rahul Gandhi wrote to PM Modi on December 19, 2026 seeking a Winter Session debate on the SIR and Adivasi rights, calling it the shortest session."
+  description: "Mallikarjun Kharge and Rahul Gandhi wrote to PM Modi on December 19, 2026, seeking a Winter Session debate on the SIR and Adivasi rights, calling it the shortest session."
 sources:
   - title: "Joint letter of Mallikarjun Kharge and Rahul Gandhi, Leaders of the Opposition, to Prime Minister Narendra Modi, December 19, 2026 (letter image posted by Mallikarjun Kharge on X)"
     publisher: "Mallikarjun Kharge, Leader of the Opposition, Rajya Sabha (@kharge)"
@@ -75,7 +75,7 @@ sources:
 verification:
   status: approved
   notes:
-    - "The letter was read in full from the image attached to Mallikarjun Kharge's X post (06:31 UTC, 12:01 pm IST, December 19, 2026) and the identical image on the Congress account's post (06:27 UTC, 11:57 am IST). x.com itself could not be opened in this run; the post text and image address were read through the fxtwitter mirror of those two posts, and the post text was confirmed through X's own oEmbed service. The image (Parliament of India letterhead, dated 19th December, 2026, signed by both) was downloaded from pbs.twimg.com and read. Every quote from the letter is copied from that image."
+    - "The letter was read in full from the image attached to Mallikarjun Kharge's X post (06:31 UTC, 12:01 pm IST, December 19, 2026) and the identical image on the Congress account's post (06:27 UTC, 11:57 am IST). x.com itself could not be opened in this run; the post text and image address were read through the fxtwitter mirror of those two posts, and the post text was confirmed through X's own oEmbed service. The image (Parliament of India letterhead, dated December 19, 2026, signed by both) was downloaded from pbs.twimg.com and read. Every quote from the letter is copied from that image."
     - "The letter was not on inc.in's press release list when checked at about 6 pm IST (latest item dated December 18)."
     - "Session dates and seven sittings are from All India Radio (December 5 and 6). No PIB release or Lok Sabha/Rajya Sabha bulletin was opened in this run; the Ministry of Parliamentary Affairs handbook linked in our December 8 fact check now returns 404. The historical comparison is from that fact check."
     - "The letter says the Home Minister stated in Parliament and outside that the government is ready for a detailed deliberation on the SIR. We found no record of that statement in this run; it is reported as the letter's claim."
@@ -117,7 +117,7 @@ Gaurav Gogoi, the Congress's deputy leader in the Lok Sabha, put the party's ang
 
 ## Is it the shortest?
 
-The dates are the government's own. Parliamentary Affairs Minister Kiren Rijiju announced on December 5 that President Droupadi Murmu had approved summoning both Houses, on the government's recommendation, for a session that "will commence on the 21st of this month and continue until the 30th of December". The ten days hold **seven sittings**. Rijiju said the Christmas holiday would be taken into consideration.
+The dates are the government's own. Parliamentary Affairs Minister Kiren Rijiju announced on December 5 that President Droupadi Murmu had approved summoning both Houses, on the government's recommendation, for a session that "will commence on the 21st of this month and continue until the December 30". The ten days hold **seven sittings**. Rijiju said the Christmas holiday would be taken into consideration.
 
 The word "separate" in the letter matters. This year's Monsoon Session, which first met from July 20 to August 13, was left unprorogued for months and called back in late November, when it took up the delimitation bills; its reconvened sittings ran into the first days of December before the President prorogued it. The Winter Session is a fresh session, summoned after that.
 
@@ -132,3 +132,5 @@ Whether either subject is debated depends on the business the government lists a
 ## What happens next
 
 The Winter Session **opens on Monday, December 21**. The Prime Minister has not answered the letter publicly, and neither the Parliamentary Affairs Ministry nor the BJP has commented on it.
+
+Update, December 20, 2026: at the [all-party meeting on Sunday](/politics/all-party-meeting-winter-session-eight-items-gst-banking-bills/) the government listed eight items of business for the session, and the Congress again asked for debates on the tribal unrest and the SIR.
