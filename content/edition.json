@@ -1,10 +1,10 @@
 {
-  "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
-  "lead": "delhi-court-orders-fir-sonia-gandhi-1980-voter-roll-entry",
-  "top": [
-    "kharge-rahul-letter-modi-sir-tribal-debate-winter-session",
-    "ncpcr-draft-guidelines-children-social-media-gaming-explained",
-    "supreme-court-rajasthan-jojari-river-paralysis-pollution-board-rudderless",
-    "supreme-court-bengal-revisit-welfare-denial-sir-deleted-voters"
-  ]
+ "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
+ "lead": "delhi-court-orders-fir-sonia-gandhi-1980-voter-roll-entry",
+ "top": [
+  "rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike",
+  "kharge-rahul-letter-modi-sir-tribal-debate-winter-session",
+  "supreme-court-vantara-chelameswar-commission-acquisitions-after-september-2025",
+  "ncpcr-draft-guidelines-children-social-media-gaming-explained"
+ ]
 }

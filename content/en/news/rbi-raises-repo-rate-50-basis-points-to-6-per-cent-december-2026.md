@@ -124,3 +124,5 @@ On the rupee, the Governor said the RBI remained committed to "ensuring orderly 
 ## What happens next
 
 The minutes of the meeting, which will show how each member argued, will be published on **December 18, 2026**. The next meeting is on February 3 to 5, 2027. The committee said it would "endeavour to progressively align inflation with its target", adding that "reining in inflation is the best guarantee of sustainable growth over the medium term".
+
+The minutes were published on December 18: [what each member argued](/economy/rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike/).

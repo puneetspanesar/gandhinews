@@ -6437,5 +6437,49 @@
   "alt_hi": "मल्लिकार्जुन खड़गे (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Shri_Mallikarjun_Kharge_takes_over_the_charge_of_Union_Minister_for_Railways,_in_New_Delhi_on_June_19,_2013_(cropped).jpg",
   "cut": false
+ },
+ "rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike": {
+  "id": "s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike",
+  "src": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-en-3x2-1280.jpg",
+  "src800": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Why the RBI chose a half-point rise",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: आरबीआई ने आधा प्रतिशत बढ़ोतरी क्यों चुनी",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-hi-3x2-1280.jpg",
+    "src800": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-en-t-1280.jpg",
+    "src800": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-hi-t-1280.jpg",
+    "src800": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-en-1280.jpg",
+    "src800": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-hi-1280.jpg",
+    "src800": "/photos/s-rbi-mpc-minutes-december-2026-malhotra-firm-forceful-rate-hike-hi-640.jpg"
+   }
+  },
+  "ihash": "51ea2dd4be4c",
+  "nophoto": "no Sanjay Malhotra photo at 900px or more; library, quick_photo, PIB (mal), finder e07 and e07b found only 391 and 484 px"
  }
 }

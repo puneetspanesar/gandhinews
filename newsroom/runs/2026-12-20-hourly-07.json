@@ -1,0 +1,13 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-20T06:43:08+05:30",
+ "end": "2026-12-20T07:24:44+05:30",
+ "summary": "RBI MPC minutes (economy news); Sonia Gandhi FIR stays lead",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": null,
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
