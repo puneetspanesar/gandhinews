@@ -6514,5 +6514,59 @@
   "alt_hi": "20 दिसंबर 2026 को नई दिल्ली में संसद भवन एनेक्सी में सर्वदलीय बैठक के बाद मीडिया से बात करते संसदीय कार्य मंत्री किरेन रिजिजू",
   "page": "https://pib.gov.in/PressReleasePage.aspx?PRID=2352108",
   "cut": false
+ },
+ "modi-bjp-national-executive-trade-deals-shah-political-resolution": {
+  "id": "o-modi-bjp-national-executive-trade-deals-shah-political-resolution",
+  "src": "/photos/o-modi-bjp-national-executive-trade-deals-shah-political-resolution-1280.jpg",
+  "src800": "/photos/o-modi-bjp-national-executive-trade-deals-shah-political-resolution-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 672,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Narendra Modi (file photo)",
+  "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-modi-bjp-national-executive-trade-deals-shah-political-resol-1280.jpg",
+   "src800": "/photos/t-modi-bjp-national-executive-trade-deals-shah-political-resol-640.jpg",
+   "cutout": true,
+   "with": [
+    "ladakh-hill-council-results-congress-largest-party-eight-councils",
+    "special-intensive-revision-how-to-check-your-name",
+    "special-session-of-parliament-explained-shah-offer-cec-removal"
+   ],
+   "kind": "portrait",
+   "subj": "18183878fcfdff",
+   "credit": "Photos: Ms Sarah Welch / Wikimedia Commons, CC BY-SA 4.0; Election Commission of India / Wikimedia Commons; Fotokannan / Wikimedia Commons; Nikhilb239 / Wikimedia Commons"
+  }
+ },
+ "modi-trade-deals-45-per-cent-global-economy-claim": {
+  "id": "o-modi-trade-deals-45-per-cent-global-economy-claim",
+  "src": "/photos/o-modi-trade-deals-45-per-cent-global-economy-claim-1280.jpg",
+  "src800": "/photos/o-modi-trade-deals-45-per-cent-global-economy-claim-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1161,
+  "credit": "Photo: Prime Minister's Office / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Narendra Modi (file photo)",
+  "alt_hi": "नरेंद्र मोदी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_2021_(cropped).jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-modi-trade-deals-45-per-cent-global-economy-claim-1280.jpg",
+   "src800": "/photos/t-modi-trade-deals-45-per-cent-global-economy-claim-640.jpg",
+   "cutout": true,
+   "with": [
+    "parliamentary-committees-jpc-standing-select-explained",
+    "rajya-sabha-weight-joint-sitting-president-election-850-lok-sabha-explained",
+    "8th-pay-commission-explained-salary-pension-fitment-factor"
+   ],
+   "kind": "portrait",
+   "subj": "ffe7e7e7e1e1c0c0",
+   "credit": "Photos: Narendra Modi / Wikimedia Commons; Reply.rajrewal / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Pinakpani / Wikimedia Commons"
+  }
  }
 }
