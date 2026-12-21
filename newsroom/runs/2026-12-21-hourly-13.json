@@ -1,0 +1,19 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-21T12:42:58+05:30",
+ "end": "2026-12-21T12:57:37+05:30",
+ "summary": "Madras HC full bench: no HR&CE contribution from denominational temples",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "madras-high-court-full-bench-denominational-temples-hrce-contribution-salaries",
+   "why": "The English hero overlay reads '12% levy struck for denominational temples'. 'Struck' reads as 'struck down', but the story itself says the order does not strike down Section 92 or Section 12. The cou",
+   "done": "English overlay changed to 'No 12% levy on denominational temples', matching the Hindi."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}
