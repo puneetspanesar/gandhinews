@@ -1,0 +1,19 @@
+{
+ "run": "hourly-18",
+ "start": "2026-12-21T17:42:58+05:30",
+ "end": "2026-12-21T18:14:10+05:30",
+ "summary": "GST Bills introduced (lead); CLAT 2027 counselling on hold; bills tracker updated",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "homepage",
+   "why": "Stale and preview items in the auto-filled bands; RBI infographic beside the lead; balance",
+   "done": "Re-pinned top to today's CLAT, BJP executive and Madras HC pieces (RBI infographic card removed from beside the lead); moved the all-party preview link to the end of the lead package. The remaining auto-filled bands (G20, older law cards) are set by HomeA.astro's age rules, not by this run; left for the owner and noted in the report. Homepage notes never hold stories (RUNBOOK.md Nov 18 rule)."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

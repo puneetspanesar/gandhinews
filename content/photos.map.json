@@ -6581,5 +6581,38 @@
   "alt_hi": "चेन्नई में मद्रास हाईकोर्ट की इमारत (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:Madras_High_Court-2-North_fort_road-chennai-India.jpg",
   "cut": false
+ },
+ "gst-amendment-bills-introduced-lok-sabha-arrest-power-section-69-omitted": {
+  "id": "o-gst-amendment-bills-introduced-lok-sabha-arrest-power-section-69-omitted",
+  "src": "/photos/o-gst-amendment-bills-introduced-lok-sabha-arrest-power-section-69-omitted-1280.jpg",
+  "src800": "/photos/o-gst-amendment-bills-introduced-lok-sabha-arrest-power-section-69-omitted-640.jpg",
+  "width": 1280,
+  "height": 1003,
+  "srcWidth": 2055,
+  "credit": "Photo: Ministry of Commerce and Industry (India) / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Nirmala Sitharaman (file photo)",
+  "alt_hi": "निर्मला सीतारमण (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Minister_of_State_for_Commerce_%26_Industry_(Independent_Charge),_Smt._Nirmala_Sitharaman_addressing_a_press_conference,_in_New_Delhi_on_October_14,_2016.jpg",
+  "cut": {
+   "src": "/photos/cut-o-gst-amendment-bills-introduced-lok-sabha-arrest-power-section-69-omitted-1280.webp",
+   "src800": "/photos/cut-o-gst-amendment-bills-introduced-lok-sabha-arrest-power-section-69-omitted-640.webp",
+   "width": 1280,
+   "height": 985
+  }
+ },
+ "clat-2027-counselling-halted-consortium-undertaking-delhi-high-court-answer-key": {
+  "id": "o-clat-2027-counselling-halted-consortium-undertaking-delhi-high-court-answer-key",
+  "src": "/photos/o-clat-2027-counselling-halted-consortium-undertaking-delhi-high-court-answer-key-1280.jpg",
+  "src800": "/photos/o-clat-2027-counselling-halted-consortium-undertaking-delhi-high-court-answer-key-640.jpg",
+  "width": 1280,
+  "height": 857,
+  "srcWidth": 3872,
+  "credit": "Photo: Smuconlaw / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "The National Law School of India University in Bengaluru, where the Consortium of National Law Universities is based (file photo)",
+  "alt_hi": "बेंगलुरु की नेशनल लॉ स्कूल ऑफ़ इंडिया यूनिवर्सिटी, जहां नेशनल लॉ यूनिवर्सिटी कंसोर्टियम का दफ़्तर है (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Law_School_of_India_University,_Bangalore,_India_-_20130524-05.JPG",
+  "cut": false
  }
 }

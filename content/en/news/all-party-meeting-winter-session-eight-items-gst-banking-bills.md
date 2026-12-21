@@ -11,7 +11,7 @@ published: 2026-12-20T18:02:00+05:30
 updated: 2026-12-20T18:02:00+05:30
 location: New Delhi
 follows: kharge-rahul-letter-modi-sir-tribal-debate-winter-session
-development: "On December 20, 2026 the government told an all-party meeting that eight items of business (seven legislative, one financial) are tentatively listed for the session's seven sittings; opposition parties pressed for debates on the SIR, tribal unrest and the Chinakuri mine blast."
+development: "On December 20, 2026, the government told an all-party meeting that eight items of business (seven legislative, one financial) are tentatively listed for the session's seven sittings; opposition parties pressed for debates on the SIR, tribal unrest and the Chinakuri mine blast."
 keyPoints:
   - "The government has **tentatively identified eight items of business, seven legislative and one financial**, for the Winter Session's seven sittings from December 21 to 30, the Parliamentary Affairs Ministry said."
   - "The Bills include **three GST amendments, a Banking Corporate Governance Reforms Bill** and an extension of the law that shields Delhi's unauthorised colonies from sealing and demolition."
@@ -25,7 +25,7 @@ hero:
 related: [kharge-rahul-letter-modi-sir-tribal-debate-winter-session, venugopal-shortest-winter-session-parliament-history-claim, gst-explained-slabs-council-revenue-sharing, chinakuri-colliery-explosion-asansol-ecl-rescue-trapped-miners, how-a-bill-becomes-law-in-india]
 seo:
   title: "All-party meet: 8 items for 7-sitting Winter Session"
-  description: "At the all-party meeting of December 20, 2026 the government listed eight items for the Winter Session, including GST and bank governance Bills. What the opposition wants."
+  description: "At the all-party meeting of December 20, 2026, the government listed eight items for the Winter Session, including GST and bank governance Bills. What the opposition wants."
 sources:
   - title: "Meeting with Leaders of All Political Parties in Parliament held today, the 20th December 2026 (Release ID 2352096)"
     publisher: "Ministry of Parliamentary Affairs, Press Information Bureau"
@@ -102,3 +102,5 @@ Several parties also objected again to the length of the session and to its timi
 ## What happens next
 
 Both Houses **meet on Monday, December 21**. Which subjects are debated, and for how long, is settled by the Business Advisory Committees of the Lok Sabha and the Rajya Sabha and by the presiding officers. With seven sittings, eight items of government business and the opposition's demands, every hour of the session is contested. The Delhi colonies Bill is the one with a hard deadline: unless Parliament passes it, or the government issues an ordinance, the protection it extends lapses on December 31.
+
+**Update, December 21, 6:05 pm:** The three GST amendment Bills were introduced in the Lok Sabha on the session's first day. [Our report on what they change](/economy/gst-amendment-bills-introduced-lok-sabha-arrest-power-section-69-omitted/) has the detail.
