@@ -1,0 +1,30 @@
+{
+  "k1": {
+    "query": "Priyank Kanungo",
+    "candidates": []
+  },
+  "k2": {
+    "query": "V. Ramasubramanian judge",
+    "candidates": [
+      {
+        "n": 0,
+        "title": "File:V Ramasubramanian.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:V_Ramasubramanian.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/V_Ramasubramanian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "width": 1820,
+        "height": 2260,
+        "licence": "GODL-India",
+        "author": "Supreme Court of India",
+        "credit": "https://main.sci.gov.in/chief-justice-judges",
+        "date": "2019-09-24 22:00:51",
+        "description": "Justice V Ramasubramanian is a Judge of Supreme Court of India.",
+        "thumb": "k2-0.jpg",
+        "url1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/V_Ramasubramanian.jpg/1600px-V_Ramasubramanian.jpg"
+      }
+    ]
+  },
+  "k3": {
+    "query": "Kanoongo NCPCR chairperson",
+    "candidates": []
+  }
+}
