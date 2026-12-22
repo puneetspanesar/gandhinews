@@ -1,9 +1,11 @@
 {
  "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
- "lead": "gst-amendment-bills-introduced-lok-sabha-arrest-power-section-69-omitted",
+ "lead": "supreme-court-refuses-32-week-pregnancy-termination-karnataka-high-court-viable-foetus",
  "top": [
-  "clat-2027-counselling-halted-consortium-undertaking-delhi-high-court-answer-key",
-  "modi-bjp-national-executive-trade-deals-shah-political-resolution",
-  "madras-high-court-full-bench-denominational-temples-hrce-contribution-salaries"
+  "supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath",
+  "madras-high-court-full-bench-denominational-temples-hrce-contribution-salaries",
+  "ncpcr-draft-guidelines-children-social-media-gaming-explained",
+  "gst-amendment-bills-introduced-lok-sabha-arrest-power-section-69-omitted",
+  "clat-2027-counselling-halted-consortium-undertaking-delhi-high-court-answer-key"
  ]
 }

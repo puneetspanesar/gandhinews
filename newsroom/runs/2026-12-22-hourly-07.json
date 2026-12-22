@@ -1,0 +1,19 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-22T06:43:52+05:30",
+ "end": "2026-12-22T07:15:42+05:30",
+ "summary": "Morning edition: SC refuses 32-week pregnancy termination (lead), MTP Act explainer, SC at full 38 judges",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath",
+   "why": "The headline is about Justice Ashwani Kumar Mishra and K.M. Nataraj taking oath, but the main picture is a file photo of the Supreme Court building, a generic stand-in that does not show either person (rules 1 and 3).",
+   "done": "No photo of Justice Ashwani Kumar Mishra or K.M. Nataraj exists in the library, quick_photo or the finder (run m07, Commons search empty), so under rule 11a the piece now carries a drawn scene (court front, a bench of 38 seats with 36 filled and 2 open, a timeline December 16 to 22 to scale), registered with --nophoto. It never leads."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

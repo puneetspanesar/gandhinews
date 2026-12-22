@@ -6614,5 +6614,91 @@
   "alt_hi": "बेंगलुरु की नेशनल लॉ स्कूल ऑफ़ इंडिया यूनिवर्सिटी, जहां नेशनल लॉ यूनिवर्सिटी कंसोर्टियम का दफ़्तर है (फ़ाइल फ़ोटो)",
   "page": "https://commons.wikimedia.org/wiki/File:National_Law_School_of_India_University,_Bangalore,_India_-_20130524-05.JPG",
   "cut": false
+ },
+ "supreme-court-refuses-32-week-pregnancy-termination-karnataka-high-court-viable-foetus": {
+  "id": "r-supreme-court-refuses-32-week-pregnancy-termination-karnataka-high-court-viable-foetus",
+  "src": "/photos/r-supreme-court-refuses-32-week-pregnancy-termination-karnataka-high-court-viable-foetus-1280.jpg",
+  "src800": "/photos/r-supreme-court-refuses-32-week-pregnancy-termination-karnataka-high-court-viable-foetus-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Photo: Supreme Court of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Surya Kant (file photo)",
+  "alt_hi": "सूर्यकांत (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Justice_Surya_Kant.jpg",
+  "cut": {
+   "src": "/photos/cut-r-supreme-court-refuses-32-week-pregnancy-termination-karnataka-high-court-viable-foetus-1280.webp",
+   "src800": "/photos/cut-r-supreme-court-refuses-32-week-pregnancy-termination-karnataka-high-court-viable-foetus-640.webp",
+   "width": 1213,
+   "height": 850
+  }
+ },
+ "supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath": {
+  "id": "s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath",
+  "src": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-en-3x2-1280.jpg",
+  "src800": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: The Supreme Court at full strength",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: सुप्रीम कोर्ट में पूरे 38 जज",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-hi-3x2-1280.jpg",
+    "src800": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-en-t-1280.jpg",
+    "src800": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-hi-t-1280.jpg",
+    "src800": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-en-1280.jpg",
+    "src800": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-hi-1280.jpg",
+    "src800": "/photos/s-supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath-hi-640.jpg"
+   }
+  },
+  "nophoto": "no free photo of Justice Ashwani Kumar Mishra or K.M. Nataraj; people library, quick_photo, finder m07 (Commons search empty)"
+ },
+ "mtp-act-explained-abortion-after-24-weeks-courts-medical-boards": {
+  "id": "r-mtp-act-explained-abortion-after-24-weeks-courts-medical-boards",
+  "src": "/photos/r-mtp-act-explained-abortion-after-24-weeks-courts-medical-boards-1280.jpg",
+  "src800": "/photos/r-mtp-act-explained-abortion-after-24-weeks-courts-medical-boards-640.jpg",
+  "width": 1280,
+  "height": 851,
+  "credit": "Photo: Moheen Reeyad / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "The Karnataka High Court building in Bengaluru (file photo)",
+  "alt_hi": "बेंगलुरु में कर्नाटक हाईकोर्ट की इमारत (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:High_Court_of_Karntaka,_Bangalore_(01).jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-mtp-act-explained-abortion-after-24-weeks-courts-medical-boa-1280.jpg",
+   "src800": "/photos/t-mtp-act-explained-abortion-after-24-weeks-courts-medical-boa-640.jpg",
+   "cutout": false,
+   "with": [
+    "supreme-court-suspends-sentences-bail-two-bilkis-bano-convicts",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "ffffc08000000000",
+   "credit": "Photos: Moheen Reeyad / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
  }
 }

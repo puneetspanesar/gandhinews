@@ -160,3 +160,5 @@ Of the 40, **31 come from the Bar and 9 from the judicial service**, and six are
 A collegium recommendation is not an appointment. The names now go to the Union Law Ministry, which processes them and sends them to the President; a judge is appointed only when the government notifies the warrant. The government can send a name back once for reconsideration, but under the Supreme Court's rulings a recommendation the collegium reiterates is binding.
 
 How the collegium chooses its names has been under scrutiny this year; our explainer on [former Chief Justice Gavai's letter to the President](/law/gavai-letter-president-collegium-judges-diversity-explained/) sets out what the record shows about who becomes a judge.
+
+**Update, December 22:** The President appointed Justice Mishra and Mr Nataraj on December 21, and they are to be sworn in on December 22. [Our report on the appointments](/law/supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath/).
