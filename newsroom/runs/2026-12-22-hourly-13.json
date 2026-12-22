@@ -1,0 +1,19 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-22T12:43:08+05:30",
+ "end": "2026-12-22T13:10:10+05:30",
+ "summary": "MHA order bars foreigners/OCI from protests (lead); Bombay HC strikes down CCMP law; Rahul Gandhi's questions disallowed",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "homepage",
+   "why": "editor: MHA order is the bigger story; stale/same-section cards",
+   "done": "lead set to the MHA order, Rahul piece moved beside it, top list pinned to pieces from the last 36 to 48 hours across sections"
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

@@ -6700,5 +6700,59 @@
    "subj": "ffffc08000000000",
    "credit": "Photos: Moheen Reeyad / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
   }
+ },
+ "rahul-gandhi-questions-disallowed-lok-sabha-rule-41-sub-judice-direction-10a": {
+  "id": "o-rahul-gandhi-questions-disallowed-lok-sabha-rule-41-sub-judice-direction-10a",
+  "src": "/photos/o-rahul-gandhi-questions-disallowed-lok-sabha-rule-41-sub-judice-direction-10a-1280.jpg",
+  "src800": "/photos/o-rahul-gandhi-questions-disallowed-lok-sabha-rule-41-sub-judice-direction-10a-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 963,
+  "credit": "Photo: Himanshu Arya Khowal / Wikimedia Commons",
+  "licence": "CC BY 4.0",
+  "alt": "Rahul Gandhi (file photo)",
+  "alt_hi": "राहुल गांधी (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi.png",
+  "cut": false
+ },
+ "mha-order-bars-foreigners-oci-protests-illegal-migrant-employers-landlords": {
+  "id": "r-mha-order-bars-foreigners-oci-protests-illegal-migrant-employers-landlords",
+  "src": "/photos/r-mha-order-bars-foreigners-oci-protests-illegal-migrant-employers-landlords-1280.jpg",
+  "src800": "/photos/r-mha-order-bars-foreigners-oci-protests-illegal-migrant-employers-landlords-640.jpg",
+  "width": 1280,
+  "height": 960,
+  "credit": "Photo: Pinakpani / Wikimedia Commons",
+  "licence": "CC BY-SA 4.0",
+  "alt": "North Block in New Delhi, which houses the Ministry of Home Affairs and the Finance Ministry (file photo)",
+  "alt_hi": "नई दिल्ली में नॉर्थ ब्लॉक, जहां गृह मंत्रालय और वित्त मंत्रालय हैं (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:North_Block,_Raisina_Hill,_New_Delhi_04.jpg",
+  "cut": false
+ },
+ "bombay-high-court-strikes-down-ccmp-law-homoeopaths-allopathy-maharashtra": {
+  "id": "o-bombay-high-court-strikes-down-ccmp-law-homoeopaths-allopathy-maharashtra",
+  "src": "/photos/o-bombay-high-court-strikes-down-ccmp-law-homoeopaths-allopathy-maharashtra-1280.jpg",
+  "src800": "/photos/o-bombay-high-court-strikes-down-ccmp-law-homoeopaths-allopathy-maharashtra-640.jpg",
+  "width": 1280,
+  "height": 960,
+  "srcWidth": 3648,
+  "credit": "Photo: Adam Jones from Kelowna, BC, Canada / Wikimedia Commons",
+  "licence": "CC BY-SA 2.0",
+  "alt": "The Bombay High Court in Mumbai (file photo)",
+  "alt_hi": "मुंबई में बॉम्बे हाईकोर्ट (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Bombay_High_Court_-_Maidan_-_Mumbai_-_Maharashtra_-_India_(25805018874).jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-bombay-high-court-strikes-down-ccmp-law-homoeopaths-allopath-1280.jpg",
+   "src800": "/photos/t-bombay-high-court-strikes-down-ccmp-law-homoeopaths-allopath-640.jpg",
+   "cutout": false,
+   "with": [
+    "supreme-court-vantara-no-fresh-probe-section-49j-larger-bench",
+    "allahabad-high-court-91-per-cent-reservation-up-medical-colleges-void",
+    "child-labour-ban-needs-inspectors-and-rescue-not-just-a-cell"
+   ],
+   "kind": "photo",
+   "subj": "7f7fe7c387061402",
+   "credit": "Photos: Adam Jones from Kelowna, BC, Canada / Wikimedia Commons; Subhashish Panigrahi / Wikimedia Commons; Vroomtrapit / Wikimedia Commons; Legaleagle86 / Wikimedia Commons"
+  }
  }
 }
