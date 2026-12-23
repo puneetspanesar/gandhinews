@@ -1,0 +1,19 @@
+{
+ "run": "hourly-13",
+ "start": "2026-12-23T12:43:15+05:30",
+ "end": "2026-12-23T13:10:23+05:30",
+ "summary": "Delhi colonies Bill leads; Madras HC quashes Christian BC job quota",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs",
+   "why": "The main picture (and the homepage lead picture) is a plain building shot of the Madras High Court's principal seat in Chennai. It shows neither the people who acted nor the place: the ruling came from the Madurai Bench, by Justices G.R. Swaminathan and M.D. Sumathi, so the photo is a generic stand-in (rules 1 and 3). The caption even has to explain that the building shown is not the one where the ruling was made.",
+   "done": "No free photo of Justice G.R. Swaminathan or of the Madurai Bench building exists (library, quick_photo, finder m13 and m13c; Commons not reachable from the run). Replaced the Chennai building photo with a drawn scene (rule 11a): Tamil Nadu with the Madurai Bench marked, Schedule I with the ten quashed entries, a 1960 to 2026 timeline; registered with --nophoto. The piece no longer leads; the Delhi colonies Bill (Manohar Lal photo) leads."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

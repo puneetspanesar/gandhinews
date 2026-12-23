@@ -1,15 +1,14 @@
 {
  "_note": "Front page of the relaunched edition (November 26, 2026). lead: the id of the piece to lead with (empty: the newest piece leads). top: ids to show right after the lead, in order. Everything else fills itself from the newest pieces in each section.",
- "lead": "lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-crore-surya-ghar-fertiliser",
+ "lead": "rajya-sabha-passes-delhi-special-provisions-bill-unauthorised-colonies-jhuggis-2030",
  "top": [
-  "madras-high-court-refuses-stay-cm-vijay-porur-noc-fast-tracked-tnhb-remarks",
-  "delhi-court-orders-fir-sonia-gandhi-1980-voter-roll-entry",
-  "mha-order-bars-foreigners-oci-protests-illegal-migrant-employers-landlords",
-  "rahul-gandhi-questions-disallowed-lok-sabha-rule-41-sub-judice-direction-10a",
+  "lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-crore-surya-ghar-fertiliser",
   "nhrc-full-commission-sets-aside-christmas-parental-consent-order-sikh-students",
+  "rahul-gandhi-questions-disallowed-lok-sabha-rule-41-sub-judice-direction-10a",
+  "madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs",
   "supreme-court-refuses-32-week-pregnancy-termination-karnataka-high-court-viable-foetus",
   "bombay-high-court-strikes-down-ccmp-law-homoeopaths-allopathy-maharashtra",
-  "supreme-court-full-strength-38-ashwani-kumar-mishra-km-nataraj-oath",
-  "clat-2027-counselling-halted-consortium-undertaking-delhi-high-court-answer-key"
+  "mha-order-bars-foreigners-oci-protests-illegal-migrant-employers-landlords",
+  "madras-high-court-refuses-stay-cm-vijay-porur-noc-fast-tracked-tnhb-remarks"
  ]
 }

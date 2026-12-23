@@ -6814,5 +6814,68 @@
    "subj": "f0f0e0c0c0f09831",
    "credit": "Photos: Ministry of Finance of India / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Narendra Modi / Wikimedia Commons"
   }
+ },
+ "madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs": {
+  "id": "s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs",
+  "src": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-en-3x2-1280.jpg",
+  "src800": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-en-3x2-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "credit": "Graphic: Gandhi News",
+  "licence": "",
+  "graphic": true,
+  "style": "scene",
+  "alt": "Gandhi News graphic: Ten entries struck off Tamil Nadu's job quota list",
+  "alt_hi": "गांधी न्यूज़ ग्राफ़िक: तमिलनाडु की नौकरी आरक्षण सूची से दस प्रविष्टियां हटीं",
+  "page": null,
+  "byLang": {
+   "hi": {
+    "src": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-hi-3x2-1280.jpg",
+    "src800": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-hi-3x2-640.jpg"
+   }
+  },
+  "thumb": {
+   "en": {
+    "src": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-en-t-1280.jpg",
+    "src800": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-en-t-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-hi-t-1280.jpg",
+    "src800": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-hi-t-640.jpg"
+   }
+  },
+  "cover": {
+   "width": 1280,
+   "height": 720,
+   "en": {
+    "src": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-en-1280.jpg",
+    "src800": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-en-640.jpg"
+   },
+   "hi": {
+    "src": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-hi-1280.jpg",
+    "src800": "/photos/s-madras-high-court-strikes-down-bc-mbc-quota-christian-communities-tamil-nadu-jobs-hi-640.jpg"
+   }
+  },
+  "ihash": "2c6c14d1b16b",
+  "nophoto": "no free photo of Justice G.R. Swaminathan or the Madurai Bench building; library, quick_photo, finder m13 and m13c"
+ },
+ "rajya-sabha-passes-delhi-special-provisions-bill-unauthorised-colonies-jhuggis-2030": {
+  "id": "o-rajya-sabha-passes-delhi-special-provisions-bill-unauthorised-colonies-jhuggis-2030",
+  "src": "/photos/o-rajya-sabha-passes-delhi-special-provisions-bill-unauthorised-colonies-jhuggis-2030-1280.jpg",
+  "src800": "/photos/o-rajya-sabha-passes-delhi-special-provisions-bill-unauthorised-colonies-jhuggis-2030-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 2200,
+  "credit": "Photo: Ministry of Power / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Union Housing and Urban Affairs Minister Manohar Lal (file photo)",
+  "alt_hi": "केंद्रीय आवास और शहरी कार्य मंत्री मनोहर लाल (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Manohar_Lal_assuming_charge_as_the_Union_Minister_for_Power.jpg",
+  "cut": {
+   "src": "/photos/cut-o-rajya-sabha-passes-delhi-special-provisions-bill-unauthorised-colonies-jhuggis-2030-1280.webp",
+   "src800": "/photos/cut-o-rajya-sabha-passes-delhi-special-provisions-bill-unauthorised-colonies-jhuggis-2030-640.webp",
+   "width": 846,
+   "height": 641
+  }
  }
 }
