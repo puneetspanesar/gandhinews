@@ -1,0 +1,34 @@
+{
+ "run": "hourly-07",
+ "start": "2026-12-23T06:43:27+05:30",
+ "end": "2026-12-23T07:20:36+05:30",
+ "summary": "Supplementary demands lead; Madras HC on CM Vijay's Porur NOC; Sonia FIR update",
+ "new": [],
+ "held": [],
+ "editor": "FAIL",
+ "editor_fail": [],
+ "fixed_by_run": [
+  {
+   "id": "lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-crore-surya-ghar-fertiliser",
+   "why": "Main picture is the Budget-day file photo of President Droupadi Murmu and Nirmala Sitharaman holding the Budget tablet. Murmu stands first (on the left) and takes half the frame, but she has no part in the story. The photo also suggests a Budget presentation, not the Lok Sabha passing supplementary demands.",
+   "done": "Cropped the main photo to Sitharaman alone and dropped Murmu from the alt; fertiliser figure in chart and graphic changed to the document's ₹21,769.98 crore, and the gross ₹40,461 crore report figure replaced by the document's ₹18,656 crore met from savings."
+  },
+  {
+   "id": "lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-crore-surya-ghar-fertiliser",
+   "why": "The in-text chart and the infographic label the fertiliser figure ₹21,805.18 crore as coming from the Ministry of Finance document. The verification notes say the document's lines read in this run total ₹21,769.98 crore, and ₹21,805.18 comes from a press report.",
+   "done": "Cropped the main photo to Sitharaman alone and dropped Murmu from the alt; fertiliser figure in chart and graphic changed to the document's ₹21,769.98 crore, and the gross ₹40,461 crore report figure replaced by the document's ₹18,656 crore met from savings."
+  },
+  {
+   "id": "madras-high-court-refuses-stay-cm-vijay-porur-noc-fast-tracked-tnhb-remarks",
+   "why": "The headline (in English and Hindi) presents 'while 34,000 others waited' as part of the judge's remarks. The piece's own verification notes say 34,000 is the petitioner's counsel's submission recorded in the order, not a finding. The primary link is a copy on a legal-news outlet's upload server (lawchakra.in), not an official court source.",
+   "done": "Dropped 34,000 from the headline (both languages) and attributed it in the standfirst as 'said to be pending'; the High Court portal could not be opened from this run, so the signed copy stays linked as primary (as in earlier pieces) with a verification note."
+  },
+  {
+   "id": "delhi-court-orders-fir-sonia-gandhi-1980-voter-roll-entry",
+   "why": "The December 23 update says the FIR was registered and the compliance report was filed on December 22. But the headline, the standfirst ('report by December 22'), key point 2 and 'What happens next' ('The police must register the case and tell the court by December 22') still read as if both are in the future. The page contradicts itself and leads with an old development (rule 9b). The new facts rest on a single wire report, with no court record or official document, and `development:` still describes the December 19 order, not the update.",
+   "done": "Headline, standfirst, development, key point 2 and What happens next rewritten to the December 19 registration and December 22 compliance in both languages; one Hindi name for the RP Act; note added that the order sheet was not reachable."
+  }
+ ],
+ "breaches": [],
+ "lead": "us-section-301-india-25-per-cent-tariff-excess-capacity"
+}

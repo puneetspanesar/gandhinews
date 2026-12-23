@@ -6773,5 +6773,46 @@
    "width": 982,
    "height": 786
   }
+ },
+ "madras-high-court-refuses-stay-cm-vijay-porur-noc-fast-tracked-tnhb-remarks": {
+  "id": "o-madras-high-court-refuses-stay-cm-vijay-porur-noc-fast-tracked-tnhb-remarks",
+  "src": "/photos/o-madras-high-court-refuses-stay-cm-vijay-porur-noc-fast-tracked-tnhb-remarks-1280.jpg",
+  "src800": "/photos/o-madras-high-court-refuses-stay-cm-vijay-porur-noc-fast-tracked-tnhb-remarks-640.jpg",
+  "width": 1280,
+  "height": 853,
+  "srcWidth": 1200,
+  "credit": "Photo: Dani Charles Silverscreen Media Inc. / Wikimedia Commons",
+  "licence": "CC BY-SA 3.0",
+  "alt": "Vijay (file photo)",
+  "alt_hi": "विजय (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Vijay_at_the_Nadigar_Sangam_Protest.jpg",
+  "cut": false
+ },
+ "lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-crore-surya-ghar-fertiliser": {
+  "id": "o-lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-crore-surya-ghar-fertiliser",
+  "src": "/photos/o-lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-crore-surya-ghar-fertiliser-1280.jpg",
+  "src800": "/photos/o-lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-crore-surya-ghar-fertiliser-640.jpg",
+  "width": 1280,
+  "height": 960,
+  "srcWidth": 1083,
+  "credit": "Photo: Ministry of Finance of India / Wikimedia Commons",
+  "licence": "GODL-India",
+  "alt": "Finance Minister Nirmala Sitharaman (file photo)",
+  "alt_hi": "वित्त मंत्री निर्मला सीतारमण (फ़ाइल फ़ोटो)",
+  "page": "https://commons.wikimedia.org/wiki/File:Smt._Nirmala_Sitharaman_presents_the_Union_Budget_2023-24_to_the_President,_Smt._Droupadi_Murmu_at_Rashtrapati_Bhavan.jpg",
+  "cut": false,
+  "treated": {
+   "src": "/photos/t-lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-cro-1280.jpg",
+   "src800": "/photos/t-lok-sabha-passes-supplementary-demands-2026-27-1-57-lakh-cro-640.jpg",
+   "cutout": true,
+   "with": [
+    "delimitation-bill-2026-seats-by-state-50-per-cent-explained",
+    "womens-reservation-33-per-cent-when-will-it-start-explained",
+    "parliament"
+   ],
+   "kind": "photo",
+   "subj": "f0f0e0c0c0f09831",
+   "credit": "Photos: Ministry of Finance of India / Wikimedia Commons; Ministry of Parliamentary Affairs / Wikimedia Commons; Narendra Modi / Wikimedia Commons"
+  }
  }
 }

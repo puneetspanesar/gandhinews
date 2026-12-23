@@ -5,32 +5,35 @@ type: news
 section: law
 format_label: "Law / Electoral rolls"
 topics: []
-title: "Delhi court orders FIR against Sonia Gandhi over her name on the 1980 voter roll, three years before she became a citizen"
-standfirst: "A Rouse Avenue magistrate held that the complaint discloses cognizable offences of cheating, forgery and false declaration, and told Tughlaq Road police to register a case and report by December 22. The Congress calls it political vendetta; the BJP wants Sonia Gandhi to explain the entry."
+title: "Police register FIR against Sonia Gandhi and report compliance to court, over her name on the 1980 voter roll before she became a citizen"
+standfirst: "A Rouse Avenue magistrate held that the complaint discloses cognizable offences of cheating, forgery and false declaration, and Tughlaq Road police registered the case the same day; on December 22 they reported compliance to the court. The Congress calls it political vendetta; the BJP wants Sonia Gandhi to explain the entry."
 published: 2026-12-19T17:55:00+05:30
+updated: 2026-12-23T07:13:00+05:30
 location: New Delhi
 follows: sonia-gandhi-1980-electoral-roll-citizenship-1983-police-report-court
-development: "On December 19, 2026 the Rouse Avenue court ordered Tughlaq Road police to register an FIR on the complaint and investigate, with a compliance report due on December 22."
+development: "The Rouse Avenue court ordered an FIR on December 19, 2026; Tughlaq Road police registered it that day and filed their compliance report on December 22."
 keyPoints:
-  - "Magistrate Vinod Joshi **directed the SHO of Tughlaq Road police station to register an FIR** against Sonia Gandhi and investigate, with a compliance report due on December 22."
+  - "Update, December 23: Tughlaq Road police **registered the FIR on December 19** and filed their compliance report on December 22; the magistrate recorded that his directions had been complied with, and no summons has yet been issued to Sonia Gandhi."
+  - "Magistrate Vinod Joshi **directed the SHO of Tughlaq Road police station to register an FIR** against Sonia Gandhi and investigate; the police reported compliance on December 22."
   - "The order says the complaint discloses offences of **cheating, forgery and false declaration**, under the IPC, the BNS and Section 31 of the Representation of the People Act, 1950."
   - "The Congress called the case **\"sheer political vendetta\"**; the BJP asked her to show what documents put her on the roll before her citizenship of April 30, 1983."
-upcoming:
-  date: 2026-12-22
-  en: "Delhi Police compliance report due on FIR against Sonia Gandhi"
-  hi: "सोनिया गांधी पर एफआईआर के पालन की रिपोर्ट दिल्ली पुलिस को देनी है"
 hero:
   need: "Congress leader Sonia Gandhi, against whom the court ordered an FIR"
   suggested_source: "Sonia Gandhi"
   subjects: ["Sonia Gandhi"]
   alt: "Congress leader Sonia Gandhi (file photo)"
   overlay:
-    value: "Compliance report due December 22"
+    value: "FIR registered, report filed in court"
 related: [sonia-gandhi-1980-electoral-roll-citizenship-1983-police-report-court]
 seo:
   title: "Court orders FIR against Sonia Gandhi over 1980 voter roll"
-  description: "A Rouse Avenue court on December 19, 2026 ordered an FIR against Sonia Gandhi over her name on the 1980 voter roll before her 1983 citizenship. What the order says."
+  description: "A Rouse Avenue court on December 19, 2026, ordered an FIR against Sonia Gandhi over her name on the 1980 voter roll before her 1983 citizenship. What the order says."
 sources:
+  - title: "Sonia Gandhi FIR reaches court, police faces task of examining 1980 voter records"
+    publisher: "NewsDrum (PTI)"
+    date: 2026-12-22
+    url: "https://www.newsdrum.in/national/sonia-gandhi-voter-roll-case-delhi-police-submits-fir-court-compliance-report-12935817"
+    primary: false
   - title: "Order of December 19, 2026 in Complaint Case No. 19/2025, Vikas Tripathi vs. Sonia Gandhi (CNR DLCT12-000254-2025), ACJM-01, Rouse Avenue Court Complex, New Delhi"
     publisher: "Rouse Avenue District Court, New Delhi"
     date: 2026-12-19
@@ -69,17 +72,20 @@ sources:
 verification:
   status: approved
   notes:
+    - "December 23 update: the FIR registration and the December 22 compliance report rest on wire reports read in this run; the December 22 order sheet could not be opened from this run (no eCourts access)."
     - "The order (27 pages, dated 19.12.2026 'At 02:00 PM', digitally signed by Vinod Joshi, ACJM-01 RACC, New Delhi, between 14:11 and 14:14 IST) was downloaded and read in full with pdftotext in this run. The copy attached to Bar and Bench's report and the copy attached to LiveLaw's report (livelaw.in/pdf_upload/2026/12/19/19-156-3-vikas-tripathi-vs-sonia-gandhi-finalsigned-718393.pdf) have identical text."
-    - "Every quote from the order, the sections of law, the December 22 compliance date, the police's December 15 action taken report, the April 27, 1983 renunciation and the April 30, 1983 citizenship certificate are from the order."
+    - "Every quote from the order, the sections of law, the December 22 compliance date, the police's December 15 action taken report, the April 27, 1983, renunciation and the April 30, 1983, citizenship certificate are from the order."
     - "The order lists 'Section 177/181 IPC (Section 212/216 BNSS)'; the BNSS is a procedure code and the matching offences are in the BNS, so the copy says only that the order cites IPC Sections 177 and 181 and their new equivalents. The complaint also sought Section 120-B IPC (conspiracy); the order's list of offences made out does not include it."
     - "Paragraph 1 says the court is disposing of an application under Section 175(4) BNSS; the operative paragraph exercises power under Section 175(3). The copy names 175(3), as the operative part does."
     - "The 1983 entry is at polling station 140 in the order's paragraph 19 (the court's own reading of the certified roll); the complaint as summarised in paragraph 2(i) says 145. The copy does not give the 1983 polling station."
-    - "Bar and Bench names the magistrate who dismissed the complaint on September 11, 2025 as ACMM Vaibhav Chaurasiya; the order says only 'Ld. ACJM, RADC'. The copy names no one. One report says the Sessions Court set aside a magistrate's order 'dated September 21'; the order says the dismissal was on September 11, 2025 and the revision was allowed on September 21, 2026, which the copy follows."
+    - "Bar and Bench names the magistrate who dismissed the complaint on September 11, 2025, as ACMM Vaibhav Chaurasiya; the order says only 'Ld. ACJM, RADC'. The copy names no one. One report says the Sessions Court set aside a magistrate's order 'dated September 21'; the order says the dismissal was on September 11, 2025, and the revision was allowed on September 21, 2026, which the copy follows."
     - "The judge's words in court ('directions are being issued ... by December 22') are as reported; the copy quotes the written order instead."
     - "Jairam Ramesh's statement is quoted from the full text carried by The Tribune and The New Indian Express; he posted it on X. He calls the complainant 'a BJP functionary'; the order describes him as an advocate and Vice-President of the Central Delhi Court Bar Association. Both are attributed."
     - "Priyanka Gandhi Vadra's words are from the PTI report carried by Business Standard and Deccan Herald (Wayanad, December 19). Sambit Patra's words are from The Tribune's report of his press conference."
     - "No report opened in this run said the Congress or Sonia Gandhi will challenge the order; Ramesh said the party would not comment on it until it had a copy. No statement from Sonia Gandhi herself was found."
 ---
+
+**Update, December 23, 2026:** Tughlaq Road police **registered the FIR the same day the court ordered it**, December 19, under provisions on cheating, forgery, criminal conspiracy and use of forged documents and Section 31 of the Representation of the People Act, 1950, and filed their compliance report before Additional Chief Judicial Magistrate Vinod Joshi on Tuesday, December 22, the date he had set. The magistrate recorded that his directions had been complied with. Police are examining the old electoral rolls, enrolment papers and citizenship records, and had issued no notice or summons to Sonia Gandhi as of the weekend. She told reporters on Monday that the party had already answered the allegations; Priyanka Gandhi Vadra said her mother had not voted in the election concerned, and Abhishek Manu Singhvi questioned the evidence, saying the original enrolment documents are not on record.
 
 A Delhi court on Saturday ordered the police to **register an FIR against Sonia Gandhi** on a complaint that her name was entered on New Delhi's electoral roll in 1980, three years before she became an Indian citizen. Additional Chief Judicial Magistrate Vinod Joshi of the Rouse Avenue courts directed the station house officer of Tughlaq Road police station "to register an FIR upon the complaint of the complainant and carry out an investigation as per law," and set **December 22** for the compliance report.
 
@@ -115,4 +121,4 @@ BJP leader Sambit Patra held up what he said was an extract of the 1980 roll at 
 
 ## What happens next
 
-The police must register the case and tell the court by **December 22** that they have done so. The investigation then has to answer the questions the order lists, starting with papers the election office says it has not yet found. Only a charge sheet, if one is ever filed, would put the allegations before a court for trial. Our earlier report on the police's first account to the court is [here](/law/sonia-gandhi-1980-electoral-roll-citizenship-1983-police-report-court/).
+The police **registered the case on December 19 and reported compliance on December 22**, as the court required. The investigation now has to answer the questions the order lists, starting with papers the election office says it has not yet found. Only a charge sheet, if one is ever filed, would put the allegations before a court for trial. Our earlier report on the police's first account to the court is [here](/law/sonia-gandhi-1980-electoral-roll-citizenship-1983-police-report-court/).
